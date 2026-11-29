@@ -1,0 +1,106 @@
+{
+  "date": "2026-11-29",
+  "longDate": "Sunday 29 November 2026",
+  "clock": "12:07 pm AEDT",
+  "generatedAt": "2026-11-29T01:07:25.833Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — Salesforce reports third-quarter results on Wednesday, while Australian auction markets stay soft; search coverage was thin today, so several sections are unavailable.",
+  "highlights": [
+    {
+      "label": "Salesforce earnings",
+      "text": "Salesforce is due to report third-quarter fiscal 2027 results after the US close on Wednesday 2 December 2026."
+    },
+    {
+      "label": "Auction slump",
+      "text": "Cotality's final clearance rate for the week ending 15 November was 41.3%, one of the weakest results since April 2020."
+    },
+    {
+      "label": "Salesforce status",
+      "text": "No current incident could be confirmed; check status.salesforce.com directly for live APAC conditions."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Add a short breathing pause",
+        "body": "Before your next task or meal, take one minute to breathe slowly, in through the nose and out for longer than the inhale. Slow breathing can help settle a busy mind, and it is easy to repeat a few times across the day."
+      },
+      "quote": {
+        "text": "The man who moves a mountain begins by carrying away small stones.",
+        "author": "Confucius"
+      }
+    },
+    "martech": {
+      "ok": false,
+      "error": "Searches returned only undated listing pages, with no verifiable recent article URLs"
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce sets date for Q3 FY27 results",
+          "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx",
+          "source": "Salesforce Investor Relations",
+          "summary": "Salesforce will release third-quarter fiscal 2027 results after the US market close on Wednesday 2 December 2026, with a live webcast. The report will update investors on Agentforce and Data Cloud momentum. Announced 10 November, so older than 48 hours."
+        },
+        {
+          "title": "Dreamforce '26 keynote takeaways",
+          "url": "https://www.salesforceben.com/the-6-biggest-takeaways-from-the-dreamforce-26-main-keynote/",
+          "source": "Salesforce Ben",
+          "summary": "Salesforce Ben summarises the main Dreamforce 2026 keynote, including the company's positioning of AI agents over traditional interfaces and a closer Anthropic partnership. Older than 48 hours, but the most recent Salesforce product coverage found."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "unknown",
+      "statusNote": "Live status could not be verified from search results; check status.salesforce.com for current APAC and AU instance conditions.",
+      "items": [
+        {
+          "title": "Global Salesforce outage in September (background)",
+          "url": "https://www.theregister.com/2026/09/16/salesforce-staggers-back-to-feet-after-global-outage/5296800",
+          "source": "The Register",
+          "summary": "The Register reported a global Salesforce outage on 16 September that caused delays and intermittent errors before being resolved. Older than 48 hours and included only as background; no incident in the last 48 hours was confirmed."
+        }
+      ]
+    },
+    "australia": {
+      "ok": false,
+      "error": "Searches returned no verifiable recent Australian news article URLs"
+    },
+    "india": {
+      "ok": false,
+      "error": "Searches returned only older or undated Indian news results"
+    },
+    "andhra": {
+      "ok": false,
+      "error": "Searches returned no news from the last 48 hours for Andhra Pradesh"
+    },
+    "usstocks": {
+      "ok": false,
+      "error": "Could not find the 27 November 2026 US market close figures"
+    },
+    "austocks": {
+      "ok": false,
+      "error": "Could not find the 27 November 2026 ASX close or AUD/USD figures"
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Capital city clearance rate falls to 41.3%",
+          "url": "https://www.cotality.com/au/press-releases/final-clearance-rates-week-ending-15-november-2026",
+          "source": "Cotality",
+          "summary": "Cotality's final combined-capitals clearance rate for the week ending 15 November was 41.3%, down from 45.2%, with Sydney at 42.4% and Brisbane at 21.2%. Auction volumes rose, but results were among the weakest since April 2020. Older than 48 hours."
+        },
+        {
+          "title": "Auction market stays soft despite more listings",
+          "url": "https://www.cotality.com/au/press-releases/final-clearance-rates-week-ending-8-november-2026",
+          "source": "Cotality",
+          "summary": "For the week ending 8 November, Cotality's preliminary rate was 51.5%, up 4.3 points, with research director Tim Lawless describing conditions as still soft. Auction counts were well below a year earlier. Older than 48 hours."
+        }
+      ]
+    }
+  }
+}
