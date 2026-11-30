@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The MrB Morning Brief, Monday 30 November 2026</title>
+<meta name="description" content="Labor has taken a heavy defeat in the Victorian state election, while Salesforce&#39;s Braze acquisition and a deepening Australian housing downturn dominate business news.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2212%22 fill=%22%23121212%22/><text x=%2250%22 y=%2272%22 font-family=%22Georgia%22 font-weight=%22700%22 font-size=%2266%22 fill=%22white%22 text-anchor=%22middle%22>B</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,700;1,6..72,400;1,6..72,500&family=Libre+Franklin:wght@400;500;600;700&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#E6E9E3; --paper:#FBFBF8; --ink:#16181A; --body:#34383C; --muted:#5E6469; --hair:#DCDFD8; --rule:#16181A;
+  --link:#2F5F86; --up:#0A7A3E; --down:#C3201F; --tint:#F0F2EC; --accent:#7A1F2B;
+  --head:"Newsreader","Iowan Old Style","Times New Roman",Georgia,serif;
+  --text:"Newsreader","Iowan Old Style",Georgia,serif;
+  --sans:"Libre Franklin","Franklin Gothic Medium","Helvetica Neue",Arial,sans-serif;
+  --black:"UnifrakturMaguntia","Old English Text MT",Georgia,serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --desk:#0D0F10; --paper:#17191B; --ink:#ECEDEA; --body:#D0D3CF; --muted:#9EA4A8; --hair:#2C3033; --rule:#ECEDEA;
+  --link:#86B6DE; --up:#5CC48A; --down:#F0716F; --tint:#1E2124; --accent:#E08A95; color-scheme:dark;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--desk);color:var(--ink);font:400 17px/1.55 var(--text);padding-bottom:env(safe-area-inset-bottom,0);font-optical-sizing:auto}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--muted)}
+a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.page{max-width:80rem;margin:1.5rem auto;padding:0 2.25rem;background:var(--paper);box-shadow:0 1px 2px rgba(20,24,28,.06),0 12px 40px -12px rgba(20,24,28,.18)}
+
+/* Masthead */
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:1rem;padding:calc(env(safe-area-inset-top,0px) + 1rem) 0 .4rem;font:500 .78rem/1.4 var(--sans)}
+.top .date{font-weight:700}
+.top .date span{display:block;font-weight:400;color:var(--muted)}
+.top .hello{text-align:center;font:italic 400 .95rem/1.3 var(--head);color:var(--body)}
+.top .days{display:flex;gap:.9rem;justify-content:flex-end}
+.top .days a:hover{text-decoration:underline}
+.mast{text-align:center;margin:.2rem 0 .9rem}
+.mast a{font:400 clamp(2.4rem,6.6vw,4.6rem)/1 var(--black);color:var(--ink);letter-spacing:.005em}
+.secbar{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);position:relative;margin-bottom:3px}
+.secbar::after{content:"";position:absolute;left:0;right:0;bottom:-4px;border-bottom:1px solid var(--rule)}
+.secbar ul{list-style:none;margin:0;padding:.55rem 0;display:flex;justify-content:center;flex-wrap:wrap;gap:.35rem 1.4rem;font:500 .8rem/1.3 var(--sans)}
+.secbar a:hover{text-decoration:underline}
+
+/* Front page */
+.front{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr) minmax(0,.95fr);margin-top:1.4rem;border-bottom:1px solid var(--rule)}
+.front>*{padding:0 1.4rem 1.6rem;border-left:1px solid var(--hair)}
+.front>*:first-child{padding-left:0;border-left:0}
+.front>*:last-child{padding-right:0}
+.kicker{font:700 .74rem/1.3 var(--sans);margin:0 0 .5rem;color:var(--accent)}
+.top-story h1{font:700 clamp(1.9rem,3.5vw,2.8rem)/1.08 var(--head);margin:0 0 1.1rem;letter-spacing:-.018em;text-wrap:balance}
+.bullets{margin:0;padding-left:1.1rem;color:var(--body)}
+.bullets li{margin:0 0 .65rem;font-size:1rem;line-height:1.45}
+.bullets li::marker{color:var(--muted)}
+.bullets b{font:700 .95rem/1.3 var(--head);color:var(--ink)}
+.stamp{margin:1rem 0 0;font:400 .75rem/1.3 var(--sans);color:var(--muted)}
+
+.box h2{font:700 .72rem/1.3 var(--sans);margin:0 0 .6rem}
+.box+.box{margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid var(--hair)}
+.status{display:flex;gap:.5rem;align-items:baseline;font:700 1.05rem/1.3 var(--head);margin:0 0 .35rem}
+.status i{width:.55rem;height:.55rem;border-radius:50%;flex:none;background:var(--muted);transform:translateY(-.05rem)}
+.status i.clear{background:var(--up)}.status i.issues{background:var(--down)}
+.note{margin:0;color:var(--body);font-size:.92rem;line-height:1.45}
+.inc{list-style:none;margin:.7rem 0 0;padding:0}
+.inc li{padding:.55rem 0;border-top:1px solid var(--hair);font-size:.88rem;line-height:1.4;color:var(--body)}
+.inc a{display:block;font:700 .95rem/1.3 var(--head);color:var(--ink);margin-bottom:.15rem}
+table.mkt{width:100%;border-collapse:collapse;font:400 .85rem/1.3 var(--sans);font-variant-numeric:tabular-nums}
+table.mkt caption{text-align:left;font:700 .78rem/1.3 var(--sans);padding:.2rem 0 .3rem;color:var(--muted)}
+table.mkt td{padding:.38rem 0;border-top:1px solid var(--hair)}
+table.mkt td:nth-child(2),table.mkt td:nth-child(3){text-align:right;white-space:nowrap}
+table.mkt td:nth-child(3){width:4.8rem;font-weight:700}
+table.mkt+table.mkt{margin-top:.8rem}
+.up{color:var(--up)}.down{color:var(--down)}
+
+.opinion{background:var(--tint)}
+.front>.opinion{padding:1.2rem 1.3rem 1.4rem;border-left:0;margin-bottom:1.6rem;align-self:start}
+.opinion blockquote{margin:0;font:italic 500 1.4rem/1.32 var(--head);text-wrap:balance}
+.opinion cite{display:block;margin:.55rem 0 0;font:500 .8rem/1.3 var(--sans);font-style:normal;color:var(--muted)}
+.opinion h3{font:700 1.05rem/1.25 var(--head);margin:1.3rem 0 .3rem;padding-top:1rem;border-top:1px solid var(--hair)}
+.opinion h3+p{margin:0;font-size:.95rem;line-height:1.5;color:var(--body)}
+.opinion .kicker{margin:0 0 .5rem}
+
+/* Sections */
+.sec{margin-top:2.2rem;padding-top:.5rem;border-top:1px solid var(--rule);scroll-margin-top:1rem}
+.sec>h2{font:700 1rem/1.3 var(--sans);margin:0 0 1rem;color:var(--accent)}
+.sec>h2 a::after{content:" ›";color:var(--muted)}
+.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.grid>*{padding:0 1.4rem;border-left:1px solid var(--hair)}
+.grid>*:first-child{padding-left:0;border-left:0}
+.grid>*:last-child{padding-right:0}
+.lead h3{font:700 clamp(1.45rem,2.4vw,1.85rem)/1.14 var(--head);margin:0 0 .55rem;letter-spacing:-.012em;text-wrap:balance}
+.lead p{margin:0;font-size:1.02rem;line-height:1.5;color:var(--body);max-width:60ch}
+.src{display:block;margin-top:.6rem;font:500 .72rem/1.3 var(--sans);color:var(--muted)}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:.85rem 0;border-top:1px solid var(--hair)}
+.list li:first-child{padding-top:0;border-top:0}
+.list h3{font:700 1.08rem/1.25 var(--head);margin:0 0 .3rem;letter-spacing:-.005em}
+.list p{margin:0;font-size:.9rem;line-height:1.45;color:var(--muted)}
+.missing{margin:0;color:var(--muted);font-style:italic}
+.lead a:hover,.list a:hover,.inc a:hover{color:var(--muted)}
+
+/* Archive */
+.arch{list-style:none;margin:1.5rem 0 0;padding:0;max-width:46rem}
+.arch li{padding:1.1rem 0;border-top:1px solid var(--hair)}
+.arch .d{font:700 .75rem/1.3 var(--sans);color:var(--muted)}
+.arch a{display:block;margin-top:.3rem;font:700 1.3rem/1.25 var(--head)}
+.arch-title{font:700 2rem/1.15 var(--head);margin:1.6rem 0 0}
+
+footer.f{margin-top:3rem;padding:1.2rem 0 3rem;border-top:1px solid var(--rule);font:400 .78rem/1.5 var(--sans);color:var(--muted)}
+footer.f .fm{font:400 1.5rem/1 var(--black);color:var(--ink);display:block;margin-bottom:.6rem}
+
+@media (max-width:980px){
+  .page{margin:0 auto}
+  .front>.opinion{margin-bottom:1.6rem}
+  .front{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .front .top-story{grid-column:1/-1;padding:0 0 1.6rem;border-left:0;border-bottom:1px solid var(--hair);margin-bottom:1.4rem}
+  .front .markets{padding-left:0;border-left:0}
+}
+@media (max-width:680px){
+  body{font-size:15px}
+  .page{padding:0 1rem;margin:0;box-shadow:none}
+  .top{grid-template-columns:1fr auto}
+  .top .hello{display:none}
+  .mast a{font-size:min(2.35rem,8.4vw);white-space:nowrap}
+  .secbar ul{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding:.55rem .1rem;scrollbar-width:none}
+  .secbar ul::-webkit-scrollbar{display:none}
+  .secbar li{flex:none}
+  .front{grid-template-columns:1fr}
+  .front>*{padding:0 0 1.4rem;border-left:0}
+  .front>*+*{border-top:1px solid var(--hair);padding-top:1.2rem}
+  .front .top-story{margin-bottom:0}
+  .grid{grid-template-columns:1fr}
+  .grid>*{padding:0;border-left:0}
+  .grid .list{margin-top:1rem;padding-top:.9rem;border-top:1px solid var(--hair)}
+}
+</style>
+</head>
+<body><div class="page">
+<header>
+<div class="top"><div class="date">Monday 30 November 2026<span>Prepared 12:52 pm AEDT</span></div><div class="hello">Hello Mr.Bhaskar</div><nav class="days" aria-label="Other days"><a href="/2026-11-29/">‹ Sun, 29 Nov</a><a href="/archive/">Archive</a></nav></div>
+<div class="mast"><a href="/">The MrB Morning Brief</a></div>
+<nav class="secbar" aria-label="Sections"><ul><li><a href="#martech">MarTech</a></li><li><a href="#salesforce">Salesforce news</a></li><li><a href="#australia">Australia top 5</a></li><li><a href="#india">India top 5</a></li><li><a href="#andhra">Andhra Pradesh top 5</a></li><li><a href="#usstocks">US stocks</a></li><li><a href="#austocks">AU stocks</a></li><li><a href="#property">Australian real estate top 5</a></li></ul></nav>
+</header>
+<main>
+<section class="front">
+<article class="top-story"><p class="kicker">Today’s top stories</p><h1>Labor has taken a heavy defeat in the Victorian state election, while Salesforce&#39;s Braze acquisition and a deepening Australian housing downturn dominate business news.</h1><ul class="bullets"><li><b>Victorian election.</b> Federal Labor is reflecting on lessons after a heavy loss in the weekend&#39;s Victorian state election, per ABC News.</li><li><b>Salesforce-Braze.</b> Salesforce has agreed to buy Braze for about US$5.66 billion, with closing expected in its fiscal 2028.</li><li><b>Housing downturn.</b> Cotality reports national home values fell 1.2% in October, a seventh straight monthly decline.</li></ul></article>
+<div class="markets"><section class="box" id="sfstatus"><h2>Salesforce issues &amp; downtime</h2><p class="status"><i class="unknown" aria-hidden="true"></i>Status unclear</p><p class="note">No live status data for the last 48 hours could be retrieved; the Salesforce Trust site should be checked directly for current APAC/AU incidents and maintenance.</p><ul class="inc"><li><a href="https://www.theregister.com/2026/09/16/salesforce-staggers-back-to-feet-after-global-outage/5296800" rel="noopener">Global Salesforce outage during Dreamforce (16 September)</a>A global outage disrupted logins and APIs across many instances for roughly seven and a half hours. This is older than 48 hours and is included for context only.</li><li><a href="https://www.salesforceben.com/salesforce-hit-by-global-service-disruption-during-dreamforce-2026/" rel="noopener">Salesforce hit by global service disruption at Dreamforce</a>Salesforce Ben covered the same September disruption. No current AU-instance incident was confirmed in searches.</li></ul></section><section class="box"><h2>Markets</h2><table class="mkt"><caption>US stocks</caption><tbody><tr><td>S&amp;P 500 (preliminary, unverified)</td><td>7,297.49</td><td class="up">▲ 1.60%</td></tr><tr><td>Nasdaq Composite (preliminary, unverified)</td><td>24,129.50</td><td class="up">▲ 2.31%</td></tr><tr><td>Dow Jones (level not found)</td><td>n/a</td><td class="up">▲ 1.18%</td></tr></tbody></table><table class="mkt"><caption>AU stocks</caption><tbody><tr><td>ASX 200 (close, Fri 27 Nov)</td><td>8,833.6</td><td class="up">▲ 0.80%</td></tr><tr><td>AUD/USD</td><td>not found</td><td class=""> n/a</td></tr></tbody></table></section></div>
+<aside class="opinion" id="health"><p class="kicker">Health &amp; fitness</p>
+<blockquote>“Do what you can, with what you have, where you are.”<cite>Theodore Roosevelt (popularised by him; he credited it to Squire Bill Widener)</cite></blockquote>
+<h3>Anchor your wake-up time</h3><p>Pick a wake-up time you can keep within about an hour every day, including weekends. A steady rhythm helps your body clock settle and usually makes sleep easier. Pair it with a few minutes of daylight soon after waking.</p></aside>
+</section>
+<section class="sec" id="martech"><h2><a href="#martech">MarTech</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://cdp.com/articles/salesforce-braze-acquisition/" rel="noopener">Salesforce agrees to acquire Braze</a></h3><p>Salesforce agreed on 20 October to buy Braze for about US$5.66 billion, or US$47.50 a share in cash. The deal still needs shareholder and regulatory approval, and affects marketers weighing customer engagement platforms.</p><span class="src">CDP.com</span></article>
+<ul class="list"><li><h3><a href="https://www.martechtherapy.com/who-gets-to-own-the-customer-loop/" rel="noopener">What the Braze deal means for ESPs and CEPs</a></h3><p>Commentary examines how the Salesforce-Braze deal could reshape competition among email service and customer engagement providers. Buyers may need to reassess vendor lock-in and roadmaps.</p><span class="src">MarTech Therapy</span></li><li><h3><a href="https://futurumgroup.com/insights/halligan-returns-as-hubspot-ceo-to-rebuild-around-ai-agents" rel="noopener">HubSpot&#39;s Halligan returns as CEO</a></h3><p>HubSpot announced on 12 November that Yamini Rangan stepped down as CEO, with co-founder Brian Halligan returning to the role. He plans to rebuild the company around AI agents, though pricing for them is not yet detailed.</p><span class="src">Futurum</span></li><li><h3><a href="https://www.cdpinstitute.org/news/archive/2026/11/" rel="noopener">Adobe puts CX Enterprise Coworker into third-party AI tools</a></h3><p>Adobe made its CX Enterprise Coworker available inside ChatGPT, Claude, Microsoft Copilot, Databricks Genie and Gemini for business. It signals marketing workflows moving into general AI assistants.</p><span class="src">CDP Institute</span></li><li><h3><a href="https://martech.org/the-latest-ai-powered-martech-news-and-releases/" rel="noopener">Klaviyo&#39;s email AI agent reaches general availability</a></h3><p>Klaviyo released its email marketing agent to general availability, able to build multi-message flows from simple text prompts. The item is dated 29 October, so it is older than 48 hours.</p><span class="src">MarTech</span></li></ul></div></section>
+<section class="sec" id="salesforce"><h2><a href="#salesforce">Salesforce news</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://cdp.com/articles/salesforce-braze-acquisition/" rel="noopener">Salesforce to acquire Braze</a></h3><p>The roughly US$5.66 billion cash deal was announced on 20 October and is expected to close in Salesforce&#39;s fiscal 2028. It would add a major engagement platform to Marketing Cloud&#39;s portfolio.</p><span class="src">CDP.com</span></article>
+<ul class="list"><li><h3><a href="https://www.salesforceben.com/category/news/" rel="noopener">Salesforce disables Conga integrations over suspicious activity</a></h3><p>Salesforce Ben reported on 26 November that Salesforce switched off Conga integrations after suspicious activity. Admins relying on Conga should check their connections; only the headline was seen.</p><span class="src">Salesforce Ben</span></li><li><h3><a href="https://www.salesforceben.com/category/news/" rel="noopener">Agentforce Coworker offered to SMBs at no extra cost</a></h3><p>A 24 November report says small and mid-sized businesses can use Agentforce Coworker without additional charge. This lowers the barrier to trying Salesforce&#39;s AI teammate.</p><span class="src">Salesforce Ben</span></li><li><h3><a href="https://www.salesforceben.com/salesforce-acquires-ai-customer-research-company-listen-labs/" rel="noopener">Salesforce buys AI customer research firm Listen Labs</a></h3><p>Salesforce has acquired Listen Labs, an AI customer research company. It points to further investment in AI-driven customer insight.</p><span class="src">Salesforce Ben</span></li><li><h3><a href="https://www.salesforceben.com/biggest-dreamforce-26-announcements-everything-in-a-nutshell/" rel="noopener">Dreamforce &#39;26 announcements recapped</a></h3><p>The recap covers the AIforce launch, spanning Claudeforce, Slackforce and Agentforce Coworker. It sets the product direction admins and marketers will be working with.</p><span class="src">Salesforce Ben</span></li></ul></div></section>
+<section class="sec" id="australia"><h2><a href="#australia">Australia top 5</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.abc.net.au/news/elections/vic/2026/results" rel="noopener">Victorian election results come in</a></h3><p>ABC&#39;s live results page shows Liberal gains from Labor in seats such as Ringwood, Point Cook and Pakenham after Saturday&#39;s 28 November vote. A final overall tally was not confirmed in available results.</p><span class="src">ABC News</span></article>
+<ul class="list"><li><h3><a href="https://www.abc.net.au/news/2026-11-30/federal-politics-live-blog-november-30/107435324" rel="noopener">Federal Labor looks for lessons after Victorian defeat</a></h3><p>Frontbencher Tim Ayres said no vote can be taken for granted, while Opposition Leader Angus Taylor said voters have put Anthony Albanese on notice. Federal Labor argues the state result should not be read as a verdict on the government.</p><span class="src">ABC News</span></li><li><h3><a href="https://www.abc.net.au/news/2026-11-27/asx-markets-business-news-live-updates/107430390" rel="noopener">RBA and rates pressure in focus</a></h3><p>ABC&#39;s markets blog reported the RBA has lifted rates five times, with commentary suggesting a further rise from 4.85% is possible. Sources differed on the near-term direction, so the outlook is unconfirmed.</p><span class="src">ABC News</span></li><li><h3><a href="https://www.abc.net.au/news/2026-11-27/asx-markets-business-news-live-updates/107430390" rel="noopener">ACCC warns about AI use during Black Friday sales</a></h3><p>The consumer watchdog issued a Black Friday warning related to AI, according to the ABC&#39;s business blog headline. Only the headline was seen, so details are not confirmed.</p><span class="src">ABC News</span></li><li><h3><a href="https://www.cotality.com/au/insights/articles/housing-downturn-broadens-as-brisbane-and-perth-lead-the-decline" rel="noopener">Home values fall for seventh straight month</a></h3><p>National values fell 1.2% in October, leaving them 6.7% below the March peak. Capital city values are down 8.1% over seven months, close to the 40-year record fall.</p><span class="src">Cotality</span></li></ul></div></section>
+<section class="sec" id="india"><h2><a href="#india">India top 5</a></h2><p class="missing">Not updated this morning. It will refresh in tomorrow’s brief.</p></section>
+<section class="sec" id="andhra"><h2><a href="#andhra">Andhra Pradesh top 5</a></h2><p class="missing">Not updated this morning. It will refresh in tomorrow’s brief.</p></section>
+<section class="sec" id="usstocks"><h2><a href="#usstocks">US stocks</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://thebostonreport.com/2026/11/28/stocks-black-friday-half-day-close-weekly-gains-november-27-2026" rel="noopener">Stocks surge in Black Friday half-day session</a></h3><p>The report says all 11 S&amp;P 500 sectors rose in the shortened 27 November session, led by tech and chips. The source is internally inconsistent and not independently confirmed, so figures should be checked.</p><span class="src">The Boston Report</span></article>
+<div></div></div></section>
+<section class="sec" id="austocks"><h2><a href="#austocks">AU stocks</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://swingfolio.com/daily/2026-11-27/afternoon" rel="noopener">WiseTech jumps 15% as ASX 200 gains</a></h3><p>WiseTech rose 15.08% on Friday as the ASX 200 lifted 0.8%, with gold miners up 3.78%. Mining, energy and tech led the market.</p><span class="src">Swingfolio</span></article>
+<ul class="list"><li><h3><a href="https://swingfolio.com/daily/2026-11-28/weekend" rel="noopener">ASX 200 posts a 2.8% weekly gain</a></h3><p>The index gained 2.80% over the week, with Materials up 7.56%. It remains about 5% below its 52-week high.</p><span class="src">Swingfolio</span></li><li><h3><a href="https://kalkine.com.au/news/daily-wrap/asx200-rebounds-as-technology-and-resources-lead-gains" rel="noopener">ASX200 rebounds on technology and resources</a></h3><p>A daily wrap noted a rebound led by technology and resources shares. The date is not confirmed, so treat it as background.</p><span class="src">Kalkine</span></li></ul></div></section>
+<section class="sec" id="property"><h2><a href="#property">Australian real estate top 5</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://wrenews.com/australia-home-values-october-2026-cotality-downturn/" rel="noopener">Capital city values near record 40-year fall</a></h3><p>Cotality data shows national values down 1.2% in October, with capital cities falling 8.1% in seven months, just short of the 8.2% record. Affordability and four rate rises are cited as drivers.</p><span class="src">WRE News</span></article>
+<ul class="list"><li><h3><a href="https://www.cotality.com/au/insights/articles/housing-downturn-broadens-as-brisbane-and-perth-lead-the-decline" rel="noopener">Brisbane and Perth lead the decline</a></h3><p>Brisbane values fell 2.0% in October and Perth 1.7%, both faster than Sydney&#39;s 1.6%. Cotality expects subdued conditions into 2027.</p><span class="src">Cotality</span></li><li><h3><a href="https://propertyinvestmentprofessionals.com.au/research-insights/cotality-home-value-index-october-2026-seventh-fall-brisbane-perth-lead" rel="noopener">Seventh consecutive monthly fall</a></h3><p>The October index fell 1.2%, leaving values 6.7% below March&#39;s peak. It matters for lending, equity and investor sentiment.</p><span class="src">Property Investment Professionals</span></li><li><h3><a href="https://propertyupdate.com.au/housing-downturn-broadens-as-brisbane-and-perth-lead-the-decline-latest-cotality-home-index-report/" rel="noopener">Home sales slump as activity weakens</a></h3><p>Cotality estimates sales over the past three months were 23% lower than a year earlier. Low confidence and cost-of-living pressure are weighing on buyers.</p><span class="src">Property Update</span></li><li><h3><a href="https://discover.cotality.com/hubfs/441896203/Gated-Content/AU-Housing-Chart-Pack-Oct-2026.pdf" rel="noopener">Cotality October housing chart pack</a></h3><p>Cotality&#39;s monthly chart pack collects October&#39;s price, sales and market data. The November index is expected in the first days of December.</p><span class="src">Cotality</span></li></ul></div></section>
+</main>
+<footer class="f"><span class="fm">The MrB Morning Brief</span>Written each morning by AI from public reporting. Summaries are paraphrased and may contain errors, so check the source before acting. Market content is information, not financial advice.</footer>
+</div></body></html>

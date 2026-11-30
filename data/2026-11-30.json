@@ -1,0 +1,265 @@
+{
+  "date": "2026-11-30",
+  "longDate": "Monday 30 November 2026",
+  "clock": "12:52 pm AEDT",
+  "generatedAt": "2026-11-30T01:52:11.571Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — Labor has taken a heavy defeat in the Victorian state election, while Salesforce's Braze acquisition and a deepening Australian housing downturn dominate business news.",
+  "highlights": [
+    {
+      "label": "Victorian election",
+      "text": "Federal Labor is reflecting on lessons after a heavy loss in the weekend's Victorian state election, per ABC News."
+    },
+    {
+      "label": "Salesforce-Braze",
+      "text": "Salesforce has agreed to buy Braze for about US$5.66 billion, with closing expected in its fiscal 2028."
+    },
+    {
+      "label": "Housing downturn",
+      "text": "Cotality reports national home values fell 1.2% in October, a seventh straight monthly decline."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Anchor your wake-up time",
+        "body": "Pick a wake-up time you can keep within about an hour every day, including weekends. A steady rhythm helps your body clock settle and usually makes sleep easier. Pair it with a few minutes of daylight soon after waking."
+      },
+      "quote": {
+        "text": "Do what you can, with what you have, where you are.",
+        "author": "Theodore Roosevelt (popularised by him; he credited it to Squire Bill Widener)"
+      }
+    },
+    "martech": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce agrees to acquire Braze",
+          "url": "https://cdp.com/articles/salesforce-braze-acquisition/",
+          "source": "CDP.com",
+          "summary": "Salesforce agreed on 20 October to buy Braze for about US$5.66 billion, or US$47.50 a share in cash. The deal still needs shareholder and regulatory approval, and affects marketers weighing customer engagement platforms."
+        },
+        {
+          "title": "What the Braze deal means for ESPs and CEPs",
+          "url": "https://www.martechtherapy.com/who-gets-to-own-the-customer-loop/",
+          "source": "MarTech Therapy",
+          "summary": "Commentary examines how the Salesforce-Braze deal could reshape competition among email service and customer engagement providers. Buyers may need to reassess vendor lock-in and roadmaps."
+        },
+        {
+          "title": "HubSpot's Halligan returns as CEO",
+          "url": "https://futurumgroup.com/insights/halligan-returns-as-hubspot-ceo-to-rebuild-around-ai-agents",
+          "source": "Futurum",
+          "summary": "HubSpot announced on 12 November that Yamini Rangan stepped down as CEO, with co-founder Brian Halligan returning to the role. He plans to rebuild the company around AI agents, though pricing for them is not yet detailed."
+        },
+        {
+          "title": "Adobe puts CX Enterprise Coworker into third-party AI tools",
+          "url": "https://www.cdpinstitute.org/news/archive/2026/11/",
+          "source": "CDP Institute",
+          "summary": "Adobe made its CX Enterprise Coworker available inside ChatGPT, Claude, Microsoft Copilot, Databricks Genie and Gemini for business. It signals marketing workflows moving into general AI assistants."
+        },
+        {
+          "title": "Klaviyo's email AI agent reaches general availability",
+          "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
+          "source": "MarTech",
+          "summary": "Klaviyo released its email marketing agent to general availability, able to build multi-message flows from simple text prompts. The item is dated 29 October, so it is older than 48 hours."
+        }
+      ]
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce to acquire Braze",
+          "url": "https://cdp.com/articles/salesforce-braze-acquisition/",
+          "source": "CDP.com",
+          "summary": "The roughly US$5.66 billion cash deal was announced on 20 October and is expected to close in Salesforce's fiscal 2028. It would add a major engagement platform to Marketing Cloud's portfolio."
+        },
+        {
+          "title": "Salesforce disables Conga integrations over suspicious activity",
+          "url": "https://www.salesforceben.com/category/news/",
+          "source": "Salesforce Ben",
+          "summary": "Salesforce Ben reported on 26 November that Salesforce switched off Conga integrations after suspicious activity. Admins relying on Conga should check their connections; only the headline was seen."
+        },
+        {
+          "title": "Agentforce Coworker offered to SMBs at no extra cost",
+          "url": "https://www.salesforceben.com/category/news/",
+          "source": "Salesforce Ben",
+          "summary": "A 24 November report says small and mid-sized businesses can use Agentforce Coworker without additional charge. This lowers the barrier to trying Salesforce's AI teammate."
+        },
+        {
+          "title": "Salesforce buys AI customer research firm Listen Labs",
+          "url": "https://www.salesforceben.com/salesforce-acquires-ai-customer-research-company-listen-labs/",
+          "source": "Salesforce Ben",
+          "summary": "Salesforce has acquired Listen Labs, an AI customer research company. It points to further investment in AI-driven customer insight."
+        },
+        {
+          "title": "Dreamforce '26 announcements recapped",
+          "url": "https://www.salesforceben.com/biggest-dreamforce-26-announcements-everything-in-a-nutshell/",
+          "source": "Salesforce Ben",
+          "summary": "The recap covers the AIforce launch, spanning Claudeforce, Slackforce and Agentforce Coworker. It sets the product direction admins and marketers will be working with."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "unknown",
+      "statusNote": "No live status data for the last 48 hours could be retrieved; the Salesforce Trust site should be checked directly for current APAC/AU incidents and maintenance.",
+      "items": [
+        {
+          "title": "Global Salesforce outage during Dreamforce (16 September)",
+          "url": "https://www.theregister.com/2026/09/16/salesforce-staggers-back-to-feet-after-global-outage/5296800",
+          "source": "The Register",
+          "summary": "A global outage disrupted logins and APIs across many instances for roughly seven and a half hours. This is older than 48 hours and is included for context only."
+        },
+        {
+          "title": "Salesforce hit by global service disruption at Dreamforce",
+          "url": "https://www.salesforceben.com/salesforce-hit-by-global-service-disruption-during-dreamforce-2026/",
+          "source": "Salesforce Ben",
+          "summary": "Salesforce Ben covered the same September disruption. No current AU-instance incident was confirmed in searches."
+        }
+      ]
+    },
+    "australia": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Victorian election results come in",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/results",
+          "source": "ABC News",
+          "summary": "ABC's live results page shows Liberal gains from Labor in seats such as Ringwood, Point Cook and Pakenham after Saturday's 28 November vote. A final overall tally was not confirmed in available results."
+        },
+        {
+          "title": "Federal Labor looks for lessons after Victorian defeat",
+          "url": "https://www.abc.net.au/news/2026-11-30/federal-politics-live-blog-november-30/107435324",
+          "source": "ABC News",
+          "summary": "Frontbencher Tim Ayres said no vote can be taken for granted, while Opposition Leader Angus Taylor said voters have put Anthony Albanese on notice. Federal Labor argues the state result should not be read as a verdict on the government."
+        },
+        {
+          "title": "RBA and rates pressure in focus",
+          "url": "https://www.abc.net.au/news/2026-11-27/asx-markets-business-news-live-updates/107430390",
+          "source": "ABC News",
+          "summary": "ABC's markets blog reported the RBA has lifted rates five times, with commentary suggesting a further rise from 4.85% is possible. Sources differed on the near-term direction, so the outlook is unconfirmed."
+        },
+        {
+          "title": "ACCC warns about AI use during Black Friday sales",
+          "url": "https://www.abc.net.au/news/2026-11-27/asx-markets-business-news-live-updates/107430390",
+          "source": "ABC News",
+          "summary": "The consumer watchdog issued a Black Friday warning related to AI, according to the ABC's business blog headline. Only the headline was seen, so details are not confirmed."
+        },
+        {
+          "title": "Home values fall for seventh straight month",
+          "url": "https://www.cotality.com/au/insights/articles/housing-downturn-broadens-as-brisbane-and-perth-lead-the-decline",
+          "source": "Cotality",
+          "summary": "National values fell 1.2% in October, leaving them 6.7% below the March peak. Capital city values are down 8.1% over seven months, close to the 40-year record fall."
+        }
+      ]
+    },
+    "india": {
+      "ok": false,
+      "error": "Searches returned no reliable India national stories from the last 48 hours."
+    },
+    "andhra": {
+      "ok": false,
+      "error": "Searches returned no reliably dated Andhra Pradesh stories from the last 48 hours."
+    },
+    "usstocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "S&P 500 (preliminary, unverified)",
+          "value": "7,297.49",
+          "change": "+1.60%"
+        },
+        {
+          "label": "Nasdaq Composite (preliminary, unverified)",
+          "value": "24,129.50",
+          "change": "+2.31%"
+        },
+        {
+          "label": "Dow Jones (level not found)",
+          "value": "n/a",
+          "change": "+1.18%"
+        }
+      ],
+      "items": [
+        {
+          "title": "Stocks surge in Black Friday half-day session",
+          "url": "https://thebostonreport.com/2026/11/28/stocks-black-friday-half-day-close-weekly-gains-november-27-2026",
+          "source": "The Boston Report",
+          "summary": "The report says all 11 S&P 500 sectors rose in the shortened 27 November session, led by tech and chips. The source is internally inconsistent and not independently confirmed, so figures should be checked."
+        }
+      ]
+    },
+    "austocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "ASX 200 (close, Fri 27 Nov)",
+          "value": "8,833.6",
+          "change": "+0.80%"
+        },
+        {
+          "label": "AUD/USD",
+          "value": "not found",
+          "change": "n/a"
+        }
+      ],
+      "items": [
+        {
+          "title": "WiseTech jumps 15% as ASX 200 gains",
+          "url": "https://swingfolio.com/daily/2026-11-27/afternoon",
+          "source": "Swingfolio",
+          "summary": "WiseTech rose 15.08% on Friday as the ASX 200 lifted 0.8%, with gold miners up 3.78%. Mining, energy and tech led the market."
+        },
+        {
+          "title": "ASX 200 posts a 2.8% weekly gain",
+          "url": "https://swingfolio.com/daily/2026-11-28/weekend",
+          "source": "Swingfolio",
+          "summary": "The index gained 2.80% over the week, with Materials up 7.56%. It remains about 5% below its 52-week high."
+        },
+        {
+          "title": "ASX200 rebounds on technology and resources",
+          "url": "https://kalkine.com.au/news/daily-wrap/asx200-rebounds-as-technology-and-resources-lead-gains",
+          "source": "Kalkine",
+          "summary": "A daily wrap noted a rebound led by technology and resources shares. The date is not confirmed, so treat it as background."
+        }
+      ]
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Capital city values near record 40-year fall",
+          "url": "https://wrenews.com/australia-home-values-october-2026-cotality-downturn/",
+          "source": "WRE News",
+          "summary": "Cotality data shows national values down 1.2% in October, with capital cities falling 8.1% in seven months, just short of the 8.2% record. Affordability and four rate rises are cited as drivers."
+        },
+        {
+          "title": "Brisbane and Perth lead the decline",
+          "url": "https://www.cotality.com/au/insights/articles/housing-downturn-broadens-as-brisbane-and-perth-lead-the-decline",
+          "source": "Cotality",
+          "summary": "Brisbane values fell 2.0% in October and Perth 1.7%, both faster than Sydney's 1.6%. Cotality expects subdued conditions into 2027."
+        },
+        {
+          "title": "Seventh consecutive monthly fall",
+          "url": "https://propertyinvestmentprofessionals.com.au/research-insights/cotality-home-value-index-october-2026-seventh-fall-brisbane-perth-lead",
+          "source": "Property Investment Professionals",
+          "summary": "The October index fell 1.2%, leaving values 6.7% below March's peak. It matters for lending, equity and investor sentiment."
+        },
+        {
+          "title": "Home sales slump as activity weakens",
+          "url": "https://propertyupdate.com.au/housing-downturn-broadens-as-brisbane-and-perth-lead-the-decline-latest-cotality-home-index-report/",
+          "source": "Property Update",
+          "summary": "Cotality estimates sales over the past three months were 23% lower than a year earlier. Low confidence and cost-of-living pressure are weighing on buyers."
+        },
+        {
+          "title": "Cotality October housing chart pack",
+          "url": "https://discover.cotality.com/hubfs/441896203/Gated-Content/AU-Housing-Chart-Pack-Oct-2026.pdf",
+          "source": "Cotality",
+          "summary": "Cotality's monthly chart pack collects October's price, sales and market data. The November index is expected in the first days of December."
+        }
+      ]
+    }
+  }
+}
