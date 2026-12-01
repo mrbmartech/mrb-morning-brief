@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-01",
+  "longDate": "Tuesday 1 December 2026",
+  "clock": "8:19 pm AEDT",
+  "generatedAt": "2026-12-01T09:19:32.546Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — Cotality reports Australian home values fell 1.7% in November, the steepest downturn on record, while Wall Street rebounded on the last day of a weak month.",
+  "highlights": [
+    {
+      "label": "Housing slump",
+      "text": "Cotality says national home values fell 1.7% in November, sitting 8.5% below the April peak."
+    },
+    {
+      "label": "Wall Street rebound",
+      "text": "US stocks rallied on 30 November, led by tech, though the S&P 500 still had its worst month since March."
+    },
+    {
+      "label": "India quota vote",
+      "text": "Parliament faces votes on women's reservation and delimitation bills, with the BJP whipping MPs to attend from 30 November to 3 December."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Walk-and-talk one call today",
+        "body": "Pick one phone or video call that does not need a screen and take it on foot, indoors or out. Even 10 to 15 minutes of easy walking breaks up sitting time and can help clear your head. Keep your pace comfortable so you can speak normally."
+      },
+      "quote": {
+        "text": "Success is the sum of small efforts, repeated day in and day out.",
+        "author": "Robert Collier"
+      }
+    },
+    "martech": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Daily martech and AI roundup flags AI-agent traffic surge",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-november-30-2026",
+          "source": "The Agile Brand Guide",
+          "summary": "Recent roundups report that the share of AI-agent visits that sign in, book or buy rose sharply, and that bot traffic posing as AI agents grew rapidly. Marketers may need to rethink analytics and security as agents become a meaningful audience. Figures are as reported by the roundup and not independently confirmed."
+        },
+        {
+          "title": "Mailchimp reportedly being acquired by Bending Spoons",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-november-24-2026/",
+          "source": "The Agile Brand Guide",
+          "summary": "A martech roundup reports Bending Spoons agreed to buy Mailchimp for US$3.68 billion. Not independently confirmed here; a deal of this size could shift the email platform market."
+        },
+        {
+          "title": "Adobe pushes agentic AI deeper into GenStudio content workflows",
+          "url": "https://solutionsreview.com/crm/2026/11/13/top-martech-news-from-the-week-of-november-13th/",
+          "source": "Solutions Review",
+          "summary": "Adobe added agentic AI capabilities to its content production tools, alongside updates from ActiveCampaign and Sprout Social. This is from mid-November, the most recent consolidated roundup found."
+        },
+        {
+          "title": "Gartner survey: AI takes about 15% of CMO budgets",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-november-27-2026/",
+          "source": "The Agile Brand Guide",
+          "summary": "Gartner's 2026 CMO Spend Survey, as cited in a roundup, puts the average AI allocation at 15.3% of marketing budgets. It shows how much budget is shifting towards AI tooling."
+        },
+        {
+          "title": "MarTech.org tracks latest AI-powered martech releases",
+          "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
+          "source": "MarTech.org",
+          "summary": "MarTech.org keeps a running list of AI-driven product launches across the martech stack. No specific Braze, HubSpot or inbox-provider changes were found in the last 48 hours."
+        }
+      ]
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce and Microsoft launch Copilotforce",
+          "url": "https://www.salesforce.com/news/stories/copilotforce-announcement/",
+          "source": "Salesforce Newsroom",
+          "summary": "Announced at Microsoft Ignite on 17 November, Copilotforce brings Salesforce customer context and sales workflows into Microsoft Copilot and Teams. It lets sales teams use Salesforce data without leaving Microsoft tools."
+        },
+        {
+          "title": "Salesforce expands AWS integrations for AI tools",
+          "url": "https://salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/?bc=HL",
+          "source": "Salesforce Newsroom",
+          "summary": "A 30 November announcement covers Salesforce capabilities in AWS Quick and AWS agents in Slack, with some parts in beta and others generally available. It extends Salesforce data into more AI tools."
+        },
+        {
+          "title": "Agentforce Coworker usage reportedly up 21x in three months",
+          "url": "https://digestai.news/topic/salesforce",
+          "source": "DigestAI",
+          "summary": "An aggregator reports sharp growth in Agentforce Coworker usage and a no-extra-cost offer for small businesses. These are secondary reports and not independently confirmed."
+        },
+        {
+          "title": "Salesforce reportedly cutting more jobs",
+          "url": "https://goodallresearch.com/salesforce-layoffs",
+          "source": "Goodall Research",
+          "summary": "Business Insider reportedly said on 17 November that Salesforce had begun another round of cuts, with scope undisclosed. Not independently confirmed."
+        },
+        {
+          "title": "Salesforce third-quarter earnings due around now",
+          "url": "https://pluang.com/en/news-feed/salesforce-kuat-dan-murah-menjelang-laporan-keuangan",
+          "source": "Pluang",
+          "summary": "Sources conflict on timing, with one pointing to 2 December, so check the investor page for the confirmed date. Shares are reportedly down about 25.6% this year."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "unknown",
+      "statusNote": "No Salesforce incident or planned APAC maintenance for the next 7 days could be confirmed; check trust.salesforce.com directly.",
+      "items": []
+    },
+    "australia": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Home values suffer steepest fall on record",
+          "url": "https://www.cotality.com/au/insights/articles/australian-home-values-post-largest-decline-in-at-least-40-years",
+          "source": "Cotality",
+          "summary": "Cotality says national home values fell 1.7% in November and are 8.5% below the April peak, the biggest downturn in records back to the mid-1980s. It attributes the slide to higher interest rates and weaker sentiment."
+        },
+        {
+          "title": "Labor reeling after Victorian election defeat",
+          "url": "https://www.sbs.com.au/news/article/federal-labor-victorian-election-defeat-albanese/ytqzpuosn",
+          "source": "SBS News",
+          "summary": "Labor figures have reacted to a heavy state election loss in Victoria, with Tanya Plibersek saying the party was 'smashed'. The result is feeding pressure on Anthony Albanese federally."
+        },
+        {
+          "title": "Parliament rises for 2026 after passing gas reservation scheme",
+          "url": "https://cathnews.com/2026/11/30/parliament-finishes-sitting-for-2026-after-challenging-year/",
+          "source": "CathNews",
+          "summary": "The House passed the government's gas reservation scheme, closing out the final sitting week of the year. Polls opened the week showing voters losing faith in the government."
+        },
+        {
+          "title": "RBA expected to hold at 4.85% on 8 December",
+          "url": "https://www.aussie.com.au/insights/news/expert-predictions-rba-rates/",
+          "source": "Aussie",
+          "summary": "After raising the cash rate to 4.85% on 3 November, its fifth hike this year, the RBA is widely expected to hold at its next meeting. Market pricing and surveyed economists point to no change."
+        },
+        {
+          "title": "ASX 200 gains 1.1% to a two-week high",
+          "url": "https://sharetrader.com.au/news/2026-11-30-asx-200-gains-95-4-points-to-finish-november-in-positive-territory",
+          "source": "Sharetrader",
+          "summary": "The benchmark closed at 8,929.0 on Monday, a third straight rise led by tech, materials and financials. Wisetech Global jumped about 7.7%."
+        }
+      ]
+    },
+    "india": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Women's quota and delimitation bills head for votes",
+          "url": "https://enewsinsight.com/tni-morning-news-headlines-november-30-2026/",
+          "source": "TNI Morning News",
+          "summary": "The BJP issued a three-line whip for Lok Sabha MPs to attend from 30 November to 3 December as Modi urged cross-party support for the 33% women's quota. The outcome will shape the 2029 seat map."
+        },
+        {
+          "title": "Winter session expected in early December",
+          "url": "https://ianslive.in/winter-session-of-parliament-likely-to-start-in-first-week-of-dec--20261115210003",
+          "source": "IANS",
+          "summary": "Reports said the winter session would likely begin in the first week of December, with the constitutional amendment on women's reservation and delimitation at the top of the agenda. Dates were not officially announced in those reports."
+        },
+        {
+          "title": "Bill would expand Lok Sabha to 850 seats",
+          "url": "https://www.indiatvnews.com/news/india/parliament-winter-session-likely-in-december-s-first-week-delimitation-bill-tops-agenda-2026-11-15-1059520",
+          "source": "India TV News",
+          "summary": "The proposed amendment would raise the Lok Sabha's strength to 850 after delimitation to enable women's reservation. Opposition friction is expected, including over the Chief Election Commissioner."
+        },
+        {
+          "title": "Opposition and long gap before session criticised",
+          "url": "https://www.oneindia.com/india/parliament-winter-session-2026-why-has-the-centre-not-announced-dates-even-after-103-days-8268307.html",
+          "source": "Oneindia",
+          "summary": "The gap since the monsoon session ended has passed the roughly 95-day average. INDIA bloc leaders met at Mallikarjun Kharge's office over the delimitation bills."
+        },
+        {
+          "title": "US officials in India for trade pact talks",
+          "url": "https://enewsinsight.com/tni-morning-news-headlines-november-30-2026/",
+          "source": "TNI Morning News",
+          "summary": "A US official team met Indian counterparts on a trade agreement. In cricket, India face a 418-run target on day four of the second Test against New Zealand."
+        }
+      ]
+    },
+    "andhra": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Naidu readies welcome for Modi's 4 December Tirupati visit",
+          "url": "https://www.thehansindia.com/news/cities/tirupathi/cm-chandrababu-directs-officials-for-wide-range-of-arrangements-for-visit-to-tirupati-1147469",
+          "source": "The Hans India",
+          "summary": "The chief minister has directed arrangements for a women's welcome near Tirupati airport for the prime minister's visit on 4 December. It is linked to the Women's Reservation Bill."
+        },
+        {
+          "title": "Naidu welcomes discharge of attacked Raptadu schoolgirl",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-welcomes-discharge-of-raptadu-schoolgirl-assures-continued-support-2009685",
+          "source": "Deccan Chronicle",
+          "summary": "The girl, attacked in her classroom in Anantapur district on 31 October, has been discharged from a Bengaluru hospital. Naidu promised continued support."
+        },
+        {
+          "title": "YSRCP open to backing delimitation bill",
+          "url": "https://www.deccanherald.com/india/andhra-pradesh",
+          "source": "Deccan Herald",
+          "summary": "YSRCP said on 27 November it would support the bill if it provides a 50% increase in seats, but wants to see the draft first. Link is to a section page; details not independently confirmed."
+        },
+        {
+          "title": "Cyclone watch and stranded fishing boat on the coast",
+          "url": "https://www.thenewsminute.com/andhra-pradesh",
+          "source": "The News Minute",
+          "summary": "A headline on the outlet's state page refers to another cyclone heading towards Andhra, with no confirmed timing. Seven fishermen were reported safe off the Kakinada coast around 25 November."
+        },
+        {
+          "title": "Amaravati remains the state's development focus",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-asserts-amaravatis-status-as-sole-capital-of-state-1947774",
+          "source": "Deccan Chronicle",
+          "summary": "Naidu has repeatedly asserted Amaravati as the sole capital while construction continues. This is an older report used as background because no newer Amaravati story surfaced."
+        }
+      ]
+    },
+    "usstocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "S&P 500",
+          "value": "7,344.73",
+          "change": "+0.65%"
+        },
+        {
+          "label": "Nasdaq Composite",
+          "value": "24,479.21",
+          "change": "+1.45%"
+        },
+        {
+          "label": "Dow Jones",
+          "value": "50,823.73",
+          "change": "+0.10%"
+        }
+      ],
+      "items": [
+        {
+          "title": "AI stocks rebound but November is the worst since 2008 for some indexes",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
+          "source": "The Motley Fool",
+          "summary": "Tech shares bounced on 30 November, but the S&P 500 and Nasdaq still posted a heavy monthly loss. Aggregators differ on exact closing figures, so the snapshot is preliminary."
+        },
+        {
+          "title": "S&P 500 posts strongest single-day gain in weeks",
+          "url": "https://247wallst.com/cards/risk-appetite-came-roaring-back-on-the-last-day-of-november-gspc-market-bell-01m8q4atrn1ey29c6ex5dbxwpv",
+          "source": "24/7 Wall St.",
+          "summary": "Risk appetite returned on the last day of November. Reports put the month's S&P 500 loss near 3.1%, its worst since March."
+        },
+        {
+          "title": "Nasdaq jumps as AI trade rebounds into jobs data",
+          "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
+          "source": "Vista P Global",
+          "summary": "Cybersecurity and AI names led, with Summit Therapeutics surging. Investors now turn to jobs data."
+        },
+        {
+          "title": "Anthropic shares jump on MSCI index inclusion",
+          "url": "https://eurasiabusinessnews.com/2026/12/01/u-s-stock-market-today-november-30-2026-nasdaq-leads-as-tech-rally-rolls-on-oil-at-84-and-gold-at-3665/",
+          "source": "Eurasia Business News",
+          "summary": "One report says Anthropic rose about 16% to US$106.45 on inclusion in an MSCI large-cap index. Oil was cited near US$84 and gold near US$3,665; not independently confirmed."
+        },
+        {
+          "title": "Futures rise after third straight monthly S&P loss",
+          "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+          "source": "CNBC",
+          "summary": "Futures pointed higher after the S&P 500's third consecutive monthly decline. Markets look to jobs data this week."
+        }
+      ]
+    },
+    "austocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "ASX 200 (Mon 30 Nov close)",
+          "value": "8,929.0",
+          "change": "+1.08%"
+        }
+      ],
+      "items": [
+        {
+          "title": "ASX 200 rises for a third session",
+          "url": "https://sharetrader.com.au/news/2026-11-30-asx-200-gains-95-4-points-to-finish-november-in-positive-territory",
+          "source": "Sharetrader",
+          "summary": "The index closed at 8,929.0, up 95.4 points, with tech, materials and financials leading. Sources disagree on the November monthly result, so treat it cautiously."
+        },
+        {
+          "title": "ASX 200 hits two-week high with RBA's Bullock in focus",
+          "url": "https://www.brecorder.com/news/40451275/australia-shares-ends-at-two-week-high-rbas-bullock-in-focus",
+          "source": "Business Recorder",
+          "summary": "Australian shares reached their highest close in about two weeks. Attention is on RBA Governor Michele Bullock's comments."
+        },
+        {
+          "title": "RBA decision due 8 December, hold expected",
+          "url": "https://www.aussie.com.au/insights/news/expert-predictions-rba-rates/",
+          "source": "Aussie",
+          "summary": "Market pricing implies about a 97% chance of a hold at 4.85%. The cash rate was lifted on 3 November in a split vote."
+        },
+        {
+          "title": "Wisetech jumps on AI savings forecast",
+          "url": "https://www.instaforex.com/forex-news/3311087",
+          "source": "InstaForex",
+          "summary": "Wisetech Global rose about 7.7% after projecting large AI-driven savings for customers. The rally also tracked firmer US futures."
+        },
+        {
+          "title": "Cotality home value fall weighs on housing-linked stocks' outlook",
+          "url": "https://www.cotality.com/au/insights/articles/australian-home-values-post-largest-decline-in-at-least-40-years",
+          "source": "Cotality",
+          "summary": "Home values fell 1.7% in November, adding pressure on banks and developers. No AUD/USD or ASX futures figure could be confirmed."
+        }
+      ]
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "National home values down 1.7% in November",
+          "url": "https://www.cotality.com/au/insights/articles/australian-home-values-post-largest-decline-in-at-least-40-years",
+          "source": "Cotality",
+          "summary": "Values sit 8.5% below the April peak, with the median dwelling at about A$867,835. It is the largest downturn in records back to the mid-1980s."
+        },
+        {
+          "title": "Further 5% to 9% fall possible, Cotality says",
+          "url": "https://nglobenews.com/en/article/sydney-home-values-largest-fall-40-years-november-2026-11-30",
+          "source": "N Globe News",
+          "summary": "Research head Gerard Burg said values could fall a further 5% to 9% and stay subdued into 2027. No recovery is expected until the RBA begins cutting."
+        },
+        {
+          "title": "Brisbane and Perth lead the declines, Melbourne most resilient",
+          "url": "https://time.news/australia-property-prices-fall-1-7-cotality-says/",
+          "source": "Time News",
+          "summary": "Brisbane fell 3.0% and Perth 2.5% in November, while Sydney dropped 2.0% and Melbourne 0.9%. Melbourne's relative resilience matters for Victorian buyers."
+        },
+        {
+          "title": "Sydney Morning Herald cites a 1.9% fall",
+          "url": "https://au.headtopics.com/news/forty-year-slump-home-values-suffer-like-it-s-the-1980s-90314631",
+          "source": "HeadTopics",
+          "summary": "Some outlets quote a 1.9% decline, which appears to reflect combined capitals rather than the 1.7% national figure. Reports differ on whether this is the seventh or eighth straight monthly fall."
+        },
+        {
+          "title": "RBA hold expected on 8 December after November hike",
+          "url": "https://www.aussie.com.au/insights/news/expert-predictions-rba-rates/",
+          "source": "Aussie",
+          "summary": "The cash rate is 4.85% after five hikes this year. A hold would keep borrowing costs elevated, which Cotality links to falling prices."
+        }
+      ]
+    }
+  }
+}
