@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-03",
+  "longDate": "Thursday 3 December 2026",
+  "clock": "2:59 am AEDT",
+  "generatedAt": "2026-12-02T15:59:59.350Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — Labor is reviewing its Victorian election wipe-out as home values post their biggest monthly fall in decades, while the ASX 200 closed up 0.76%.",
+  "highlights": [
+    {
+      "label": "Labor fallout",
+      "text": "Labor has tapped its national secretary to review the Victorian election wipe-out as Albanese's polling hits record lows."
+    },
+    {
+      "label": "Home values slump",
+      "text": "Cotality reports national home values fell 1.7% in November, the largest monthly drop in records back to the mid-1980s."
+    },
+    {
+      "label": "Conga disabled",
+      "text": "Salesforce has switched off Conga integrations after suspicious activity, stopping document, quote and contract generation for affected customers."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Try a 20-20-20 eye break",
+        "body": "Every 20 minutes of screen time, look at something about six metres away for 20 seconds. It is a simple way to ease eye strain and gives you a natural prompt to relax your shoulders and unclench your jaw. Pair it with a slow breath to make it a mini reset."
+      },
+      "quote": {
+        "text": "You don't have to be great to start, but you have to start to be great.",
+        "author": "Zig Ziglar"
+      }
+    },
+    "martech": {
+      "ok": true,
+      "items": [
+        {
+          "title": "HubSpot opens Inbound Agent public beta",
+          "url": "https://www.martechnotes.com/hubspot-puts-inbound-agent-into-public-beta-with-credit-based-lead-qualification/",
+          "source": "Martech Notes",
+          "summary": "HubSpot launched its AI website agent in public beta on 1 December, qualifying leads using CRM context and charging via HubSpot Credits based on the highest qualification outcome in each conversation. It signals the shift to outcome-based pricing for AI features."
+        },
+        {
+          "title": "Salesforce's Braze deal puts marketers at a crossroads",
+          "url": "https://digiday.com/marketing/salesforces-5-7-billion-braze-deal-puts-marketers-at-an-ecosystem-crossroads/",
+          "source": "Digiday",
+          "summary": "Coverage of Salesforce's planned US$5.7 billion Braze acquisition, announced on 20 October, continues to examine ecosystem consolidation. Salesforce expects the deal to close in its fiscal 2028, so marketers face a long period of uncertainty."
+        },
+        {
+          "title": "Adobe reports record Cyber Monday spend",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-1-2026/",
+          "source": "The Agile Brand Guide",
+          "summary": "Adobe reported US Cyber Monday online spend of US$15.6 billion, up 9.5% year on year, with AI-referred traffic generating 103% more revenue per visit. The figures show AI-driven discovery becoming material for retail marketers."
+        },
+        {
+          "title": "Adobe Journey Optimizer degraded for 13 hours",
+          "url": "https://www.martechnotes.com/adobe-resolves-journey-optimizer-performance-degradation-after-13-hours/",
+          "source": "Martech Notes",
+          "summary": "A performance problem in Adobe Journey Optimizer began around 14:49 UTC on 30 November and was resolved at 04:03 UTC on 1 December. Teams running time-sensitive journeys may want to check for delayed sends."
+        },
+        {
+          "title": "Bloomreach adds custom skills to its Marketing agent",
+          "url": "https://www.martechnotes.com/bloomreach-marketing-release-1-322-adds-custom-skills-and-expanded-recommendation-engines/",
+          "source": "Martech Notes",
+          "summary": "Release 1.322 adds reusable custom skills, expanded email generation and recommendation features, and rolls out from 2 to 7 December. It reflects vendors moving from AI assistants towards configurable agents."
+        }
+      ]
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce disables Conga integrations",
+          "url": "https://www.salesforceben.com/salesforce-disables-conga-integrations-after-suspicious-activity/",
+          "source": "Salesforce Ben",
+          "summary": "Salesforce disabled connections between customer orgs and Conga's connected app after spotting suspicious activity tied to Conga's credential store. Integrations stay off until Conga completes remediation, disrupting document and contract workflows."
+        },
+        {
+          "title": "Another round of Salesforce layoffs reported",
+          "url": "https://www.salesforceben.com/more-salesforce-layoffs-just-three-months-after-last-wave/",
+          "source": "Salesforce Ben",
+          "summary": "Salesforce has begun a fresh round of layoffs, according to internal communications, just three months after the previous wave. Exact numbers were not given in the search results."
+        },
+        {
+          "title": "Agentforce Coworker comes to SMB suites at no extra cost",
+          "url": "https://www.salesforceben.com/salesforce-offers-agentforce-coworker-at-no-extra-cost-to-smbs/",
+          "source": "Salesforce Ben",
+          "summary": "Salesforce is including Agentforce Coworker in its Starter and Pro Suites without additional charge. The move pushes AI agents further into the small-business market."
+        },
+        {
+          "title": "Dreamforce 2026 announcements recap",
+          "url": "https://www.salesforceben.com/biggest-dreamforce-26-announcements-everything-in-a-nutshell/",
+          "source": "Salesforce Ben",
+          "summary": "Salesforce Ben's roundup covers the main Dreamforce 2026 launches, including Koa, a CRM-specific reasoning model. Older than 48 hours, but it remains the best summary of the product direction."
+        },
+        {
+          "title": "Salesforce's Braze acquisition and what buyers should do",
+          "url": "https://cdp.com/articles/salesforce-braze-acquisition/",
+          "source": "CDP.com",
+          "summary": "Analysis of Salesforce's planned Braze purchase, which is expected to complement Marketing Cloud, Data 360 and Agentforce. Closing is expected in Salesforce's fiscal 2028; the deal dates from 20 October."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "issues",
+      "statusNote": "An ongoing Salesforce security advisory has disabled Conga integrations; no APAC-specific Marketing Cloud, Sales/Service Cloud or Data Cloud outage was found, and no planned maintenance was confirmed.",
+      "items": [
+        {
+          "title": "Security advisory: Conga connected applications disabled",
+          "url": "https://status.salesforce.com/generalmessages/20000281",
+          "source": "Salesforce Trust",
+          "summary": "Salesforce disabled Conga connected applications and managed packages as a precaution, saying the cause was not a flaw in its core platform. The advisory is still marked ongoing, so document generation and signing through Conga may be unavailable."
+        },
+        {
+          "title": "Conga outage affects document generation",
+          "url": "https://mindblaze.ai/blog/conga-composer-outage-salesforce-document-generation/",
+          "source": "MindBlaze",
+          "summary": "Conga reportedly detected unauthorised network access on 25 November and took products offline the next day. Batch jobs and scheduled document emails may also be affected; not independently confirmed."
+        }
+      ]
+    },
+    "australia": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Labor reviews Victorian election wipe-out",
+          "url": "https://www.abc.net.au/news/2026-12-02/federal-politics-live-blog-december-2/107157676",
+          "source": "ABC News",
+          "summary": "Labor has tapped its national secretary to review the Victorian election result, with Albanese calling it largely a verdict on a 12-year state government. He insists his caucus is united."
+        },
+        {
+          "title": "Coalition wins Victorian election in landslide",
+          "url": "https://www.abc.net.au/news/2026-11-28/victorian-election-live-updates-voting-results-seat-count/107418038",
+          "source": "ABC News",
+          "summary": "The Coalition ended 12 years of Labor rule in Victoria, with Liberal leader Jess Wilson set to become premier. Seat counts were still changing in the live coverage, so final numbers may differ."
+        },
+        {
+          "title": "Albanese's polling falls to record low",
+          "url": "https://www.news24.com.au/politics/australian-politics/rock-bottom-albanese-government-crashes-as-labor-reels-from-victorian-wipeout-pms-popularity-hits-new-low/news-story/3bf86c6f6bca62f3cce464e44db0ede8",
+          "source": "News24 Australia",
+          "summary": "A post-election poll reportedly has Labor's primary vote at a record-low 24 per cent and the Coalition's core support just one point behind. The result adds pressure on the federal government."
+        },
+        {
+          "title": "GDP growth slows to 1.9% annually",
+          "url": "https://www.standard.net.au/story/9401811/economy-sputters-as-rba-rate-hikes-squeeze-households/",
+          "source": "The Standard",
+          "summary": "September-quarter GDP rose 0.3%, below expectations, with annual growth slowing to 1.9% as rate rises squeeze households. RBA Governor Michele Bullock said inflation remains uncomfortably high."
+        },
+        {
+          "title": "Joyce accuses government of arrogance",
+          "url": "https://wisevoter.com/world/au/2026/12/02/joyce-accuses-albanese-government-arrogance-victoria",
+          "source": "Wisevoter",
+          "summary": "Barnaby Joyce criticised the Albanese government as arrogant in the wake of the Victorian result. The comments reflect the opposition's push to capitalise on Labor's slump."
+        }
+      ]
+    },
+    "india": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Lok Sabha passes women's reservation and delimitation bills",
+          "url": "https://menafn.com/1112049499/Lok-Sabha-Passes-Key-Bills-On-Womens-Reservation-And-Delimitation",
+          "source": "MENAFN",
+          "summary": "The Lok Sabha passed the Constitution (132nd Amendment) Bill carrying the 33 per cent women's quota, plus delimitation legislation, on 1 December. Reported vote counts vary between 363 and 366 in favour."
+        },
+        {
+          "title": "Rajya Sabha takes up delimitation and women's quota bills",
+          "url": "https://www.india.com/news/india/special-parliament-session-live-rajya-sabha-lok-sabha-delimitation-bill-women-reservation-india-bloc-amit-shah-narendra-modi-nari-shakti-8549691/",
+          "source": "India.com",
+          "summary": "The upper house was scheduled to debate the bills on 2 December, with Parliament expected to adjourn sine die around 3 December. The outcome was not confirmed in the results found."
+        },
+        {
+          "title": "What the revised Delimitation Bill 2026 proposes",
+          "url": "https://lawbeat.in/top-stories/womens-reservation-law-what-does-the-revised-delimitation-bill-2026-propose-1656282",
+          "source": "LawBeat",
+          "summary": "An explainer on the revised delimitation framework linked to the women's quota. The constitutional amendment needs a special majority in both houses."
+        },
+        {
+          "title": "RBI policy committee meets, decision on 4 December",
+          "url": "https://www.angelone.in/news/economy/rbi-monetary-policy-committee-meeting-starts-today-dec-2-2026-repo-rate-announcement-due-december-4-2026",
+          "source": "Angel One",
+          "summary": "The Monetary Policy Committee began its final meeting of 2026 on 2 December, with the decision due at 10:00 am IST on 4 December. The repo rate currently stands at 5.50%."
+        },
+        {
+          "title": "Brief Winter Session may be held for supplementary grants",
+          "url": "https://theprint.in/india/govt-may-convene-brief-winter-session-to-pass-supplementary-demands-for-grants/3115636/",
+          "source": "ThePrint (PTI)",
+          "summary": "The government may convene a short Winter Session around 14 and 21 December to pass supplementary demands for grants. No final decision has been taken; dates are tentative."
+        }
+      ]
+    },
+    "andhra": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Naidu says Andhra drew Rs 32 lakh crore in investment",
+          "url": "https://www.bizzbuzz.news/economy/andhra-secured-rs32-lakh-crore-investment-in-25-years-chandrababu-naidu-1418715",
+          "source": "BizzBuzz",
+          "summary": "Chief Minister Chandrababu Naidu said the state secured Rs 32 lakh crore in investment over two and a half years, crediting reforms and faster approvals. The figure is the government's own claim."
+        },
+        {
+          "title": "Naidu outlines public finance approach at Vijayawada summit",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cm-chandrababu-speech-at-summit-on-public-finance-in-vijayawada-2010073",
+          "source": "Deccan Chronicle",
+          "summary": "Naidu said the state will use PPPs, annuity models, green bonds and infrastructure vehicles alongside budget funds. He also predicted much higher women's representation in Parliament."
+        },
+        {
+          "title": "State seeks Rs 2,459 crore for drought and cyclone losses",
+          "url": "https://www.nyoooz.com/visakhapatnam/andhra-pradesh-seeks-2459-crore-for-drought-and-cyclone-2026-11-29",
+          "source": "Nyoooz",
+          "summary": "Andhra Pradesh has asked the Centre for Rs 2,459 crore covering drought and cyclone damage as the CM presses for farmer relief. Storm names differ across reports."
+        },
+        {
+          "title": "Cabinet clears Rs 4,563-crore cyclone damage estimate",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cabinet-clears-rs-4563-crore-cyclone-damage-estimate-2000027",
+          "source": "Deccan Chronicle",
+          "summary": "The state cabinet approved 48 items, including cyclone relief and Amaravati infrastructure, and reviewed preliminary damage estimated at Rs 4,563 crore. The report is older than 48 hours and the figure is preliminary."
+        },
+        {
+          "title": "Naidu wants Amaravati as a deep-tech capital",
+          "url": "https://telanganatoday.com/amaravati-will-be-developed-as-deep-tech-capital-says-chandrababu-naidu",
+          "source": "Telangana Today",
+          "summary": "Naidu said Amaravati would be developed as a deep-tech capital and hub for AI and quantum computing. The story is from 24 November, so older than 48 hours."
+        }
+      ]
+    },
+    "usstocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "S&P 500",
+          "value": "~7,404",
+          "change": "+0.81%"
+        },
+        {
+          "label": "Nasdaq Composite",
+          "value": "~24,800",
+          "change": "+1.31%"
+        },
+        {
+          "label": "Dow Jones",
+          "value": "~50,935",
+          "change": "+0.22%"
+        }
+      ],
+      "items": [
+        {
+          "title": "Stocks rebound after worst November since 2008",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
+          "source": "Motley Fool",
+          "summary": "Wall Street rose on 1 December, led by AI and chip stocks, after a weak November. Index levels are approximate as sources differ slightly."
+        },
+        {
+          "title": "AI infrastructure names rally",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-iren-rallies-as-investors-return-to-ai-infrastructure-names/",
+          "source": "Motley Fool",
+          "summary": "Investors returned to AI infrastructure stocks, with AMD and Broadcom reportedly gaining about 8% and 5%. The rebound helped the Nasdaq outpace the Dow."
+        },
+        {
+          "title": "Treasury yields jump on strong data",
+          "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+          "source": "CNBC",
+          "summary": "Stronger-than-expected jobs and manufacturing data reportedly pushed the 10-year yield back above 5%. The dollar also hit its highest since March 2025 and oil rose on Middle East supply concerns."
+        },
+        {
+          "title": "Closing look at 1 December",
+          "url": "https://cappnotes.substack.com/p/closing-look-tuesday-december-1-2026",
+          "source": "Capp Notes",
+          "summary": "A closing summary of the session, with the VIX reportedly falling about 12% to near 19. Treat figures as unverified against official exchange data."
+        }
+      ]
+    },
+    "austocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "ASX 200",
+          "value": "9,066.1",
+          "change": "+0.76%"
+        },
+        {
+          "label": "AUD/USD",
+          "value": "~0.66",
+          "change": "n/a"
+        }
+      ],
+      "items": [
+        {
+          "title": "ASX shrugs off weak GDP as energy surges",
+          "url": "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496",
+          "source": "ABC News",
+          "summary": "The ASX 200 rose despite GDP growth of 1.9% for the year, below expectations, helped by oil prices. The Australian dollar's overnight gains reversed after the data."
+        },
+        {
+          "title": "Santos jumps on takeover interest",
+          "url": "https://www.marketindex.com.au/news/evening-wrap-asx-200-notches-fifth-straight-win-reclaims-9-000-as-santos",
+          "source": "Market Index",
+          "summary": "Santos reportedly rose about 11.9% after a raid on its share register, and the index notched a fifth straight gain. Details of any bidder were not confirmed."
+        },
+        {
+          "title": "ASX 200 closes up for fifth session",
+          "url": "https://www.news24.com.au/latest/surging-oil-prices-and-wall-street-rally-push-asx-higher-despite-slowing-economic-growth/news-story/35fca261cc41c5966e0cdf9e52f34472",
+          "source": "News24 Australia",
+          "summary": "Surging oil prices and a Wall Street rally pushed the ASX higher despite slowing growth. Energy stocks led."
+        },
+        {
+          "title": "RBA stance in focus before 8 December meeting",
+          "url": "https://www.fin-xwealth.com/post/rapid-response-today-s-q3-gdp-miss-won-t-alter-the-rba-s-hawkish-stance",
+          "source": "Fin-X Wealth",
+          "summary": "Analysts say the GDP miss will not change the RBA's hawkish stance, with a hold expected at the 8 December meeting. The cash rate was reported at 4.85%, not independently confirmed."
+        }
+      ]
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Home values fall 1.7% in November",
+          "url": "https://mlq.ai/news/australian-home-values-fall-17-in-november-85-below-their-peak/",
+          "source": "MLQ.ai",
+          "summary": "Cotality's national index fell 1.7% in November, leaving values 8.5% below peak and removing about $81,000 from the median dwelling. It is the largest monthly fall since September 1984."
+        },
+        {
+          "title": "Largest decline in at least 40 years",
+          "url": "https://propertyupdate.com.au/australian-home-values-post-largest-decline-in-at-least-40-years-latest-cotality-home-value-index/",
+          "source": "Property Update",
+          "summary": "Brisbane fell 3.0% in November and Perth 2.5%, leading the capitals lower. The downturn has now broadened across the country."
+        },
+        {
+          "title": "Auction clearance rate hits lowest since 2020",
+          "url": "https://www.archyde.com/australias-auction-clearance-rate-falls-to-six-year-low-per-cotality/",
+          "source": "Archyde",
+          "summary": "Cotality's preliminary capital-city clearance rate was 41.1% for the final weekend of November, the lowest preliminary reading since April 2020. It points to weak buyer demand."
+        },
+        {
+          "title": "Home value forecasts downgraded again",
+          "url": "https://www.macrobusiness.com.au/2026/11/australian-home-values-downgraded-again/",
+          "source": "MacroBusiness",
+          "summary": "Commentary notes forecasts for home values have been cut again as the market weakens. The article is from November, so is slightly older."
+        },
+        {
+          "title": "Home values slump the most in decades",
+          "url": "https://kusherconsulting.substack.com/p/home-values-slump-the-most-they-have",
+          "source": "Kusher Consulting",
+          "summary": "Analysis links the slump to higher rates, weaker sentiment and reduced investor demand, expected to keep pressure on the market into 2027. This is an opinion piece."
+        }
+      ]
+    }
+  }
+}
