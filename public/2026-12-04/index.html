@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The MrB Morning Brief, Friday 4 December 2026</title>
+<meta name="description" content="Canberra&#39;s mid-year budget update brings a $14 billion revenue downgrade and sweeping cuts, while Salesforce posts record Q3 results and unveils new agent pricing.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2212%22 fill=%22%23121212%22/><text x=%2250%22 y=%2272%22 font-family=%22Georgia%22 font-weight=%22700%22 font-size=%2266%22 fill=%22white%22 text-anchor=%22middle%22>B</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,700;1,6..72,400;1,6..72,500&family=Libre+Franklin:wght@400;500;600;700&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#E6E9E3; --paper:#FBFBF8; --ink:#16181A; --body:#34383C; --muted:#5E6469; --hair:#DCDFD8; --rule:#16181A;
+  --link:#2F5F86; --up:#0A7A3E; --down:#C3201F; --tint:#F0F2EC; --accent:#7A1F2B;
+  --head:"Newsreader","Iowan Old Style","Times New Roman",Georgia,serif;
+  --text:"Newsreader","Iowan Old Style",Georgia,serif;
+  --sans:"Libre Franklin","Franklin Gothic Medium","Helvetica Neue",Arial,sans-serif;
+  --black:"UnifrakturMaguntia","Old English Text MT",Georgia,serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --desk:#0D0F10; --paper:#17191B; --ink:#ECEDEA; --body:#D0D3CF; --muted:#9EA4A8; --hair:#2C3033; --rule:#ECEDEA;
+  --link:#86B6DE; --up:#5CC48A; --down:#F0716F; --tint:#1E2124; --accent:#E08A95; color-scheme:dark;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--desk);color:var(--ink);font:400 17px/1.55 var(--text);padding-bottom:env(safe-area-inset-bottom,0);font-optical-sizing:auto}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--muted)}
+a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.page{max-width:80rem;margin:1.5rem auto;padding:0 2.25rem;background:var(--paper);box-shadow:0 1px 2px rgba(20,24,28,.06),0 12px 40px -12px rgba(20,24,28,.18)}
+
+/* Masthead */
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:1rem;padding:calc(env(safe-area-inset-top,0px) + 1rem) 0 .4rem;font:500 .78rem/1.4 var(--sans)}
+.top .date{font-weight:700}
+.top .date span{display:block;font-weight:400;color:var(--muted)}
+.top .hello{text-align:center;font:italic 400 .95rem/1.3 var(--head);color:var(--body)}
+.top .days{display:flex;gap:.9rem;justify-content:flex-end}
+.top .days a:hover{text-decoration:underline}
+.mast{text-align:center;margin:.2rem 0 .9rem}
+.mast a{font:400 clamp(2.4rem,6.6vw,4.6rem)/1 var(--black);color:var(--ink);letter-spacing:.005em}
+.secbar{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);position:relative;margin-bottom:3px}
+.secbar::after{content:"";position:absolute;left:0;right:0;bottom:-4px;border-bottom:1px solid var(--rule)}
+.secbar ul{list-style:none;margin:0;padding:.55rem 0;display:flex;justify-content:center;flex-wrap:wrap;gap:.35rem 1.4rem;font:500 .8rem/1.3 var(--sans)}
+.secbar a:hover{text-decoration:underline}
+
+/* Front page */
+.front{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr) minmax(0,.95fr);margin-top:1.4rem;border-bottom:1px solid var(--rule)}
+.front>*{padding:0 1.4rem 1.6rem;border-left:1px solid var(--hair)}
+.front>*:first-child{padding-left:0;border-left:0}
+.front>*:last-child{padding-right:0}
+.kicker{font:700 .74rem/1.3 var(--sans);margin:0 0 .5rem;color:var(--accent)}
+.top-story h1{font:700 clamp(1.9rem,3.5vw,2.8rem)/1.08 var(--head);margin:0 0 1.1rem;letter-spacing:-.018em;text-wrap:balance}
+.bullets{margin:0;padding-left:1.1rem;color:var(--body)}
+.bullets li{margin:0 0 .65rem;font-size:1rem;line-height:1.45}
+.bullets li::marker{color:var(--muted)}
+.bullets b{font:700 .95rem/1.3 var(--head);color:var(--ink)}
+.stamp{margin:1rem 0 0;font:400 .75rem/1.3 var(--sans);color:var(--muted)}
+
+.box h2{font:700 .72rem/1.3 var(--sans);margin:0 0 .6rem}
+.box+.box{margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid var(--hair)}
+.status{display:flex;gap:.5rem;align-items:baseline;font:700 1.05rem/1.3 var(--head);margin:0 0 .35rem}
+.status i{width:.55rem;height:.55rem;border-radius:50%;flex:none;background:var(--muted);transform:translateY(-.05rem)}
+.status i.clear{background:var(--up)}.status i.issues{background:var(--down)}
+.note{margin:0;color:var(--body);font-size:.92rem;line-height:1.45}
+.inc{list-style:none;margin:.7rem 0 0;padding:0}
+.inc li{padding:.55rem 0;border-top:1px solid var(--hair);font-size:.88rem;line-height:1.4;color:var(--body)}
+.inc a{display:block;font:700 .95rem/1.3 var(--head);color:var(--ink);margin-bottom:.15rem}
+table.mkt{width:100%;border-collapse:collapse;font:400 .85rem/1.3 var(--sans);font-variant-numeric:tabular-nums}
+table.mkt caption{text-align:left;font:700 .78rem/1.3 var(--sans);padding:.2rem 0 .3rem;color:var(--muted)}
+table.mkt td{padding:.38rem 0;border-top:1px solid var(--hair)}
+table.mkt td:nth-child(2),table.mkt td:nth-child(3){text-align:right;white-space:nowrap}
+table.mkt td:nth-child(3){width:4.8rem;font-weight:700}
+table.mkt+table.mkt{margin-top:.8rem}
+.up{color:var(--up)}.down{color:var(--down)}
+
+.opinion{background:var(--tint)}
+.front>.opinion{padding:1.2rem 1.3rem 1.4rem;border-left:0;margin-bottom:1.6rem;align-self:start}
+.opinion blockquote{margin:0;font:italic 500 1.4rem/1.32 var(--head);text-wrap:balance}
+.opinion cite{display:block;margin:.55rem 0 0;font:500 .8rem/1.3 var(--sans);font-style:normal;color:var(--muted)}
+.opinion h3{font:700 1.05rem/1.25 var(--head);margin:1.3rem 0 .3rem;padding-top:1rem;border-top:1px solid var(--hair)}
+.opinion h3+p{margin:0;font-size:.95rem;line-height:1.5;color:var(--body)}
+.opinion .kicker{margin:0 0 .5rem}
+
+/* Sections */
+.sec{margin-top:2.2rem;padding-top:.5rem;border-top:1px solid var(--rule);scroll-margin-top:1rem}
+.sec>h2{font:700 1rem/1.3 var(--sans);margin:0 0 1rem;color:var(--accent)}
+.sec>h2 a::after{content:" ›";color:var(--muted)}
+.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.grid>*{padding:0 1.4rem;border-left:1px solid var(--hair)}
+.grid>*:first-child{padding-left:0;border-left:0}
+.grid>*:last-child{padding-right:0}
+.lead h3{font:700 clamp(1.45rem,2.4vw,1.85rem)/1.14 var(--head);margin:0 0 .55rem;letter-spacing:-.012em;text-wrap:balance}
+.lead p{margin:0;font-size:1.02rem;line-height:1.5;color:var(--body);max-width:60ch}
+.src{display:block;margin-top:.6rem;font:500 .72rem/1.3 var(--sans);color:var(--muted)}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:.85rem 0;border-top:1px solid var(--hair)}
+.list li:first-child{padding-top:0;border-top:0}
+.list h3{font:700 1.08rem/1.25 var(--head);margin:0 0 .3rem;letter-spacing:-.005em}
+.list p{margin:0;font-size:.9rem;line-height:1.45;color:var(--muted)}
+.missing{margin:0;color:var(--muted);font-style:italic}
+.lead a:hover,.list a:hover,.inc a:hover{color:var(--muted)}
+
+/* Archive */
+.arch{list-style:none;margin:1.5rem 0 0;padding:0;max-width:46rem}
+.arch li{padding:1.1rem 0;border-top:1px solid var(--hair)}
+.arch .d{font:700 .75rem/1.3 var(--sans);color:var(--muted)}
+.arch a{display:block;margin-top:.3rem;font:700 1.3rem/1.25 var(--head)}
+.arch-title{font:700 2rem/1.15 var(--head);margin:1.6rem 0 0}
+
+footer.f{margin-top:3rem;padding:1.2rem 0 3rem;border-top:1px solid var(--rule);font:400 .78rem/1.5 var(--sans);color:var(--muted)}
+footer.f .fm{font:400 1.5rem/1 var(--black);color:var(--ink);display:block;margin-bottom:.6rem}
+
+@media (max-width:980px){
+  .page{margin:0 auto}
+  .front>.opinion{margin-bottom:1.6rem}
+  .front{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .front .top-story{grid-column:1/-1;padding:0 0 1.6rem;border-left:0;border-bottom:1px solid var(--hair);margin-bottom:1.4rem}
+  .front .markets{padding-left:0;border-left:0}
+}
+@media (max-width:680px){
+  body{font-size:15px}
+  .page{padding:0 1rem;margin:0;box-shadow:none}
+  .top{grid-template-columns:1fr auto}
+  .top .hello{display:none}
+  .mast a{font-size:min(2.35rem,8.4vw);white-space:nowrap}
+  .secbar ul{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding:.55rem .1rem;scrollbar-width:none}
+  .secbar ul::-webkit-scrollbar{display:none}
+  .secbar li{flex:none}
+  .front{grid-template-columns:1fr}
+  .front>*{padding:0 0 1.4rem;border-left:0}
+  .front>*+*{border-top:1px solid var(--hair);padding-top:1.2rem}
+  .front .top-story{margin-bottom:0}
+  .grid{grid-template-columns:1fr}
+  .grid>*{padding:0;border-left:0}
+  .grid .list{margin-top:1rem;padding-top:.9rem;border-top:1px solid var(--hair)}
+}
+</style>
+</head>
+<body><div class="page">
+<header>
+<div class="top"><div class="date">Friday 4 December 2026<span>Prepared 7:29 am AEDT</span></div><div class="hello">Hello Mr.Bhaskar</div><nav class="days" aria-label="Other days"><a href="/2026-12-03/">‹ Thu, 3 Dec</a><a href="/archive/">Archive</a></nav></div>
+<div class="mast"><a href="/">The MrB Morning Brief</a></div>
+<nav class="secbar" aria-label="Sections"><ul><li><a href="#martech">MarTech</a></li><li><a href="#salesforce">Salesforce news</a></li><li><a href="#australia">Australia top 5</a></li><li><a href="#india">India top 5</a></li><li><a href="#andhra">Andhra Pradesh top 5</a></li><li><a href="#usstocks">US stocks</a></li><li><a href="#austocks">AU stocks</a></li><li><a href="#property">Australian real estate top 5</a></li></ul></nav>
+</header>
+<main>
+<section class="front">
+<article class="top-story"><p class="kicker">Today’s top stories</p><h1>Canberra&#39;s mid-year budget update brings a $14 billion revenue downgrade and sweeping cuts, while Salesforce posts record Q3 results and unveils new agent pricing.</h1><ul class="bullets"><li><b>Mid-year budget.</b> Tax receipts are forecast $14 billion lower over four years, with cuts across at least six areas of spending.</li><li><b>Salesforce earnings.</b> Salesforce reported record Q3 FY27 revenue of $11.6 billion, up 13%, and lifted its full-year revenue guidance range.</li><li><b>Housing slide.</b> Cotality data shows national home prices down 8.5% since April&#39;s peak, with CommBank forecasting a 15% total fall.</li></ul></article>
+<div class="markets"><section class="box" id="sfstatus"><h2>Salesforce issues &amp; downtime</h2><p class="status"><i class="unknown" aria-hidden="true"></i>Status unclear</p><p class="note">The Salesforce Trust page could not be read and no significant incidents or maintenance for APAC/AU were found in news coverage; check status.salesforce.com directly.</p></section><section class="box"><h2>Markets</h2><table class="mkt"><caption>US stocks</caption><tbody><tr><td>S&amp;P 500 (Wed close)</td><td>7,401.26</td><td class="down">▼ 0.04%</td></tr><tr><td>Nasdaq Composite (Wed close)</td><td>24,689.01</td><td class="down">▼ 0.45%</td></tr><tr><td>Dow Jones (Wed close)</td><td>51,257.32</td><td class="up">▲ 0.63%</td></tr></tbody></table><table class="mkt"><caption>AU stocks</caption><tbody><tr><td>ASX 200 (Thu close)</td><td>9,121.60</td><td class="up">▲ 0.6%</td></tr><tr><td>AUD/USD</td><td>about 66.19 US cents</td><td class="down">▼ 0.3%</td></tr></tbody></table></section></div>
+<aside class="opinion" id="health"><p class="kicker">Health &amp; fitness</p>
+<blockquote>“Start where you are. Use what you have. Do what you can.”<cite>Arthur Ashe</cite></blockquote>
+<h3>Eat lunch away from your desk</h3><p>Step away from your screen for at least ten minutes to eat. Slowing down helps you notice when you are full, and the change of scene gives your mind a proper break. If it is hot, pick a cool, shaded spot.</p></aside>
+</section>
+<section class="sec" id="martech"><h2><a href="#martech">MarTech</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/" rel="noopener">Zeta Global to buy CDP vendor Tealium for $525 million</a></h3><p>Zeta Global agreed to acquire Tealium in a deal of $175 million cash and $350 million stock, expected to close in Q4 2026. It signals the customer data platform market shifting towards AI decisioning, and similar deals have drawn regulatory scrutiny.</p><span class="src">MarTech</span></article>
+<ul class="list"><li><h3><a href="https://martech.org/the-latest-ai-powered-martech-news-and-releases/" rel="noopener">Adobe adds Creative Studio AI modules to Advertising Cloud</a></h3><p>The new modules generate ad variations in multiple formats, match creative to audience segments and analyse campaign performance. It extends generative AI deeper into paid media workflows.</p><span class="src">MarTech</span></li><li><h3><a href="https://martech.org/the-latest-ai-powered-martech-news-and-releases/" rel="noopener">Brand ads head into ChatGPT via COOL AI partnership</a></h3><p>COOL AI has partnered with ChatGPT Ads to place brand ads in conversational AI search, tying creative to user prompts and tracking conversions. Marketers get another channel to plan for as search shifts to chat.</p><span class="src">MarTech</span></li><li><h3><a href="https://martech.org/3-opportunities-to-close-the-ai-value-gap-in-marketing/" rel="noopener">Closing the AI value gap in marketing</a></h3><p>Lessons from the MAICON conference focus on turning AI pilots into measurable results and rethinking analytics. It reflects growing pressure on marketing teams to prove returns from AI spending.</p><span class="src">MarTech</span></li><li><h3><a href="https://martech.org/the-latest-ai-powered-martech-news-and-releases/" rel="noopener">Creatify brings AI video ads to the Wix app ecosystem</a></h3><p>Wix merchants can now turn product listings into scripted video ads with AI avatars and voiceovers, formatted for social channels. It lowers the barrier to video advertising for small online sellers.</p><span class="src">MarTech</span></li></ul></div></section>
+<section class="sec" id="salesforce"><h2><a href="#salesforce">Salesforce news</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/" rel="noopener">Salesforce posts record Q3 FY27 results</a></h3><p>Revenue reached $11.6 billion, up 13% including a $470 million Informatica contribution, with full-year guidance of $46.25–46.40 billion. The full-year GAAP operating margin outlook was lowered to 20.0%.</p><span class="src">Salesforce Newsroom</span></article>
+<ul class="list"><li><h3><a href="https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/" rel="noopener">Salesforce and OpenAI launch ChatGPTforce</a></h3><p>The partnership brings Salesforce&#39;s CRM into ChatGPT. It puts customer data and workflows inside a widely used AI interface.</p><span class="src">Salesforce Newsroom</span></li><li><h3><a href="https://www.salesforce.com/news/stories/agents-pricing-packaging-update/" rel="noopener">New agent pricing and packaging detailed</a></h3><p>Personal agents are included in existing seats, with pooled monthly action allowances, while enterprise agents are metered at $0.01 or $0.10 per action. Personal agents go GA on 8 December, and no metering starts without 30 days&#39; notice.</p><span class="src">Salesforce Newsroom</span></li><li><h3><a href="https://www.salesforce.com/news/stories/agent-identity-business-context/" rel="noopener">AI agents to get their own identities and shared business context</a></h3><p>Salesforce introduced separate identities for AI agents along with a shared understanding of the business. It targets governance and consistency as agent deployments scale.</p><span class="src">Salesforce Newsroom</span></li><li><h3><a href="https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/" rel="noopener">Salesforce reports record agent-driven Cyber Week</a></h3><p>Salesforce says shoppers and brands using AI agents drove record Cyber Week sales. Figures are Salesforce&#39;s own and not independently confirmed.</p><span class="src">Salesforce Newsroom</span></li></ul></div></section>
+<section class="sec" id="australia"><h2><a href="#australia">Australia top 5</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.abc.net.au/news/2026-12-03/lower-tax-collection-sweeping-cuts-in-mid-year-budget/107456538" rel="noopener">Mid-year budget update brings lower tax take and sweeping cuts</a></h3><p>Tax collections are forecast $14 billion lower over four years, the first mid-year revenue downgrade since the pandemic, with cuts in at least six areas. Deficits will still widen over the next three years, and cost-of-living support is expected to be minimal.</p><span class="src">ABC News</span></article>
+<ul class="list"><li><h3><a href="https://www.abc.net.au/news/2026-12-04/australian-workers-businesses-economic-slowdown-recession/107452834" rel="noopener">Slowing economy already feels like recession for many</a></h3><p>Higher interest rates, inflation and unemployment are hitting workers and businesses as growth slows to 1.9% annually. Economists describe a K-shaped economy where many households feel worse off.</p><span class="src">ABC News</span></li><li><h3><a href="https://www.abc.net.au/news/2026-12-04/temperatures-heatwave-climate-tracker/107399370" rel="noopener">Heatwave sweeps across Australia</a></h3><p>A live tracker shows high temperatures across capital cities as a heatwave moves through the country. Residents are advised to check local warnings.</p><span class="src">ABC News</span></li><li><h3><a href="https://www.abc.net.au/news/2026-12-04/digital-duty-of-care-advertising-carve-out/107421048" rel="noopener">Digital Duty of Care carve-out could let influencers bypass rules</a></h3><p>A proposed exemption in algorithm opt-out rules could let advertisers and influencers sidestep a key protection for 1 cent. Critics say it would weaken the new laws.</p><span class="src">ABC News</span></li><li><h3><a href="https://www.abc.net.au/news/2026-12-04/david-hore-victoria-cross-recipient-ran-towards-gunfire/107457218" rel="noopener">Victoria Cross recipient David Hore praised by former comrades</a></h3><p>Former SAS soldier David Hore will receive Australia&#39;s highest military honour. Those who served with him describe him running towards gunfire to try to save a mate.</p><span class="src">ABC News</span></li></ul></div></section>
+<section class="sec" id="india"><h2><a href="#india">India top 5</a></h2><p class="missing">Not updated this morning. It will refresh in tomorrow’s brief.</p></section>
+<section class="sec" id="andhra"><h2><a href="#andhra">Andhra Pradesh top 5</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-calls-for-new-financing-plans-to-accelerate-aps-growth-2010604" rel="noopener">Naidu urges new financing models to speed up growth</a></h3><p>Chief Minister Chandrababu Naidu called for innovative financing and better use of public assets to accelerate development. It points to how the state plans to fund major projects.</p><span class="src">Deccan Chronicle</span></article>
+<ul class="list"><li><h3><a href="https://www.deccanchronicle.com/southern-states/andhra-pradesh/td-backed-candidates-sweep-nellore-rural-local-body-elections-2010596" rel="noopener">TD-backed candidates sweep Nellore Rural local body polls</a></h3><p>Nellore Rural MLA Kotamreddy Sridhar Reddy said TD-backed candidates won all 36 corporation divisions. The claim comes from the MLA and is not independently confirmed.</p><span class="src">Deccan Chronicle</span></li><li><h3><a href="https://www.deccanchronicle.com/southern-states/andhra-pradesh/jagan-says-ysrc-played-crucial-role-in-passage-of-delimitation-womens-reservation-bills-2010599" rel="noopener">Jagan claims YSRC role in delimitation and women&#39;s reservation bills</a></h3><p>YSRC chief Jagan Mohan Reddy says his party&#39;s support helped secure a proportionate increase in seats. The statement is a political claim.</p><span class="src">Deccan Chronicle</span></li><li><h3><a href="https://www.deccanchronicle.com/southern-states/andhra-pradesh/hc-directs-ap-government-to-submit-modalities-for-declaring-ramojis-birthday-a-state-function-2010614" rel="noopener">High Court asks state for plan on Ramoji Rao birthday state function</a></h3><p>The High Court directed the government to submit its modalities after petitioners objected to the unilateral decision. The case could shape how the state marks such commemorations.</p><span class="src">Deccan Chronicle</span></li><li><h3><a href="https://www.deccanchronicle.com/southern-states/andhra-pradesh/inter-district-thief-held-35-stolen-bikes-recovered-2010601" rel="noopener">Bapatla police recover 35 stolen bikes from inter-district thief</a></h3><p>Police arrested a thief operating across districts and recovered 35 stolen motorcycles. It is a notable local policing result.</p><span class="src">Deccan Chronicle</span></li></ul></div></section>
+<section class="sec" id="usstocks"><h2><a href="#usstocks">US stocks</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://tvnewscheck.com/business/article/dow-adds-322-nasdaq-drops-111-sp-500-slips-3" rel="noopener">Dow gains while Nasdaq slips as Nvidia drops</a></h3><p>The Dow added about 322 points on Wednesday while the Nasdaq fell 111 points and the S&amp;P 500 eased about 3. A slide in Nvidia kept broader gains in check.</p><span class="src">TV News Check</span></article>
+<ul class="list"><li><h3><a href="https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html" rel="noopener">Thursday session: crypto sell-off and Nvidia CEO hearing in focus</a></h3><p>Intraday, the Dow and S&amp;P 500 were slightly lower and the Nasdaq edged higher amid a crypto sell-off and Jensen Huang&#39;s hearing. Thursday&#39;s final close was not yet available, so figures above are Wednesday&#39;s.</p><span class="src">Yahoo Finance</span></li><li><h3><a href="https://www.abc.net.au/news/2026-12-04/jensen-huang-testimony-key-takeaways/107460002" rel="noopener">Nvidia CEO questioned publicly over alleged spy relationship</a></h3><p>Jensen Huang faced public questioning, with key takeaways from his testimony summarised. The scrutiny coincides with pressure on Nvidia shares.</p><span class="src">ABC News</span></li></ul></div></section>
+<section class="sec" id="austocks"><h2><a href="#austocks">AU stocks</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.abc.net.au/news/2026-12-03/asx-markets-business-news-live-updates-thursday-3-december/107454768" rel="noopener">ASX 200 rises 0.6% led by miners and tech</a></h3><p>The index gained 55 points to 9,121.60, about 1.6% below its August record, with health care and utilities lagging. CSL fell more than 6% and Monash IVF halted trading over a data breach it called material.</p><span class="src">ABC News</span></article>
+<ul class="list"><li><h3><a href="https://www.abc.net.au/news/2026-12-03/gdp-growth-slows-but-provides-some-christmas-cheer/107452978" rel="noopener">Growth data eases pressure on the RBA</a></h3><p>Annual growth of 1.9% fell short of expectations, making a December rate hike very unlikely. Most analysts expect cuts in the second half of 2027.</p><span class="src">ABC News</span></li><li><h3><a href="https://www.abc.net.au/news/2026-12-03/asx-markets-business-news-live-updates-thursday-3-december/107454768" rel="noopener">RBA decision due next week, hold at 4.85% expected</a></h3><p>Markets put the probability of a hold at over 99%. Another report puts the meeting date at 8 December.</p><span class="src">ABC News</span></li><li><h3><a href="https://www.abc.net.au/news/2026-12-03/asx-markets-business-news-live-updates-thursday-3-december/107454768" rel="noopener">David Jones receivers to begin closing stores from 19 December</a></h3><p>Underperforming stores will close from 19 December, with more closures on 22 and 28 December. It is a blow to retail ahead of Christmas.</p><span class="src">ABC News</span></li></ul></div></section>
+<section class="sec" id="property"><h2><a href="#property">Australian real estate top 5</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.abc.net.au/news/2026-12-04/matt-comyn-defends-tax-changes/107457992" rel="noopener">CommBank boss says price falls make market more sustainable</a></h3><p>Cotality data shows national prices down 8.5% since the April peak, with CBA forecasting a 15% total fall. Matt Comyn defended the tax changes while arguing the downturn is healthy long term.</p><span class="src">ABC News</span></article>
+<ul class="list"><li><h3><a href="https://www.abc.net.au/news/2026-12-01/property-slump-will-spread-its-wings-across-the-economy/107446640" rel="noopener">Property slump&#39;s effects will spread across the economy</a></h3><p>Analysis argues the housing downturn will ripple through spending and wider activity. It adds to pressure on an already slowing economy.</p><span class="src">ABC News</span></li><li><h3><a href="https://www.abc.net.au/news/2026-12-03/industry-blasts-utterly-insane-rules-adding-to-housing-cost/107449146" rel="noopener">Builders call red tape &#39;insane&#39; as housing costs rise</a></h3><p>Industry figures say regulation is adding to the cost of building homes. The complaint comes amid ongoing debate on housing supply.</p><span class="src">ABC News</span></li><li><h3><a href="https://www.abc.net.au/news/2026-12-02/hobart-council-reversal-of-short-stay-restrictions-draws-ire/107443028" rel="noopener">Hobart reverses short-stay restrictions, worrying tenant advocates</a></h3><p>Hobart&#39;s vacancy rate is 0.4%, the lowest of any capital, and advocates expect the reversal to cut supply and lift rents. Rental affordability there is at a record low.</p><span class="src">ABC News</span></li><li><h3><a href="https://www.abc.net.au/listen/programs/abc-business-daily/the-housing-downturn-deepens/107431464" rel="noopener">The housing downturn deepens</a></h3><p>This podcast episode examines the deepening price falls. It is a few days old and not a same-day report.</p><span class="src">ABC Business Daily</span></li></ul></div></section>
+</main>
+<footer class="f"><span class="fm">The MrB Morning Brief</span>Written each morning by AI from public reporting. Summaries are paraphrased and may contain errors, so check the source before acting. Market content is information, not financial advice.</footer>
+</div></body></html>
