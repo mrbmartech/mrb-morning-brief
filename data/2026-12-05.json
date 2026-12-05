@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-05",
+  "longDate": "Saturday 5 December 2026",
+  "clock": "1:21 pm AEDT",
+  "generatedAt": "2026-12-05T02:21:37.270Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — Wall Street slumped on an AI sell-off and a surprise US jobs loss, while Australian home values recorded their steepest monthly fall on record.",
+  "highlights": [
+    {
+      "label": "Wall Street slump",
+      "text": "The Nasdaq fell about 2.4% and the S&P 500 about 1.5% after US payrolls unexpectedly shrank and AI worries deepened."
+    },
+    {
+      "label": "Home values fall",
+      "text": "Cotality reports national dwelling values fell 1.7% in November, the largest monthly drop in its series."
+    },
+    {
+      "label": "India rate hike",
+      "text": "The RBI raised its repo rate by 50 basis points to 6% as inflation pressures built, per Indian media reports."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Do a two-minute tidy-up of tomorrow's plan",
+        "body": "Before you switch off today, jot down the three things that matter most for your next working day. Offloading tasks onto paper can ease mental chatter at bedtime and makes starting tomorrow simpler. Pair it with a few slow breaths to help your body wind down."
+      },
+      "quote": {
+        "text": "The journey is the reward.",
+        "author": "Steve Jobs (quoting a Taoist saying)"
+      }
+    },
+    "martech": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce's Braze takeover reshapes the martech landscape",
+          "url": "https://cdp.com/articles/salesforce-braze-acquisition/",
+          "source": "CDP.com",
+          "summary": "Salesforce agreed in October to buy Braze for about US$5.66 billion in cash, with closing expected in its fiscal 2028 subject to shareholder and regulatory approval. Marketers on Braze or rival engagement platforms are being urged to review their contracts and roadmaps."
+        },
+        {
+          "title": "Analysts weigh martech consolidation after the Braze deal",
+          "url": "https://newsletter.chiefmartec.com/p/martech-consolidation-infrastructure-and-the-braze-salesforce-deal",
+          "source": "Chiefmartec",
+          "summary": "Commentary links the Salesforce-Braze deal to a wider wave of consolidation and a shift toward shared data infrastructure. It matters because platform ownership increasingly shapes integration choices and pricing for marketing teams."
+        },
+        {
+          "title": "Adobe adds AI modules to Advertising Cloud",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-4-2026/",
+          "source": "The Agile Brand Guide",
+          "summary": "Adobe launched AI modules for ad creation, decisioning and performance intelligence, including multi-format ad variations matched to audience segments. Reported via a roundup and not checked against Adobe's own announcement."
+        },
+        {
+          "title": "HubSpot opens Inbound Agent public beta with credit-based billing",
+          "url": "https://www.martechnotes.com/hubspot-puts-inbound-agent-into-public-beta-with-credit-based-lead-qualification/",
+          "source": "Martech Notes",
+          "summary": "HubSpot's AI website agent for qualifying leads entered public beta on 1 December, billed through HubSpot Credits by the highest qualification outcome reached. It signals outcome-based pricing for AI features."
+        },
+        {
+          "title": "HubSpot retires Pipelines API v1",
+          "url": "https://www.martechnotes.com/hubspot-sunsets-pipelines-api-v1-on-december-4-2026/",
+          "source": "Martech Notes",
+          "summary": "Version 1 of HubSpot's Pipelines API stopped working on 4 December, with integrations needing to move to version 2026-03 or later. Custom integrations that were not updated may now be failing."
+        }
+      ]
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce and OpenAI launch ChatGPTforce",
+          "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+          "source": "Salesforce Newsroom",
+          "summary": "Salesforce and OpenAI announced an expanded partnership that brings Salesforce's CRM capabilities into ChatGPT, with the enhanced plugin available now. It widens the channels through which customers can reach Salesforce data and agents."
+        },
+        {
+          "title": "AIforce ecosystem expands, MCP Server due in December",
+          "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/",
+          "source": "Salesforce Newsroom",
+          "summary": "Salesforce expects general availability of its MCP Server in December, with agent identity and governance features reaching all editions at no extra cost on 8 December. This lowers the barrier to governing AI agents."
+        },
+        {
+          "title": "Missionforce Foundry targets government and regulated sectors",
+          "url": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/",
+          "source": "Salesforce Newsroom",
+          "summary": "Salesforce launched a platform letting government and regulated organisations build and control their own models and agents, alongside expanded NVIDIA collaboration. It targets sovereignty and compliance concerns that hold back AI adoption."
+        },
+        {
+          "title": "Braze acquisition still pending",
+          "url": "https://www.techbuzz.ai/articles/salesforce-acquires-braze-for-5-66b-in-major-martech-play",
+          "source": "TechBuzz",
+          "summary": "Salesforce's US$5.66 billion bid for Braze, at US$47.50 per share, was announced on 20 October and awaits approvals. Older than 48 hours, but it remains the biggest open Salesforce deal."
+        },
+        {
+          "title": "Third-quarter FY27 results and share price reaction",
+          "url": "https://investor.salesforce.com/news/default.aspx",
+          "source": "Salesforce Investor Relations",
+          "summary": "Salesforce reported record third-quarter fiscal 2027 results, though one headline said the stock fell about 10% on weak forecasts. The share reaction figure is from search snippets and was not independently confirmed."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "unknown",
+      "statusNote": "No live status.salesforce.com reading could be retrieved, and no significant APAC incident or planned maintenance was found for the past 48 hours.",
+      "items": [
+        {
+          "title": "September global outage recap",
+          "url": "https://www.theregister.com/2026/09/16/salesforce-staggers-back-to-feet-after-global-outage/5296800",
+          "source": "The Register",
+          "summary": "A multi-hour global disruption in September caused errors and lost access to some services before Salesforce said it was resolved. Older than 48 hours, included only as context; check status.salesforce.com for current instance health."
+        }
+      ]
+    },
+    "australia": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Labor defeated in Victorian election",
+          "url": "https://aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election",
+          "source": "Al Jazeera",
+          "summary": "The Liberal-National Coalition won the 28 November election, ending 12 years of Labor government, with outgoing premier Ben Carroll losing his seat. Final seat counts were not confirmed in sources reviewed."
+        },
+        {
+          "title": "Federal Labor faces pressure after Victorian loss",
+          "url": "https://www.abc.net.au/news/2026-12-04/federal-politics-live-blog-december-4/107460020",
+          "source": "ABC News",
+          "summary": "Anthony Albanese said there are lessons to learn, and an inquiry will be led by Kate Ellis and Paul Erickson. The government is also under pressure over its negative gearing and capital gains changes, with the mid-year budget update due before Christmas."
+        },
+        {
+          "title": "Woolworths confirms hack of about 14 million customer records",
+          "url": "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098",
+          "source": "ABC News",
+          "summary": "Woolworths said names, contact details and Everyday Rewards numbers were accessed, but not payment details or passwords, and restricted app access. The company also lost a Federal Court case over misleading discounts."
+        },
+        {
+          "title": "ASIO warns of heightened risk around Bondi anniversary",
+          "url": "https://www.abc.net.au/news/2026-12-04/federal-politics-live-blog-december-4/107460020",
+          "source": "ABC News",
+          "summary": "ASIO warned Jewish groups of a higher copycat-attack risk around the first anniversary of the Bondi shooting and the start of Hanukkah. Albanese urged people to follow authorities' advice."
+        },
+        {
+          "title": "NDIS to cap unregistered provider prices from January",
+          "url": "https://www.abc.net.au/news/2026-12-04/federal-politics-live-blog-december-4/107460020",
+          "source": "ABC News",
+          "summary": "From January 2027, unregistered providers of some supports must charge 20% less (social and economic participation) or 6% less (daily living) than registered providers. Only 6% of providers were registered at the end of last year."
+        }
+      ]
+    },
+    "india": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Parliament passes Delimitation and Women's Reservation Bills",
+          "url": "https://www.outlookindia.com/national/breaking-india-news-live-updates-weather-aqi-today-delhi-delimitation-bill-pm-modi-up-elections-punjab-poll-dec-4",
+          "source": "Outlook India",
+          "summary": "The bills, providing 33% reservation for women in the Lok Sabha and state assemblies, passed with cross-party support, and both Houses were prorogued. Opposition leaders raised concerns about the Delimitation Commission and representation."
+        },
+        {
+          "title": "RBI raises repo rate by 50 bps to 6%",
+          "url": "https://www.tribuneindia.com/news/business/rbi-raises-repo-rate-by-50-basis-points-to-6-loans-may-get-costlier/",
+          "source": "The Tribune",
+          "summary": "The Monetary Policy Committee voted 5-1 for a second straight hike, citing inflation above the 6% tolerance ceiling. Home and auto loans are expected to become costlier."
+        },
+        {
+          "title": "Modi in Tirupati after the women's reservation vote",
+          "url": "https://www.aninews.in/news/national/general-news/pm-modi-holds-roadshow-in-tirupati-alongside-andhra-pradesh-cm-chandrababu-naidu20261204163630/",
+          "source": "ANI",
+          "summary": "The PM held a roadshow with Chandrababu Naidu and addressed a women's rally in his first public event outside Delhi since the legislation passed. He travels to Tamil Nadu on 6 December."
+        },
+        {
+          "title": "Amarinder Singh rejoins Congress",
+          "url": "https://www.outlookindia.com/national/breaking-india-news-live-updates-weather-aqi-today-delhi-delimitation-bill-pm-modi-up-elections-punjab-poll-dec-4",
+          "source": "Outlook India",
+          "summary": "The former Punjab chief minister formally returned to Congress after meeting Rahul Gandhi, five years after leaving. He said he will not contest the 2027 Assembly polls."
+        },
+        {
+          "title": "Winter session of Parliament set for 21–30 December",
+          "url": "https://www.etvbharat.com/en/bharat/parliament-winter-session-to-commence-on-dec-21-enn26120407120",
+          "source": "ETV Bharat",
+          "summary": "The session is expected to focus on supplementary demands for grants, and opposition MPs have criticised its short length. Some opposition leaders objected to sittings near Christmas."
+        }
+      ]
+    },
+    "andhra": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Modi holds Tirupati roadshow with Naidu",
+          "url": "https://www.aninews.in/news/national/general-news/pm-modi-holds-roadshow-in-tirupati-alongside-andhra-pradesh-cm-chandrababu-naidu20261204163630/",
+          "source": "ANI",
+          "summary": "The PM began a visit to Andhra Pradesh with a roadshow alongside the chief minister on 4 December. It is his first state visit since the women's reservation legislation passed."
+        },
+        {
+          "title": "Modi offers prayers at Tirumala temple",
+          "url": "https://www.aninews.in/news/national/general-news/andhra-pradesh-pm-modi-offers-prayers-at-tirupati-temple20261204203853/",
+          "source": "ANI",
+          "summary": "Modi prayed at the Sri Venkateswara Swamy Temple, accompanied by Naidu and Deputy CM Pawan Kalyan. He is due to attend a national police chiefs' conference at IISER Tirupati on 5 and 6 December."
+        },
+        {
+          "title": "Naidu and Kalyan welcome Modi to the state",
+          "url": "https://telanganatoday.com/naidu-kalyan-welcome-modi-to-andhra-pradesh",
+          "source": "Telangana Today",
+          "summary": "The chief minister and deputy chief minister received the PM on arrival for his multi-day trip to Andhra Pradesh and Tamil Nadu. The visit underlines the close TDP-BJP alliance."
+        },
+        {
+          "title": "Cabinet clears Rs 4,563-crore cyclone damage estimate",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cabinet-clears-rs-4563-crore-cyclone-damage-estimate-2000027",
+          "source": "Deccan Chronicle",
+          "summary": "The state cabinet approved a damage estimate of about Rs 4,563 crore for Cyclone Arnab and relief for victims. This is older than 48 hours (late October) and is included for lack of newer state-government news."
+        },
+        {
+          "title": "Naidu presses for speedy Amaravati capital works",
+          "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/cm-pushes-for-speedy-amaravati-capital-works-1987300",
+          "source": "Deccan Chronicle",
+          "summary": "The chief minister directed officials to speed up construction in the capital while maintaining quality. This is an older report, with no newer Amaravati update found."
+        }
+      ]
+    },
+    "usstocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "S&P 500",
+          "value": "about 7,297 (approximate)",
+          "change": "-1.5%"
+        },
+        {
+          "label": "Nasdaq Composite",
+          "value": "n/a",
+          "change": "-2.4%"
+        },
+        {
+          "label": "Dow Jones",
+          "value": "n/a",
+          "change": "-0.8%"
+        }
+      ],
+      "items": [
+        {
+          "title": "AI sell-off deepens, bitcoin slides below US$50,000",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+          "source": "Yahoo Finance",
+          "summary": "A report that OpenAI ended November about 20% below its internal revenue target weighed on tech, with Nvidia and AMD each down more than 7%. Closing levels were not confirmed; percentage moves are approximate."
+        },
+        {
+          "title": "US unexpectedly lost 6,000 jobs in November",
+          "url": "https://247wallst.com/investing/2026/12/04/jobs-report-today-shows-the-u-s-lost-6000-jobs-in-november-the-last-time-payrolls-fell-kevin-warshs-fed-raised-rates-anyway/",
+          "source": "24/7 Wall St.",
+          "summary": "Payrolls fell by 6,000 against an expected gain of about 90,000, while unemployment was reported at 4.0%. Markets still expect a Fed rate hike at next week's meeting."
+        },
+        {
+          "title": "Futures trimmed early losses after jobs data",
+          "url": "https://www.marketscreener.com/news/s-p-500-futures-trim-losses-after-november-jobs-data-ce7851d2dd88f723",
+          "source": "MarketScreener",
+          "summary": "Futures initially recovered on hopes the weak jobs print would soften the Fed's tightening path. The relief faded during the session."
+        },
+        {
+          "title": "Market-day summary for 4 December",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-04#update-wp:36114",
+          "source": "TheStreet",
+          "summary": "TheStreet's daily page tracks the session's moves and drivers. Sources differed on exact index figures, so treat them as preliminary."
+        }
+      ]
+    },
+    "austocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "ASX 200",
+          "value": "9,161.9",
+          "change": "+0.44%"
+        },
+        {
+          "label": "AUD/USD",
+          "value": "65.94 US cents",
+          "change": "-0.42%"
+        }
+      ],
+      "items": [
+        {
+          "title": "ASX 200 notches a seventh straight gain",
+          "url": "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098",
+          "source": "ABC News",
+          "summary": "The index rose 0.44%, its longest winning run since May last year, helped by health care and financials. Woolworths' data breach and court loss were the major corporate stories."
+        },
+        {
+          "title": "Things to watch on the ASX 200 on Friday",
+          "url": "https://www.fool.com.au/2026/12/04/5-things-to-watch-on-the-asx-200-on-friday-04-december-2026/",
+          "source": "The Motley Fool Australia",
+          "summary": "The preview outlined the day's drivers ahead of the session. ASX 200 futures for the next session were not available."
+        },
+        {
+          "title": "Health care leads as ASX 200 closes higher",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-asx-200-closes-0-44-prozent-higher-as-healthcare-leads/70634415",
+          "source": "Ad-hoc-news",
+          "summary": "Health care gained 1.79% and financials 0.66%, while resources slipped 0.44%. Gold and copper weakness weighed on miners."
+        },
+        {
+          "title": "Gold and copper fall as shares rise",
+          "url": "https://journalarta.com/en/2026/12/04/asx-200-today-australian-shares-rise-as-gold-and-copper-fall/",
+          "source": "JournalArta",
+          "summary": "Falling metals prices capped the resources sector even as the broader market advanced. Wall Street's sharp Friday sell-off points to a weaker open on Monday."
+        }
+      ]
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Home values record the steepest monthly fall in the series",
+          "url": "https://propertyupdate.com.au/australian-home-values-post-largest-decline-in-at-least-40-years-latest-cotality-home-value-index/",
+          "source": "Property Update",
+          "summary": "Cotality reported national dwelling values fell 1.7% in November, leaving them about 8.5% below the peak. Capital cities fell 1.9% over the month."
+        },
+        {
+          "title": "Cotality sees further falls into 2027",
+          "url": "https://time.news/australia-property-prices-fall-1-7-cotality-says/",
+          "source": "Time News",
+          "summary": "Cotality's Gerard Burg said values could fall a further 5% to 9% with no recovery until the RBA starts cutting rates. Forecasts carry uncertainty."
+        },
+        {
+          "title": "Auction clearance rate hits lowest preliminary result since 2020",
+          "url": "https://www.archyde.com/australias-auction-clearance-rate-falls-to-six-year-low-per-cotality/",
+          "source": "Archyde",
+          "summary": "The combined capital-city preliminary rate was 41.1% for the last weekend of November, with Sydney at 43.6% and Melbourne at 46.8%. Other trackers showed different figures because of differing methods."
+        },
+        {
+          "title": "Markets price RBA hold next week",
+          "url": "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098",
+          "source": "ABC News",
+          "summary": "Markets priced a 98.4% chance the RBA holds rates at its meeting next week. With falling values, borrowers and buyers are watching for any shift in guidance."
+        },
+        {
+          "title": "Tax changes to negative gearing and capital gains draw backlash",
+          "url": "https://www.abc.net.au/news/2026-12-04/federal-politics-live-blog-december-4/107460020",
+          "source": "ABC News",
+          "summary": "Critics, including Liberal deputy leader Jane Hume, attacked the government's changes to negative gearing, capital gains and discretionary trusts. CBA chief Matt Comyn defended their intent and urged broader reform."
+        }
+      ]
+    }
+  }
+}
