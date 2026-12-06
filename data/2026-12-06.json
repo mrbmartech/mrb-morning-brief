@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-06",
+  "longDate": "Sunday 6 December 2026",
+  "clock": "12:33 pm AEDT",
+  "generatedAt": "2026-12-06T01:33:59.285Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — Wall Street slid on a surprise US jobs loss and Australian home values posted their biggest monthly fall in decades.",
+  "highlights": [
+    {
+      "label": "US selloff",
+      "text": "US shares fell sharply on Friday after payrolls reportedly shrank, with the Nasdaq hit hardest by an AI-stock selloff."
+    },
+    {
+      "label": "Home values slump",
+      "text": "Cotality says national home values fell 1.7% in November, the largest monthly drop in at least 40 years."
+    },
+    {
+      "label": "Salesforce guidance",
+      "text": "Salesforce posted record quarterly revenue but guided below expectations and stopped reporting Agentforce ARR."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Make a hydration-plus-sunlight stop",
+        "body": "Step outside for five minutes of daylight in the morning or at lunch. Morning light helps anchor your body clock, which supports better sleep tonight. Pair it with a few slow, easy steps and refill your water bottle on the way back."
+      },
+      "quote": {
+        "text": "It does not matter how slowly you go as long as you do not stop.",
+        "author": "Confucius"
+      }
+    },
+    "martech": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce and OpenAI launch ChatGPTforce",
+          "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-and-OpenAI-Introduce-ChatGPTforce-Bringing-the-Power-of-the-1-AI-CRM-into-ChatGPT/default.aspx",
+          "source": "Salesforce",
+          "summary": "Marketing Cloud and Data 360 customers can now send conversion signals to OpenAI's ads platform, with audience building to follow. Pricing was not stated and the claims come from Salesforce's own release."
+        },
+        {
+          "title": "Zeta Global to buy Tealium",
+          "url": "https://finance.yahoo.com/technology/ai/articles/zeta-global-acquire-tealium-strengthening-210500253.html",
+          "source": "Yahoo Finance",
+          "summary": "Zeta Global plans to acquire the customer data platform Tealium for $525 million upfront, rising to as much as $725 million on performance targets. The deal is expected to close in Q4 2026 and consolidates the CDP market."
+        },
+        {
+          "title": "NIQ and Similarweb launch agentic commerce measurement",
+          "url": "https://www.businesswire.com/news/home/20261202683257/en/NIQ-and-Similarweb-Launch-Agentic-Commerce-Measurement-Linking-AI-Product-Recommendations-to-Online-Sales",
+          "source": "Business Wire",
+          "summary": "The US product links AI-tool product recommendations to product-page traffic and online sales across more than 90 e-retailers. It gives marketers a first way to attribute sales to AI shopping assistants."
+        },
+        {
+          "title": "Kargo unveils Kargo OS AI layer",
+          "url": "https://www.globenewswire.com/news-release/2026/12/02/3413859/0/en/kargo-announces-kargo-os-the-ai-layer-powering-intelligent-creative-and-media.html",
+          "source": "GlobeNewswire",
+          "summary": "Kargo OS combines agentic media buying, creative automation and workflow tools, with plans to open up to partners via the Model Context Protocol. Pricing and customers were not disclosed."
+        },
+        {
+          "title": "Basis links Salesforce and HubSpot CRM data to programmatic ads",
+          "url": "https://basis.com/news/connects-crm-data-from-salesforce-and-hubspot-to-programmatic-advertising",
+          "source": "Basis",
+          "summary": "Advertisers can activate Salesforce or HubSpot customer lists in programmatic campaigns without exporting files. Matching methods and pricing were not stated."
+        }
+      ]
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce posts record Q3 but guides below forecasts",
+          "url": "https://thenextweb.com/news/salesforce-forecast-misses-agentforce-arr-shares",
+          "source": "The Next Web",
+          "summary": "Salesforce reported record third-quarter revenue of about $11.6 billion, but its Q4 outlook of $12.14–12.29 billion fell short of analyst expectations. Shares fell on the news."
+        },
+        {
+          "title": "Salesforce stops reporting Agentforce ARR",
+          "url": "https://finance.yahoo.com/technology/ai/articles/salesforce-stopped-sharing-agentforce-revenue-052903903.html",
+          "source": "Yahoo Finance",
+          "summary": "The company now reports 'Agentic Work Units' rather than Agentforce annual recurring revenue. The last disclosed figure was above $1.5 billion in Q2 FY27, so investors lose a comparable growth gauge."
+        },
+        {
+          "title": "ChatGPTforce expands Salesforce–OpenAI partnership",
+          "url": "https://www.salesforce.com/ap/news/press-releases/2026/12/03/salesforce-openai-introduce-chatgptforce-bringing-the-power-of-the-1-ai-crm-to-chatgpt/",
+          "source": "Salesforce",
+          "summary": "An enhanced Salesforce plugin for ChatGPT adds voice and new Sales, Revenue and Marketing Cloud skills, running on Salesforce's new MCP server. Availability claims are Salesforce's own."
+        },
+        {
+          "title": "Agent identity, memory and metering arrive",
+          "url": "https://salesforcedevops.net/index.php/2026/12/03/salesforce-agent-identity-memory-pricing",
+          "source": "SalesforceDevops.net",
+          "summary": "Salesforce is rolling out agent identity tools, with personal agents and agent registration reportedly going generally available on 8 December. The MCP Server GA is expected in December."
+        },
+        {
+          "title": "Salesforce releases new AI agent infrastructure",
+          "url": "https://www.cio.com/article/4256107/salesforce-releases-new-ai-agent-infrastructure-capabilities.html",
+          "source": "CIO",
+          "summary": "New infrastructure capabilities aim to help enterprises run AI agents with governance and control. Admins should check release timing for their orgs."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "unknown",
+      "statusNote": "Live status pages could not be read, and no significant Salesforce incident for the last 48 hours was found in search results.",
+      "items": []
+    },
+    "australia": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Albanese says he will stay on as leader",
+          "url": "https://www.abc.net.au/news/2026-12-06/prime-minister-anthony-albanese-to-contest-2028-election/107467048",
+          "source": "ABC News",
+          "summary": "The prime minister says it is in the country's interests for him to remain leader after a year of falling polls. He also says he learned from Labor's heavy defeat in Victoria."
+        },
+        {
+          "title": "RBA documents show private credit contagion fears",
+          "url": "https://www.abc.net.au/news/2026-12-06/documents-show-risk-to-economy-of-private-credit/107461292",
+          "source": "ABC News",
+          "summary": "Freedom of information documents reveal the Reserve Bank worried risks in private credit could spread through the wider economy. It adds to scrutiny of a fast-growing, lightly regulated sector."
+        },
+        {
+          "title": "Australian among eight hostages killed at Pakistan mine",
+          "url": "https://www.abc.net.au/news/2026-12-06/australian-killed-in-pakistan-mine-terror-attack/107466834",
+          "source": "ABC News",
+          "summary": "Militants attacked a mine in Pakistan, killing eight hostages including an Australian. Foreign Minister Penny Wong says other Australians involved are confirmed safe."
+        },
+        {
+          "title": "Human remains found after suspected shark attack on NSW south coast",
+          "url": "https://www.abc.net.au/news/2026-12-06/surfer-missing-after-shark-sighting/107466990",
+          "source": "ABC News",
+          "summary": "Remains were found after a surfer went missing following a shark sighting. Authorities are treating it as a suspected shark attack."
+        },
+        {
+          "title": "Bondi attack survivor says his anger lingers",
+          "url": "https://www.abc.net.au/news/2026-12-06/evan-zlatkis-bondi-beach-shooting-terror-attack-survivor-speaks/107439530",
+          "source": "ABC News",
+          "summary": "Evan Zlatkis describes coming millimetres from death in the Bondi attack. His account highlights the lasting toll on survivors."
+        }
+      ]
+    },
+    "india": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Five-judge bench to hear election commissioner law challenge",
+          "url": "https://www.nationalheraldindia.com/national/supreme-court-hearing-cji-election-commissioner-appointment-law",
+          "source": "National Herald",
+          "summary": "The Supreme Court has set up a Constitution Bench to hear challenges to the 2023 law on appointing election commissioners, with hearings reported to begin 8 December. The petitions argue the selection panel excludes the Chief Justice."
+        },
+        {
+          "title": "Lok Sabha passes delimitation bills",
+          "url": "https://www.livelaw.in/",
+          "source": "LiveLaw",
+          "summary": "LiveLaw headlines report the Lok Sabha passed delimitation bills on 2 December after an earlier version failed on 30 November. Details and the final vote were not confirmed; link is the LiveLaw homepage."
+        },
+        {
+          "title": "Election Commission tells court SIR orders were unanimous",
+          "url": "https://ddnews.gov.in/en/tag/supreme-court/",
+          "source": "DD News",
+          "summary": "The Election Commission has told the Supreme Court that all three Special Intensive Revision orders across 2025 and 2026 were unanimous. The date of the filing is unclear; link is a tag page."
+        }
+      ]
+    },
+    "andhra": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Naidu aims for TDP sweep in 2029",
+          "url": "https://www.thehansindia.com/news/cities/amaravati/naidu-aims-at-100-strike-rate-for-tdp-in-2029-polls-1148757",
+          "source": "The Hans India",
+          "summary": "The chief minister set a goal of winning every seat in the 2029 polls and announced an economic empowerment programme for party workers. It signals the TDP's early election positioning."
+        },
+        {
+          "title": "TDP launches 2026–2028 membership drive",
+          "url": "https://www.nationpress.com/national/cm-naidu-announces-tdp-membership-drive",
+          "source": "NationPress",
+          "summary": "Naidu renewed his own membership and urged leaders and workers to build record enrolment. The drive runs from 2026 to 2028."
+        },
+        {
+          "title": "Amaravati to be developed as deep-tech capital",
+          "url": "https://telanganatoday.com/amaravati-will-be-developed-as-deep-tech-capital-says-chandrababu-naidu",
+          "source": "Telangana Today",
+          "summary": "Naidu said Amaravati would become a deep-tech hub focused on AI and quantum computing. This is from 24 November, older than 48 hours, as nothing newer was found."
+        }
+      ]
+    },
+    "usstocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "S&P 500",
+          "value": "about 7,297",
+          "change": "-1.5%"
+        },
+        {
+          "label": "Nasdaq Composite",
+          "value": "about 24,187",
+          "change": "-2.4%"
+        },
+        {
+          "label": "Dow Jones",
+          "value": "50,760.79",
+          "change": "-0.77%"
+        }
+      ],
+      "items": [
+        {
+          "title": "Payrolls fall 6,000 in November",
+          "url": "https://www.tradingview.com/news/benzinga:13e291348094b:0-wall-street-says-goodbye-to-warren-buffett-bloom-and-cyber-stocks-lead-as-payrolls-turn-negative-this-week-on-wall-street/",
+          "source": "TradingView / Benzinga",
+          "summary": "US employers reportedly shed 6,000 jobs against a forecast gain of 90,000, with prior months revised down by 78,000. Index figures above are approximate and sources differ slightly."
+        },
+        {
+          "title": "AI-linked selloff drags Nasdaq lowest",
+          "url": "https://financefeeds.com/dow-jones-50760-saturday-week-ahead-fed-hike-after-payrolls-fall-bull-51257-bear-50183/",
+          "source": "FinanceFeeds",
+          "summary": "Nvidia and Microsoft led declines, while the Dow held up better. The piece frames the week ahead around a possible Fed rate hike."
+        },
+        {
+          "title": "Weekly wrap: payrolls contract and AI concerns grow",
+          "url": "https://hdfcsky.com/news/nasdaq-gains-0-2percent-weekly-as-us-payrolls-contract-by-6000-and-ai-concerns-intensify",
+          "source": "HDFC Sky",
+          "summary": "One summary puts the Nasdaq up 0.2% for the week despite Friday's drop. Sources conflict on weekly moves."
+        }
+      ]
+    },
+    "austocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "ASX 200 (Fri close)",
+          "value": "9,161.9",
+          "change": "+0.44%"
+        }
+      ],
+      "items": [
+        {
+          "title": "ASX 200 closes higher on health care strength",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-asx-200-closes-0-44-prozent-higher-as-healthcare-leads/70634415",
+          "source": "Ad-hoc-news",
+          "summary": "The index gained 0.44% on Friday, led by health care, utilities and consumer discretionary stocks. AUD/USD was not found."
+        },
+        {
+          "title": "ASX 200 logs seven straight daily gains, up 3.72% for the week",
+          "url": "https://swingfolio.com/daily/2026-12-05/weekend",
+          "source": "Swingfolio",
+          "summary": "The benchmark hit its highest close since 25 August. Wall Street's Friday slump may weigh on Monday's open."
+        },
+        {
+          "title": "Shares rise as gold and copper fall",
+          "url": "https://journalarta.com/en/2026/12/04/asx-200-today-australian-shares-rise-as-gold-and-copper-fall/",
+          "source": "JournalArta",
+          "summary": "Australian shares rose despite weaker gold and copper prices. It shows gains were broad rather than resource-led."
+        }
+      ]
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Home values fall 1.7% in November",
+          "url": "https://mlq.ai/news/australian-home-values-fall-17-in-november-85-below-their-peak/",
+          "source": "MLQ.ai",
+          "summary": "Cotality data shows national values 8.5% below their peak. Cotality's research head reportedly sees a further 5–9% fall possible."
+        },
+        {
+          "title": "Biggest monthly fall in at least 40 years",
+          "url": "https://propertyupdate.com.au/australian-home-values-post-largest-decline-in-at-least-40-years-latest-cotality-home-value-index/",
+          "source": "Property Update",
+          "summary": "The November decline is the largest monthly drop in the series history. It underlines the pressure from affordability and rate rises."
+        },
+        {
+          "title": "Sydney values down 2.0% in November",
+          "url": "https://nglobenews.com/en/article/sydney-home-values-largest-fall-40-years-november-2026-11-30",
+          "source": "N Global News",
+          "summary": "Sydney led capital city falls in the Cotality index. Figures are preliminary summaries of the release."
+        },
+        {
+          "title": "Auction clearance rate slumps to 41.1%",
+          "url": "https://www.brokernews.com.au/news/breaking-news/auction-clearance-slumps-to-41-1-sydney-withdrawals-double-hammer-sales-290401.aspx",
+          "source": "Broker News",
+          "summary": "The preliminary combined-capitals rate was the lowest since April 2020, reportedly for the week ending 29 November. Date not fully confirmed."
+        },
+        {
+          "title": "Cotality final clearance rates, week ending 15 November",
+          "url": "https://www.cotality.com/au/press-releases/final-clearance-rates-week-ending-15-november-2026",
+          "source": "Cotality",
+          "summary": "Cotality's final weekly figures show the auction market trend before the late-November slump. Older than 48 hours as newer final figures were not found."
+        }
+      ]
+    }
+  }
+}
