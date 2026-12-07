@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-07",
+  "longDate": "Monday 7 December 2026",
+  "clock": "12:48 pm AEDT",
+  "generatedAt": "2026-12-07T01:48:14.493Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — Australian home values have posted their steepest monthly fall on record, and Wall Street slid after a surprise US jobs loss.",
+  "highlights": [
+    {
+      "label": "Home values",
+      "text": "Cotality says national home values fell 1.7% in November, the eighth straight monthly decline and the largest downturn on record."
+    },
+    {
+      "label": "Wall Street slide",
+      "text": "The S&P 500 fell about 1.5% on Friday after US employers unexpectedly cut jobs in November."
+    },
+    {
+      "label": "RBI hike",
+      "text": "The Reserve Bank of India reportedly raised its repo rate by 50 basis points to 6% on 4 December to fight inflation."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Try a five-minute desk reset before the afternoon slump",
+        "body": "Stand up, roll your shoulders, do ten slow bodyweight squats and take a few steady breaths. Short movement breaks help break up long periods of sitting and can lift energy for the next task. Set a recurring reminder so it happens without needing willpower."
+      },
+      "quote": {
+        "text": "It always seems impossible until it's done.",
+        "author": "Nelson Mandela"
+      }
+    },
+    "martech": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Zeta Global to buy CDP provider Tealium for US$525 million",
+          "url": "https://www.cmswire.com/customer-data-platforms/zeta-global-to-acquire-cdp-provider-tealium-for-525-million/",
+          "source": "CMSWire",
+          "summary": "Zeta Global agreed on 2 December to acquire Tealium for US$525 million upfront, with up to US$200 million more in stock earnouts tied to fiscal 2027–2029 targets. It is another sign of consolidation among customer data platforms, with closing expected in Q4 2026."
+        },
+        {
+          "title": "Salesforce and OpenAI deepen ChatGPT integration",
+          "url": "https://solutionsreview.com/crm/2026/12/04/top-martech-news-from-the-week-of-december-4th",
+          "source": "Solutions Review",
+          "summary": "Salesforce expanded its OpenAI partnership, adding a ChatGPT plugin built on its new MCP server, and a related report says Marketing Cloud and Data 360 customers can send conversion signals to OpenAI's ads platform. It points to marketers being able to work with CRM data and AI ads from inside AI assistants."
+        },
+        {
+          "title": "Braze shareholder vote on Salesforce takeover set for January",
+          "url": "https://newsletter.chiefmartec.com/p/martech-consolidation-infrastructure-and-the-braze-salesforce-deal",
+          "source": "Chiefmartec",
+          "summary": "Braze's proxy schedules a shareholder vote on 12 January 2027 on Salesforce's US$47.50-a-share cash offer, with closing expected in Braze's fiscal year from February 2027. The deal would bring a major customer engagement platform into Salesforce's marketing stack."
+        },
+        {
+          "title": "HubSpot opens Inbound Agent public beta",
+          "url": "https://www.martechnotes.com/hubspot-puts-inbound-agent-into-public-beta-with-credit-based-lead-qualification/",
+          "source": "Martech Notes",
+          "summary": "HubSpot put its Inbound Agent into public beta on 1 December, with credit-based lead qualification and pre-deployment testing. It shows AI agents moving into everyday lead handling, with usage-based pricing."
+        },
+        {
+          "title": "Adobe adds Creative Studio AI modules to Advertising Cloud",
+          "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
+          "source": "MarTech.org",
+          "summary": "Adobe released AI modules inside Adobe Advertising Cloud covering ad creation, decisioning and analysis, per a 3 December roundup. It brings creative production and media planning closer together for advertisers."
+        }
+      ]
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce posts record Q3 revenue but shares drop about 10%",
+          "url": "https://stockanalysis.com/news/crm-q3-fy2027-earnings-weak-forecast/",
+          "source": "StockAnalysis",
+          "summary": "Revenue rose 13% to US$11.6 billion, but a Q4 forecast of US$12.14–12.29 billion fell short of analyst expectations and the stock fell roughly 10% after hours. Reported drop sizes vary between sources."
+        },
+        {
+          "title": "Salesforce drops Agentforce ARR from quarterly results",
+          "url": "https://letsdatascience.com/news/salesforce-drops-agentforce-arr-from-q3-results-reports-72b-bf781284",
+          "source": "Let's Data Science",
+          "summary": "Salesforce no longer headlines Agentforce annual recurring revenue and instead reports 7.2 billion agent 'work units'. The change makes it harder to compare AI revenue with earlier quarters."
+        },
+        {
+          "title": "Free cash flow falls 33% as US$25 billion buyback completes",
+          "url": "https://fool.com/investing/2026/12/03/why-salesforce-stock-fell-today",
+          "source": "Motley Fool",
+          "summary": "Free cash flow was US$1.5 billion, down 33%, while the accelerated share repurchase retired 133 million shares. Investor concern about AI disruption and slowing contracted revenue growth also weighed on the stock, per coverage."
+        },
+        {
+          "title": "Salesforce adds ChatGPT and AWS plugins",
+          "url": "https://solutionsreview.com/crm/2026/12/04/top-martech-news-from-the-week-of-december-4th",
+          "source": "Solutions Review",
+          "summary": "Salesforce launched a ChatGPT plugin built on its MCP server and another bringing its tools into the AWS Quick suite. Customers can reach Salesforce data from the AI tools they already use."
+        },
+        {
+          "title": "Braze acquisition heads to shareholder vote",
+          "url": "https://newsletter.chiefmartec.com/p/martech-consolidation-infrastructure-and-the-braze-salesforce-deal",
+          "source": "Chiefmartec",
+          "summary": "The US$5.66 billion Braze deal, announced in October, goes to a Braze shareholder vote on 12 January 2027. The two firms stay separate until it closes."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "unknown",
+      "statusNote": "No significant Salesforce incident or APAC maintenance notice was found for the last 48 hours; live status could not be checked directly, so confirm at status.salesforce.com.",
+      "items": [
+        {
+          "title": "Global outage in September remains the latest major incident found",
+          "url": "https://www.theregister.com/2026/09/16/salesforce-staggers-back-to-feet-after-global-outage/5296800",
+          "source": "The Register",
+          "summary": "A September 2026 outage caused delays, intermittent errors and access problems before services recovered. This is older than 48 hours and is included for context only."
+        }
+      ]
+    },
+    "australia": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Albanese says he will contest the 2028 election",
+          "url": "https://www.abc.net.au/news/2026-12-06/prime-minister-anthony-albanese-to-contest-2028-election/107467048",
+          "source": "ABC News",
+          "summary": "The Prime Minister said his government is good but not perfect, ruled out an early election and flagged a reshuffle next year. He also said Victorian Labor's defeat held lessons for the federal party."
+        },
+        {
+          "title": "Bondi Hanukkah attack anniversary marked with vigil",
+          "url": "https://www.abc.net.au/news/2026-12-06/we-are-one-bondi-attack-event-commemorate-/107455234",
+          "source": "ABC News",
+          "summary": "The We Are One event remembered the 16 people killed a year ago, with Albanese lighting the first candle. The anniversary is described as very difficult for Australia's Jewish community."
+        },
+        {
+          "title": "Jess Wilson's Liberal–National ministry takes shape in Victoria",
+          "url": "https://www.abc.net.au/news/2026-12-04/victorian-government-parliament-cabinet-coalition/107457444",
+          "source": "ABC News",
+          "summary": "Premier Jess Wilson named her ministry on 3 December, with Danny O'Brien as Deputy Premier, after Labor's heavy election defeat. Stakeholders are split on the new portfolios as policy focus shifts."
+        },
+        {
+          "title": "Labor passes most priority bills in final sitting week",
+          "url": "https://www.capitalbrief.com/article/four-bills-to-watch-in-parliaments-final-sitting-week-8cfa0b01-277c-41ea-a7c1-1f841e55f092/",
+          "source": "Capital Brief",
+          "summary": "Reporting indicates four of five priority bills passed with Greens support, including a 30% minimum tax on trusts and a digital duty of care for big tech. Based on a secondary summary, so details are not independently confirmed."
+        },
+        {
+          "title": "Poll shows trust problem for Albanese",
+          "url": "https://www.capitalbrief.com/article/on-the-call-albaneses-trust-problem-last-sitting-week-of-parliament-9e79473f-d54a-438a-8361-e6afe0beeea1/",
+          "source": "Capital Brief",
+          "summary": "A Capital Brief/DemosAU poll found about half of Australians say Albanese is not trustworthy and 52% say he is out of touch. It adds pressure for a political reset next year."
+        }
+      ]
+    },
+    "india": {
+      "ok": true,
+      "items": [
+        {
+          "title": "RBI reportedly hikes repo rate by 50 bps to 6%",
+          "url": "https://www.angelone.in/news/research/rbi-monetary-policy-review-report-december-2026-repo-rate-hiked-by-50-bps-to-6-growth-and-inflation-projections",
+          "source": "Angel One",
+          "summary": "Secondary reports say the RBI raised the repo rate to 6% on 4 December, its second straight hike, as October retail inflation topped 6%. Sources differ on the vote split, so check the RBI release."
+        },
+        {
+          "title": "Winter session of Parliament set for 21–30 December",
+          "url": "https://www.business-standard.com/amp/india-news/winter-session-of-parliament-to-be-held-from-dec-21-30-kiren-rijiju-126120500161_1.html",
+          "source": "Business Standard",
+          "summary": "Parliamentary Affairs Minister Kiren Rijiju announced the dates, leaving about seven working days. The opposition criticised the short, Christmas-affected schedule."
+        },
+        {
+          "title": "Rahul Gandhi attacks new delimitation law",
+          "url": "https://theprint.in/india/modis-2026-wrapped-7-9-gdp-growth-poverty-removal-india-eu-trade-deal/3119128/",
+          "source": "ThePrint",
+          "summary": "Rahul Gandhi criticised a delimitation law that uses the 2011 census to reserve SC and ST seats, saying Congress will not allow its voice to be stifled in Parliament. The dispute is likely to feature in the winter session."
+        },
+        {
+          "title": "Modi shares '2026 Wrapped' recap",
+          "url": "https://www.narendramodi.in/prime-minister-narendra-modi-shares-2026-wrapped-highlighting-key-national-milestones-across-sectors-underscores-india-first-as-the-constant-track",
+          "source": "narendramodi.in",
+          "summary": "The Prime Minister posted an 18-slide recap of the year's milestones, with coverage citing 7.9% GDP growth and an India–EU trade deal. These are government-promoted claims."
+        },
+        {
+          "title": "Modi calls for 10-year policing roadmap",
+          "url": "https://ddindia.co.in/2026/12/india-first-pm-modi-shares-year-end-recap-of-indias-key-milestones-in-2026/",
+          "source": "DD India",
+          "summary": "Modi called for a 10-year roadmap for modern policing and was due to open India Biennale'26 in Delhi. Details of the plan were not provided in the listing."
+        }
+      ]
+    },
+    "andhra": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Cabinet clears 30 items including ₹36,000 crore of investments",
+          "url": "https://thesouthfirst.com/andhrapradesh/andhra-cabinet-clears-30-proposals-including-%E2%82%B936000-crore-investments-msme-bill/",
+          "source": "The South First",
+          "summary": "The cabinet approved an MSME Right to Business Bill and investments including Kia's second plant at Penukonda (₹19,000 crore). The meeting is about nine days old; no newer cabinet meeting was found."
+        },
+        {
+          "title": "Naidu pushes faster Amaravati construction",
+          "url": "https://theprint.in/india/speed-up-amaravati-construction-work-complete-every-project-within-timeline-andhra-cm-to-officials/2999466/",
+          "source": "ThePrint",
+          "summary": "The Chief Minister told officials to finish capital projects within timelines. The article date is unclear and may be older than 48 hours."
+        },
+        {
+          "title": "Amaravati pitched as deep-tech capital",
+          "url": "https://telanganatoday.com/amaravati-will-be-developed-as-deep-tech-capital-says-chandrababu-naidu",
+          "source": "Telangana Today",
+          "summary": "Naidu said Amaravati will be developed as a deep-tech capital focused on AI and quantum computing. The page appears dated 24 November; older than preferred."
+        },
+        {
+          "title": "Second phase of Amaravati land pooling advances",
+          "url": "https://www.business-standard.com/india-news/amaravati-land-pooling-phase-two-progressing-smoothly-says-cm-naidu-125120600654_1.html",
+          "source": "Business Standard",
+          "summary": "Naidu said phase two of land pooling is going smoothly, covering about 16,666 acres across seven villages. Publication date is uncertain, so treat as background."
+        },
+        {
+          "title": "Andhra plans social media ban for under-13s",
+          "url": "https://www.deccanherald.com/amp/story/india%2Fandhra-pradesh%2Ffruits-of-amaravati-development-must-first-go-to-farmers-who-sacrificed-their-land-andhra-cm-chandrababu-naidu-3758013",
+          "source": "Deccan Herald",
+          "summary": "Naidu said farmers who gave up land should get the first benefits of Amaravati's development. Date not confirmed; no fresh Andhra Pradesh news from the last 48 hours was found."
+        }
+      ]
+    },
+    "usstocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "S&P 500",
+          "value": "7,297.07",
+          "change": "-1.47%"
+        },
+        {
+          "label": "Dow Jones",
+          "value": "50,760.79",
+          "change": "-0.77%"
+        },
+        {
+          "label": "Nasdaq Composite",
+          "value": "Not found",
+          "change": "n/a"
+        }
+      ],
+      "items": [
+        {
+          "title": "Stocks sink on AI sell-off and weak jobs data",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+          "source": "Yahoo Finance",
+          "summary": "The major indexes fell on Friday as the AI sell-off deepened and bitcoin dropped below US$50,000. Figures come from a secondary summary and the Nasdaq close was not found."
+        },
+        {
+          "title": "US employers cut 6,000 jobs in November",
+          "url": "https://www.stocktitan.net/articles/november-2026-jobs-report",
+          "source": "Stock Titan",
+          "summary": "Payrolls fell by 6,000 against expectations of a gain of roughly 70,000 or more, with unemployment reported at 4.0%. Pay growth was reported below inflation."
+        },
+        {
+          "title": "Fed decision looms on 9 December",
+          "url": "https://wisevoter.com/world/us/2026/12/03/stocks-steady-ahead-jobs-report-fed-decision",
+          "source": "Wisevoter",
+          "summary": "Before the jobs report, traders had priced a high chance of a quarter-point Fed move at the 9 December meeting. The weak payrolls could change that outlook."
+        },
+        {
+          "title": "Nvidia delays quarterly filing",
+          "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-04",
+          "source": "Financial Frontier",
+          "summary": "Nvidia said it would delay its quarterly SEC filing, adding to AI-sector unease. Reason not detailed in the source; not independently confirmed."
+        }
+      ]
+    },
+    "austocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "ASX 200 (Fri close)",
+          "value": "9,161.9",
+          "change": "+0.44%"
+        },
+        {
+          "label": "ASX 200 futures",
+          "value": "Indicated higher open",
+          "change": "+0.3%"
+        },
+        {
+          "label": "AUD/USD",
+          "value": "Not found",
+          "change": "n/a"
+        }
+      ],
+      "items": [
+        {
+          "title": "ASX 200 notches seventh straight gain",
+          "url": "https://swingfolio.com/daily/2026-12-04/afternoon",
+          "source": "Swingfolio",
+          "summary": "The index closed Friday at about 9,161.9, led by health care and financials while resources slipped. A weekly wrap puts the gain near 3.7%, though another source says 3.1%."
+        },
+        {
+          "title": "Premier Investments sinks on weak retail update",
+          "url": "https://thelibraryestate.com/australia-markets-pre-market-briefing-seven-session-rally-faces-retail-and-rate-decisions-dec-7-2026/",
+          "source": "The Library",
+          "summary": "Premier Investments fell about 12.7% after reporting global retail sales down 7.5% over the first 18 weeks of FY27. Zip Co rose about 8% on its planned US/Australia separation."
+        },
+        {
+          "title": "Metcash result and RBA decision due this week",
+          "url": "https://thelibraryestate.com/australia-markets-mid-morning-update-gold-rally-lifts-miners-as-metcash-slides-dec-7-2026/",
+          "source": "The Library",
+          "summary": "Metcash reports first-half results today and the RBA Board is reported to decide on Tuesday. Gold-led miner gains and a slide in Metcash were noted in morning trade."
+        },
+        {
+          "title": "Small caps outperform as resources and banks lift market",
+          "url": "https://smallcaps.com.au/article/weekly-wrap-2026-12-04-47029a3f-fc27-429f-b22c-6019308b4760",
+          "source": "SmallCaps",
+          "summary": "The weekly wrap said resources and banks lifted the ASX while small caps outperformed. The index is at its highest since late August."
+        }
+      ]
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Home values fall 1.7% in November, steepest downturn on record",
+          "url": "https://propertyinvestmentprofessionals.com.au/research-insights/cotality-home-value-index-november-2026-eighth-fall-largest-downturn-40-years",
+          "source": "Property Investment Professionals",
+          "summary": "Cotality's national index fell 1.7%, the eighth straight monthly drop, leaving values about 8.5% below their peak. Reports describe it as the largest downturn in the index's history."
+        },
+        {
+          "title": "Brisbane and Perth lead the declines",
+          "url": "https://financeintime.com/news/2026/12/02/australian-home-values-post-their-steepest-downturn-on-record-as-brisbane-and",
+          "source": "Finance in Time",
+          "summary": "Brisbane fell 3.0% and Perth 2.5%, with Sydney down 2.0% and Melbourne 0.9%. Capital cities dropped 1.9% and regions 1.2%."
+        },
+        {
+          "title": "Values 5.8% lower than a year ago",
+          "url": "https://yield.estate/en/news/australia-home-values-november-2026",
+          "source": "Yield Estate",
+          "summary": "Annual values are about 5.8% lower and October's fall was revised from 1.2% to 1.4%. Sources differ on whether the peak was March or April 2026."
+        },
+        {
+          "title": "Median value about A$868,000 after fall from peak",
+          "url": "https://mlq.ai/news/australian-home-values-fall-17-in-november-85-below-their-peak/",
+          "source": "MLQ.ai",
+          "summary": "The national median is roughly A$867,834, about A$81,000 below its peak. This shows how much equity buyers have lost in under a year."
+        },
+        {
+          "title": "Auction volumes ease into Christmas",
+          "url": "https://www.cotality.com/au/press-releases/final-clearance-rates-week-ending-29-november-2026",
+          "source": "Cotality",
+          "summary": "Cotality expects about 1,900 auctions this week, down from 2,121. No clearance rate was available in the search snippet."
+        }
+      ]
+    }
+  }
+}
