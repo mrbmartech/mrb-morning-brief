@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The MrB Morning Brief, Tuesday 8 December 2026</title>
+<meta name="description" content="Australian home values have posted their steepest monthly fall in at least 40 years, while Salesforce and Zeta Global dominate the martech deal news.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2212%22 fill=%22%23121212%22/><text x=%2250%22 y=%2272%22 font-family=%22Georgia%22 font-weight=%22700%22 font-size=%2266%22 fill=%22white%22 text-anchor=%22middle%22>B</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,700;1,6..72,400;1,6..72,500&family=Libre+Franklin:wght@400;500;600;700&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#E6E9E3; --paper:#FBFBF8; --ink:#16181A; --body:#34383C; --muted:#5E6469; --hair:#DCDFD8; --rule:#16181A;
+  --link:#2F5F86; --up:#0A7A3E; --down:#C3201F; --tint:#F0F2EC; --accent:#7A1F2B;
+  --head:"Newsreader","Iowan Old Style","Times New Roman",Georgia,serif;
+  --text:"Newsreader","Iowan Old Style",Georgia,serif;
+  --sans:"Libre Franklin","Franklin Gothic Medium","Helvetica Neue",Arial,sans-serif;
+  --black:"UnifrakturMaguntia","Old English Text MT",Georgia,serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --desk:#0D0F10; --paper:#17191B; --ink:#ECEDEA; --body:#D0D3CF; --muted:#9EA4A8; --hair:#2C3033; --rule:#ECEDEA;
+  --link:#86B6DE; --up:#5CC48A; --down:#F0716F; --tint:#1E2124; --accent:#E08A95; color-scheme:dark;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--desk);color:var(--ink);font:400 17px/1.55 var(--text);padding-bottom:env(safe-area-inset-bottom,0);font-optical-sizing:auto}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--muted)}
+a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.page{max-width:80rem;margin:1.5rem auto;padding:0 2.25rem;background:var(--paper);box-shadow:0 1px 2px rgba(20,24,28,.06),0 12px 40px -12px rgba(20,24,28,.18)}
+
+/* Masthead */
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:1rem;padding:calc(env(safe-area-inset-top,0px) + 1rem) 0 .4rem;font:500 .78rem/1.4 var(--sans)}
+.top .date{font-weight:700}
+.top .date span{display:block;font-weight:400;color:var(--muted)}
+.top .hello{text-align:center;font:italic 400 .95rem/1.3 var(--head);color:var(--body)}
+.top .days{display:flex;gap:.9rem;justify-content:flex-end}
+.top .days a:hover{text-decoration:underline}
+.mast{text-align:center;margin:.2rem 0 .9rem}
+.mast a{font:400 clamp(2.4rem,6.6vw,4.6rem)/1 var(--black);color:var(--ink);letter-spacing:.005em}
+.secbar{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);position:relative;margin-bottom:3px}
+.secbar::after{content:"";position:absolute;left:0;right:0;bottom:-4px;border-bottom:1px solid var(--rule)}
+.secbar ul{list-style:none;margin:0;padding:.55rem 0;display:flex;justify-content:center;flex-wrap:wrap;gap:.35rem 1.4rem;font:500 .8rem/1.3 var(--sans)}
+.secbar a:hover{text-decoration:underline}
+
+/* Front page */
+.front{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr) minmax(0,.95fr);margin-top:1.4rem;border-bottom:1px solid var(--rule)}
+.front>*{padding:0 1.4rem 1.6rem;border-left:1px solid var(--hair)}
+.front>*:first-child{padding-left:0;border-left:0}
+.front>*:last-child{padding-right:0}
+.kicker{font:700 .74rem/1.3 var(--sans);margin:0 0 .5rem;color:var(--accent)}
+.top-story h1{font:700 clamp(1.9rem,3.5vw,2.8rem)/1.08 var(--head);margin:0 0 1.1rem;letter-spacing:-.018em;text-wrap:balance}
+.bullets{margin:0;padding-left:1.1rem;color:var(--body)}
+.bullets li{margin:0 0 .65rem;font-size:1rem;line-height:1.45}
+.bullets li::marker{color:var(--muted)}
+.bullets b{font:700 .95rem/1.3 var(--head);color:var(--ink)}
+.stamp{margin:1rem 0 0;font:400 .75rem/1.3 var(--sans);color:var(--muted)}
+
+.box h2{font:700 .72rem/1.3 var(--sans);margin:0 0 .6rem}
+.box+.box{margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid var(--hair)}
+.status{display:flex;gap:.5rem;align-items:baseline;font:700 1.05rem/1.3 var(--head);margin:0 0 .35rem}
+.status i{width:.55rem;height:.55rem;border-radius:50%;flex:none;background:var(--muted);transform:translateY(-.05rem)}
+.status i.clear{background:var(--up)}.status i.issues{background:var(--down)}
+.note{margin:0;color:var(--body);font-size:.92rem;line-height:1.45}
+.inc{list-style:none;margin:.7rem 0 0;padding:0}
+.inc li{padding:.55rem 0;border-top:1px solid var(--hair);font-size:.88rem;line-height:1.4;color:var(--body)}
+.inc a{display:block;font:700 .95rem/1.3 var(--head);color:var(--ink);margin-bottom:.15rem}
+table.mkt{width:100%;border-collapse:collapse;font:400 .85rem/1.3 var(--sans);font-variant-numeric:tabular-nums}
+table.mkt caption{text-align:left;font:700 .78rem/1.3 var(--sans);padding:.2rem 0 .3rem;color:var(--muted)}
+table.mkt td{padding:.38rem 0;border-top:1px solid var(--hair)}
+table.mkt td:nth-child(2),table.mkt td:nth-child(3){text-align:right;white-space:nowrap}
+table.mkt td:nth-child(3){width:4.8rem;font-weight:700}
+table.mkt+table.mkt{margin-top:.8rem}
+.up{color:var(--up)}.down{color:var(--down)}
+
+.opinion{background:var(--tint)}
+.front>.opinion{padding:1.2rem 1.3rem 1.4rem;border-left:0;margin-bottom:1.6rem;align-self:start}
+.opinion blockquote{margin:0;font:italic 500 1.4rem/1.32 var(--head);text-wrap:balance}
+.opinion cite{display:block;margin:.55rem 0 0;font:500 .8rem/1.3 var(--sans);font-style:normal;color:var(--muted)}
+.opinion h3{font:700 1.05rem/1.25 var(--head);margin:1.3rem 0 .3rem;padding-top:1rem;border-top:1px solid var(--hair)}
+.opinion h3+p{margin:0;font-size:.95rem;line-height:1.5;color:var(--body)}
+.opinion .kicker{margin:0 0 .5rem}
+
+/* Sections */
+.sec{margin-top:2.2rem;padding-top:.5rem;border-top:1px solid var(--rule);scroll-margin-top:1rem}
+.sec>h2{font:700 1rem/1.3 var(--sans);margin:0 0 1rem;color:var(--accent)}
+.sec>h2 a::after{content:" ›";color:var(--muted)}
+.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.grid>*{padding:0 1.4rem;border-left:1px solid var(--hair)}
+.grid>*:first-child{padding-left:0;border-left:0}
+.grid>*:last-child{padding-right:0}
+.lead h3{font:700 clamp(1.45rem,2.4vw,1.85rem)/1.14 var(--head);margin:0 0 .55rem;letter-spacing:-.012em;text-wrap:balance}
+.lead p{margin:0;font-size:1.02rem;line-height:1.5;color:var(--body);max-width:60ch}
+.src{display:block;margin-top:.6rem;font:500 .72rem/1.3 var(--sans);color:var(--muted)}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:.85rem 0;border-top:1px solid var(--hair)}
+.list li:first-child{padding-top:0;border-top:0}
+.list h3{font:700 1.08rem/1.25 var(--head);margin:0 0 .3rem;letter-spacing:-.005em}
+.list p{margin:0;font-size:.9rem;line-height:1.45;color:var(--muted)}
+.missing{margin:0;color:var(--muted);font-style:italic}
+.lead a:hover,.list a:hover,.inc a:hover{color:var(--muted)}
+
+/* Archive */
+.arch{list-style:none;margin:1.5rem 0 0;padding:0;max-width:46rem}
+.arch li{padding:1.1rem 0;border-top:1px solid var(--hair)}
+.arch .d{font:700 .75rem/1.3 var(--sans);color:var(--muted)}
+.arch a{display:block;margin-top:.3rem;font:700 1.3rem/1.25 var(--head)}
+.arch-title{font:700 2rem/1.15 var(--head);margin:1.6rem 0 0}
+
+footer.f{margin-top:3rem;padding:1.2rem 0 3rem;border-top:1px solid var(--rule);font:400 .78rem/1.5 var(--sans);color:var(--muted)}
+footer.f .fm{font:400 1.5rem/1 var(--black);color:var(--ink);display:block;margin-bottom:.6rem}
+
+@media (max-width:980px){
+  .page{margin:0 auto}
+  .front>.opinion{margin-bottom:1.6rem}
+  .front{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .front .top-story{grid-column:1/-1;padding:0 0 1.6rem;border-left:0;border-bottom:1px solid var(--hair);margin-bottom:1.4rem}
+  .front .markets{padding-left:0;border-left:0}
+}
+@media (max-width:680px){
+  body{font-size:15px}
+  .page{padding:0 1rem;margin:0;box-shadow:none}
+  .top{grid-template-columns:1fr auto}
+  .top .hello{display:none}
+  .mast a{font-size:min(2.35rem,8.4vw);white-space:nowrap}
+  .secbar ul{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding:.55rem .1rem;scrollbar-width:none}
+  .secbar ul::-webkit-scrollbar{display:none}
+  .secbar li{flex:none}
+  .front{grid-template-columns:1fr}
+  .front>*{padding:0 0 1.4rem;border-left:0}
+  .front>*+*{border-top:1px solid var(--hair);padding-top:1.2rem}
+  .front .top-story{margin-bottom:0}
+  .grid{grid-template-columns:1fr}
+  .grid>*{padding:0;border-left:0}
+  .grid .list{margin-top:1rem;padding-top:.9rem;border-top:1px solid var(--hair)}
+}
+</style>
+</head>
+<body><div class="page">
+<header>
+<div class="top"><div class="date">Tuesday 8 December 2026<span>Prepared 5:42 pm AEDT</span></div><div class="hello">Hello Mr.Bhaskar</div><nav class="days" aria-label="Other days"><a href="/2026-12-07/">‹ Mon, 7 Dec</a><a href="/archive/">Archive</a></nav></div>
+<div class="mast"><a href="/">The MrB Morning Brief</a></div>
+<nav class="secbar" aria-label="Sections"><ul><li><a href="#martech">MarTech</a></li><li><a href="#salesforce">Salesforce news</a></li><li><a href="#australia">Australia top 5</a></li><li><a href="#india">India top 5</a></li><li><a href="#andhra">Andhra Pradesh top 5</a></li><li><a href="#usstocks">US stocks</a></li><li><a href="#austocks">AU stocks</a></li><li><a href="#property">Australian real estate top 5</a></li></ul></nav>
+</header>
+<main>
+<section class="front">
+<article class="top-story"><p class="kicker">Today’s top stories</p><h1>Australian home values have posted their steepest monthly fall in at least 40 years, while Salesforce and Zeta Global dominate the martech deal news.</h1><ul class="bullets"><li><b>Housing slump.</b> Cotality says national home values fell 1.7% in November, the largest monthly drop on record and the eighth fall in a row.</li><li><b>Salesforce results.</b> Record $11.63bn quarterly revenue, yet shares dropped about 11% after hours on a softer forward outlook.</li><li><b>Zeta buys Tealium.</b> Zeta Global will acquire the Tealium customer data platform for $525 million upfront, with up to $200 million more in earnouts.</li></ul></article>
+<div class="markets"><section class="box" id="sfstatus"><h2>Salesforce issues &amp; downtime</h2><p class="status"><i class="clear" aria-hidden="true"></i>No major issues found</p><p class="note">No significant Salesforce incidents were found in the last 48 hours; only minor, resolved degradations were listed for 2 December, and planned maintenance was not verified.</p></section><section class="box"><h2>Markets</h2><table class="mkt"><caption>US stocks</caption><tbody><tr><td>S&amp;P 500 (Fri 4 Dec close)</td><td>7,405.98</td><td class="up">▲ 0.06%</td></tr><tr><td>Nasdaq Composite (Fri 4 Dec close)</td><td>24,773.02</td><td class="up">▲ 0.34%</td></tr><tr><td>Dow Jones (Fri 4 Dec close)</td><td>51,156.87</td><td class="down">▼ 0.20%</td></tr></tbody></table></section></div>
+<aside class="opinion" id="health"><p class="kicker">Health &amp; fitness</p>
+<blockquote>“Take care of your body. It&#39;s the only place you have to live.”<cite>Jim Rohn</cite></blockquote>
+<h3>Set an afternoon caffeine cut-off</h3><p>Pick a time around early afternoon after which you switch to water or herbal tea. Caffeine can linger for hours and make it harder to fall asleep, so an earlier cut-off tends to support better sleep tonight. Notice how you feel in the morning and adjust the time to suit you.</p></aside>
+</section>
+<section class="sec" id="martech"><h2><a href="#martech">MarTech</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.cmswire.com/customer-data-platforms/zeta-global-to-acquire-cdp-provider-tealium-for-525-million/" rel="noopener">Zeta Global to buy Tealium for $525m upfront</a></h3><p>Zeta Global announced on 2 December that it will acquire customer data platform Tealium for $525 million upfront, with an earnout of up to $200 million tied to 2027–2029 targets. The deal is expected to close in Q4 2026 and consolidates the CDP market around AI-driven data infrastructure.</p><span class="src">CMSWire</span></article>
+<ul class="list"><li><h3><a href="https://www.contentgrip.com/salesforce-chatgptforce-ad-conversions/" rel="noopener">Salesforce sends conversion data to ChatGPT Ads</a></h3><p>Marketing Cloud and Data 360 customers can now pass conversion data to OpenAI&#39;s ads platform as part of the ChatGPTforce announcement. It gives marketers a way to measure results from a new AI advertising channel, though some capabilities are still listed as coming soon.</p><span class="src">ContentGrip</span></li><li><h3><a href="https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-3-2026/" rel="noopener">NIQ and Similarweb link AI product recommendations to sales</a></h3><p>NIQ and Similarweb launched Agentic Commerce Measurement on 2 December, connecting products recommended by AI tools to page visits and online sales across more than 90 US retailers. It points to brands needing new ways to track performance through AI assistants. Reported via a single newsletter roundup.</p><span class="src">Agile Brand Guide (news roundup)</span></li><li><h3><a href="https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-3-2026/" rel="noopener">TapClicks adds AI search visibility tracking</a></h3><p>TapClicks launched answer-engine and generative-engine tracking on 3 December, measuring how often ChatGPT, Google AI Overviews, Claude and Perplexity mention a brand. The tool includes an AI share-of-voice score against competitors. Not independently confirmed.</p><span class="src">Agile Brand Guide (news roundup)</span></li><li><h3><a href="https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-5-2026/" rel="noopener">Optimove partners with Machina Sports on AI-written previews</a></h3><p>Optimove announced on 4 December that Machina Sports&#39; AI agents will generate sports previews for use in CRM and email campaigns. It shows AI content generation moving directly into lifecycle marketing. Not independently confirmed.</p><span class="src">Agile Brand Guide (news roundup)</span></li></ul></div></section>
+<section class="sec" id="salesforce"><h2><a href="#salesforce">Salesforce news</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://investor.salesforce.com/news/news-details/2026/Salesforce-and-OpenAI-Introduce-ChatGPTforce-Bringing-the-Power-of-the-1-AI-CRM-into-ChatGPT/default.aspx" rel="noopener">Salesforce and OpenAI launch ChatGPTforce</a></h3><p>Salesforce and OpenAI introduced ChatGPTforce, bringing Salesforce into ChatGPT through an MCP server, sales and marketing skills, and advertiser tools for OpenAI&#39;s ads platform. Salesforce says ChatGPT has more than 1.2 billion weekly users, and some features are still marked as coming soon.</p><span class="src">Salesforce Investor Relations</span></article>
+<ul class="list"><li><h3><a href="https://ppc.land/salesforce-shares-drop-11-after-hours-despite-record-11-6bn-quarter/" rel="noopener">Record revenue, but shares fall after Q3 results</a></h3><p>Salesforce reported third-quarter revenue of $11.63 billion, up 13% on a year earlier, yet shares fell about 11% after hours. The drop followed guidance suggesting slower growth in contracted revenue over the next 12 months.</p><span class="src">PPC Land</span></li><li><h3><a href="https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Quarterly-Dividend-15a69c32c/default.aspx" rel="noopener">Quarterly dividend declared at $0.44 per share</a></h3><p>The board declared a quarterly dividend of $0.44 a share on 3 December, payable on 7 January 2027 to holders of record on 17 December. It signals continued capital returns alongside heavy AI investment and acquisitions.</p><span class="src">Salesforce Investor Relations</span></li><li><h3><a href="https://ppc.land/salesforce-shares-drop-11-after-hours-despite-record-11-6bn-quarter/" rel="noopener">Salesforce details pricing for outside AI tools in its platform</a></h3><p>Alongside its earnings, Salesforce published prices for third-party AI tools such as Claude, ChatGPT and Copilot working inside customer Salesforce accounts. This matters for customers budgeting for agent access to their CRM data. Details are from a single secondary report.</p><span class="src">PPC Land</span></li></ul></div></section>
+<section class="sec" id="australia"><h2><a href="#australia">Australia top 5</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://thenightly.com.au/australia/victoria/james-newbury-brad-battin-and-matthew-guy-are-among-the-key-appointments-in-jess-wilsons-new-victorian-cabinet-c-23248248" rel="noopener">Jess Wilson unveils new Victorian cabinet</a></h3><p>Premier Jess Wilson announced a 21-member cabinet, with James Newbury, Brad Battin and Matthew Guy among key appointments. It is described as Victoria&#39;s first Liberal–Nationals ministry in 12 years.</p><span class="src">The Nightly</span></article>
+<ul class="list"><li><h3><a href="https://thenightly.com.au/business/housing-values-hit-their-fastest-decline-in-40-years-c-23233759" rel="noopener">Home values record steepest fall in about 40 years</a></h3><p>Cotality&#39;s index shows national home values fell 1.7% in November, the largest monthly decline in its records. The slide raises pressure on household wealth and on policymakers weighing interest rates.</p><span class="src">The Nightly</span></li><li><h3><a href="https://www.commbank.com.au/articles/newsroom/2026/11/rba-rate-pause-split-vote-december-2026.html" rel="noopener">RBA December meeting expected to hold the cash rate</a></h3><p>After a split board vote in November, CommBank expected the RBA to hold the cash rate at 4.85% at its 8 December meeting, with February still possible for a move. The actual outcome was not confirmed in the sources found.</p><span class="src">CommBank newsroom</span></li></ul></div></section>
+<section class="sec" id="india"><h2><a href="#india">India top 5</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://swarajyamag.com/economy/rbi-hikes-key-lending-rate-by-50-basis-points-to-6-per-cent-after-inflation-breaches-upper-tolerance-limit" rel="noopener">RBI raises repo rate 50 basis points to 6%</a></h3><p>The Reserve Bank of India&#39;s policy committee voted 5–1 on 4 December to lift the repo rate to 6.00% and keep a calibrated tightening stance. It projects FY27 growth of 7.5% and inflation of 5.3%, with the next meeting set for 3–5 February 2027. This is older than 48 hours; no newer India stories could be verified.</p><span class="src">Swarajya</span></article>
+<div></div></div></section>
+<section class="sec" id="andhra"><h2><a href="#andhra">Andhra Pradesh top 5</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://thesouthfirst.com/andhrapradesh/andhra-cabinet-clears-30-proposals-including-₹36000-crore-investments-msme-bill/" rel="noopener">Andhra cabinet clears about 30 proposals, including MSME bill</a></h3><p>The state cabinet reportedly cleared roughly 30 agenda items on 27 November, including about ₹36,000 crore in investments and the AP MSME Right to Business Bill, 2026. This is older than 48 hours; nothing newer could be verified.</p><span class="src">The South First</span></article>
+<div></div></div></section>
+<section class="sec" id="usstocks"><h2><a href="#usstocks">US stocks</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.businesstoday.com.my/2026/12/01/wall-street-ends-higher-as-alphabet-leads-ai-stock-rebound/" rel="noopener">Alphabet leads AI-stock rebound on Wall Street</a></h3><p>US stocks ended higher on 1 December as Alphabet and other AI names rebounded after a weak November. The Monday 7 December close could not be found, so the snapshot shows the latest verified session (4 December).</p><span class="src">Business Today Malaysia</span></article>
+<div></div></div></section>
+<section class="sec" id="austocks"><h2><a href="#austocks">AU stocks</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.commbank.com.au/articles/newsroom/2026/11/rba-rate-pause-split-vote-december-2026.html" rel="noopener">RBA decision day: hold at 4.85% widely expected</a></h3><p>Pre-meeting commentary pointed to an unchanged 4.85% cash rate on 8 December after November&#39;s split vote. ASX 200 and AUD/USD figures for the latest session could not be verified, and the decision outcome was not confirmed.</p><span class="src">CommBank newsroom</span></article>
+<div></div></div></section>
+<section class="sec" id="property"><h2><a href="#property">Australian real estate top 5</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://propertyinvestmentprofessionals.com.au/research-insights/cotality-home-value-index-november-2026-eighth-fall-largest-downturn-40-years" rel="noopener">Cotality: November home values fall 1.7%, eighth straight decline</a></h3><p>National values are 8.5% below the April peak, with about $81,000 wiped from the median dwelling, and capital cities fell 1.9% in the month. Westpac&#39;s Matthew Hassan expects negative momentum to continue into early 2027.</p><span class="src">Property Investment Professionals</span></article>
+<div></div></div></section>
+</main>
+<footer class="f"><span class="fm">The MrB Morning Brief</span>Written each morning by AI from public reporting. Summaries are paraphrased and may contain errors, so check the source before acting. Market content is information, not financial advice.</footer>
+</div></body></html>

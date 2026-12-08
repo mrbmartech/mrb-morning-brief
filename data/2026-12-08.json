@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-08",
+  "longDate": "Tuesday 8 December 2026",
+  "clock": "5:42 pm AEDT",
+  "generatedAt": "2026-12-08T06:42:14.270Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — Australian home values have posted their steepest monthly fall in at least 40 years, while Salesforce and Zeta Global dominate the martech deal news.",
+  "highlights": [
+    {
+      "label": "Housing slump",
+      "text": "Cotality says national home values fell 1.7% in November, the largest monthly drop on record and the eighth fall in a row."
+    },
+    {
+      "label": "Salesforce results",
+      "text": "Record $11.63bn quarterly revenue, yet shares dropped about 11% after hours on a softer forward outlook."
+    },
+    {
+      "label": "Zeta buys Tealium",
+      "text": "Zeta Global will acquire the Tealium customer data platform for $525 million upfront, with up to $200 million more in earnouts."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Set an afternoon caffeine cut-off",
+        "body": "Pick a time around early afternoon after which you switch to water or herbal tea. Caffeine can linger for hours and make it harder to fall asleep, so an earlier cut-off tends to support better sleep tonight. Notice how you feel in the morning and adjust the time to suit you."
+      },
+      "quote": {
+        "text": "Take care of your body. It's the only place you have to live.",
+        "author": "Jim Rohn"
+      }
+    },
+    "martech": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Zeta Global to buy Tealium for $525m upfront",
+          "url": "https://www.cmswire.com/customer-data-platforms/zeta-global-to-acquire-cdp-provider-tealium-for-525-million/",
+          "source": "CMSWire",
+          "summary": "Zeta Global announced on 2 December that it will acquire customer data platform Tealium for $525 million upfront, with an earnout of up to $200 million tied to 2027–2029 targets. The deal is expected to close in Q4 2026 and consolidates the CDP market around AI-driven data infrastructure."
+        },
+        {
+          "title": "Salesforce sends conversion data to ChatGPT Ads",
+          "url": "https://www.contentgrip.com/salesforce-chatgptforce-ad-conversions/",
+          "source": "ContentGrip",
+          "summary": "Marketing Cloud and Data 360 customers can now pass conversion data to OpenAI's ads platform as part of the ChatGPTforce announcement. It gives marketers a way to measure results from a new AI advertising channel, though some capabilities are still listed as coming soon."
+        },
+        {
+          "title": "NIQ and Similarweb link AI product recommendations to sales",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-3-2026/",
+          "source": "Agile Brand Guide (news roundup)",
+          "summary": "NIQ and Similarweb launched Agentic Commerce Measurement on 2 December, connecting products recommended by AI tools to page visits and online sales across more than 90 US retailers. It points to brands needing new ways to track performance through AI assistants. Reported via a single newsletter roundup."
+        },
+        {
+          "title": "TapClicks adds AI search visibility tracking",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-3-2026/",
+          "source": "Agile Brand Guide (news roundup)",
+          "summary": "TapClicks launched answer-engine and generative-engine tracking on 3 December, measuring how often ChatGPT, Google AI Overviews, Claude and Perplexity mention a brand. The tool includes an AI share-of-voice score against competitors. Not independently confirmed."
+        },
+        {
+          "title": "Optimove partners with Machina Sports on AI-written previews",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-5-2026/",
+          "source": "Agile Brand Guide (news roundup)",
+          "summary": "Optimove announced on 4 December that Machina Sports' AI agents will generate sports previews for use in CRM and email campaigns. It shows AI content generation moving directly into lifecycle marketing. Not independently confirmed."
+        }
+      ]
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce and OpenAI launch ChatGPTforce",
+          "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-and-OpenAI-Introduce-ChatGPTforce-Bringing-the-Power-of-the-1-AI-CRM-into-ChatGPT/default.aspx",
+          "source": "Salesforce Investor Relations",
+          "summary": "Salesforce and OpenAI introduced ChatGPTforce, bringing Salesforce into ChatGPT through an MCP server, sales and marketing skills, and advertiser tools for OpenAI's ads platform. Salesforce says ChatGPT has more than 1.2 billion weekly users, and some features are still marked as coming soon."
+        },
+        {
+          "title": "Record revenue, but shares fall after Q3 results",
+          "url": "https://ppc.land/salesforce-shares-drop-11-after-hours-despite-record-11-6bn-quarter/",
+          "source": "PPC Land",
+          "summary": "Salesforce reported third-quarter revenue of $11.63 billion, up 13% on a year earlier, yet shares fell about 11% after hours. The drop followed guidance suggesting slower growth in contracted revenue over the next 12 months."
+        },
+        {
+          "title": "Quarterly dividend declared at $0.44 per share",
+          "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Quarterly-Dividend-15a69c32c/default.aspx",
+          "source": "Salesforce Investor Relations",
+          "summary": "The board declared a quarterly dividend of $0.44 a share on 3 December, payable on 7 January 2027 to holders of record on 17 December. It signals continued capital returns alongside heavy AI investment and acquisitions."
+        },
+        {
+          "title": "Salesforce details pricing for outside AI tools in its platform",
+          "url": "https://ppc.land/salesforce-shares-drop-11-after-hours-despite-record-11-6bn-quarter/",
+          "source": "PPC Land",
+          "summary": "Alongside its earnings, Salesforce published prices for third-party AI tools such as Claude, ChatGPT and Copilot working inside customer Salesforce accounts. This matters for customers budgeting for agent access to their CRM data. Details are from a single secondary report."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "clear",
+      "statusNote": "No significant Salesforce incidents were found in the last 48 hours; only minor, resolved degradations were listed for 2 December, and planned maintenance was not verified.",
+      "items": []
+    },
+    "australia": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Jess Wilson unveils new Victorian cabinet",
+          "url": "https://thenightly.com.au/australia/victoria/james-newbury-brad-battin-and-matthew-guy-are-among-the-key-appointments-in-jess-wilsons-new-victorian-cabinet-c-23248248",
+          "source": "The Nightly",
+          "summary": "Premier Jess Wilson announced a 21-member cabinet, with James Newbury, Brad Battin and Matthew Guy among key appointments. It is described as Victoria's first Liberal–Nationals ministry in 12 years."
+        },
+        {
+          "title": "Home values record steepest fall in about 40 years",
+          "url": "https://thenightly.com.au/business/housing-values-hit-their-fastest-decline-in-40-years-c-23233759",
+          "source": "The Nightly",
+          "summary": "Cotality's index shows national home values fell 1.7% in November, the largest monthly decline in its records. The slide raises pressure on household wealth and on policymakers weighing interest rates."
+        },
+        {
+          "title": "RBA December meeting expected to hold the cash rate",
+          "url": "https://www.commbank.com.au/articles/newsroom/2026/11/rba-rate-pause-split-vote-december-2026.html",
+          "source": "CommBank newsroom",
+          "summary": "After a split board vote in November, CommBank expected the RBA to hold the cash rate at 4.85% at its 8 December meeting, with February still possible for a move. The actual outcome was not confirmed in the sources found."
+        }
+      ]
+    },
+    "india": {
+      "ok": true,
+      "items": [
+        {
+          "title": "RBI raises repo rate 50 basis points to 6%",
+          "url": "https://swarajyamag.com/economy/rbi-hikes-key-lending-rate-by-50-basis-points-to-6-per-cent-after-inflation-breaches-upper-tolerance-limit",
+          "source": "Swarajya",
+          "summary": "The Reserve Bank of India's policy committee voted 5–1 on 4 December to lift the repo rate to 6.00% and keep a calibrated tightening stance. It projects FY27 growth of 7.5% and inflation of 5.3%, with the next meeting set for 3–5 February 2027. This is older than 48 hours; no newer India stories could be verified."
+        }
+      ]
+    },
+    "andhra": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Andhra cabinet clears about 30 proposals, including MSME bill",
+          "url": "https://thesouthfirst.com/andhrapradesh/andhra-cabinet-clears-30-proposals-including-₹36000-crore-investments-msme-bill/",
+          "source": "The South First",
+          "summary": "The state cabinet reportedly cleared roughly 30 agenda items on 27 November, including about ₹36,000 crore in investments and the AP MSME Right to Business Bill, 2026. This is older than 48 hours; nothing newer could be verified."
+        }
+      ]
+    },
+    "usstocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "S&P 500 (Fri 4 Dec close)",
+          "value": "7,405.98",
+          "change": "+0.06%"
+        },
+        {
+          "label": "Nasdaq Composite (Fri 4 Dec close)",
+          "value": "24,773.02",
+          "change": "+0.34%"
+        },
+        {
+          "label": "Dow Jones (Fri 4 Dec close)",
+          "value": "51,156.87",
+          "change": "-0.20%"
+        }
+      ],
+      "items": [
+        {
+          "title": "Alphabet leads AI-stock rebound on Wall Street",
+          "url": "https://www.businesstoday.com.my/2026/12/01/wall-street-ends-higher-as-alphabet-leads-ai-stock-rebound/",
+          "source": "Business Today Malaysia",
+          "summary": "US stocks ended higher on 1 December as Alphabet and other AI names rebounded after a weak November. The Monday 7 December close could not be found, so the snapshot shows the latest verified session (4 December)."
+        }
+      ]
+    },
+    "austocks": {
+      "ok": true,
+      "snapshot": [],
+      "items": [
+        {
+          "title": "RBA decision day: hold at 4.85% widely expected",
+          "url": "https://www.commbank.com.au/articles/newsroom/2026/11/rba-rate-pause-split-vote-december-2026.html",
+          "source": "CommBank newsroom",
+          "summary": "Pre-meeting commentary pointed to an unchanged 4.85% cash rate on 8 December after November's split vote. ASX 200 and AUD/USD figures for the latest session could not be verified, and the decision outcome was not confirmed."
+        }
+      ]
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Cotality: November home values fall 1.7%, eighth straight decline",
+          "url": "https://propertyinvestmentprofessionals.com.au/research-insights/cotality-home-value-index-november-2026-eighth-fall-largest-downturn-40-years",
+          "source": "Property Investment Professionals",
+          "summary": "National values are 8.5% below the April peak, with about $81,000 wiped from the median dwelling, and capital cities fell 1.9% in the month. Westpac's Matthew Hassan expects negative momentum to continue into early 2027."
+        }
+      ]
+    }
+  }
+}
