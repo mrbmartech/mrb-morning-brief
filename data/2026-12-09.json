@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-09",
+  "longDate": "Wednesday 9 December 2026",
+  "clock": "3:38 pm AEDT",
+  "generatedAt": "2026-12-09T04:38:50.810Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — the Australia Post and Woolworths cyber attacks dominate the news at home, while the RBA holds at 4.85% and Wall Street slides on AI worries.",
+  "highlights": [
+    {
+      "label": "Cyber attacks",
+      "text": "Government held emergency talks with supermarkets as Woolworths moved distribution centres to manual systems after a hack."
+    },
+    {
+      "label": "RBA on hold",
+      "text": "The Reserve Bank held the cash rate at 4.85% in a unanimous decision; the ASX 200 closed 0.07% lower."
+    },
+    {
+      "label": "Salesforce shares",
+      "text": "Salesforce posted record quarterly revenue but a soft Q4 outlook sent shares about 10% lower after hours."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Take a two-minute mobility break",
+        "body": "Stand up and do slow shoulder rolls, hip circles and a gentle stretch of your chest and hip flexors. Long stretches of sitting leave joints stiff, and a brief reset lifts energy for the next work block. Set a recurring reminder so it becomes automatic."
+      },
+      "quote": {
+        "text": "Well done is better than well said.",
+        "author": "Benjamin Franklin"
+      }
+    },
+    "martech": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Zeta Global to buy Tealium for $525 million upfront",
+          "url": "https://www.cmswire.com/customer-data-platforms/zeta-global-to-acquire-cdp-provider-tealium-for-525-million/",
+          "source": "CMSWire",
+          "summary": "Zeta Global agreed on 2 December to acquire the CDP vendor Tealium for $525 million upfront, with up to $200 million more tied to later performance. The deal folds a major customer data platform into Zeta's AI marketing stack and signals continued CDP consolidation."
+        },
+        {
+          "title": "Salesforce and OpenAI launch ChatGPTforce with ad conversion signals",
+          "url": "https://www.cmswire.com/customer-experience/salesforce-openai-launch-chatgptforce-integration/",
+          "source": "CMSWire",
+          "summary": "A new Salesforce plugin brings sales, marketing and revenue operations skills into ChatGPT, and Marketing Cloud and Data 360 customers can send conversion signals to OpenAI's ads platform. Pricing was not disclosed, and access depends on a customer's OpenAI plan."
+        },
+        {
+          "title": "AI search ad revenue forecast to reach $22.9 billion in 2027",
+          "url": "https://martech.org/ai-search-ad-revenue-to-hit-22-9-billion-in-2027/",
+          "source": "MarTech.org",
+          "summary": "A projection points to strong growth in advertising within AI search, though reporting is unclear and advertiser returns remain uncertain. Marketers weighing budget shifts should treat the figures as a forecast, not a measured result."
+        },
+        {
+          "title": "AI agents expected to make customer experience harder in 2027",
+          "url": "https://martech.org/ai-agents-will-make-cx-tougher-in-2027/",
+          "source": "MarTech.org",
+          "summary": "As AI agents buy and request service on consumers' behalf, brands may lose direct visibility of what customers actually want. Teams will need to rethink data capture and personalisation for agent-led journeys."
+        },
+        {
+          "title": "AI Overviews can surface personal information; removal options explained",
+          "url": "https://martech.org/why-ai-overviews-can-surface-your-personal-information-and-how-to-stop-it/",
+          "source": "MarTech.org",
+          "summary": "People-search sites often rank highly for name searches, which lets AI Overviews pull personal details into results. The piece explains how removal requests work, relevant to privacy-conscious marketers and staff."
+        }
+      ]
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce reports record Q3 FY27 revenue of about $11.6 billion",
+          "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+          "source": "Salesforce Newsroom",
+          "summary": "Third-quarter revenue rose 13% year on year, according to coverage of the 2 December results, and full-year guidance was lifted. Benioff reportedly said AI product bookings grew 180%."
+        },
+        {
+          "title": "Shares fall about 10% after hours on weaker Q4 outlook",
+          "url": "https://stockanalysis.com/news/crm-q3-fy2027-earnings-weak-forecast/",
+          "source": "StockAnalysis",
+          "summary": "Despite beating expectations, Salesforce guided fourth-quarter growth of 8–10%, which prompted the after-hours selloff. Reports differ slightly on the size of the drop."
+        },
+        {
+          "title": "ChatGPTforce brings Salesforce into ChatGPT",
+          "url": "https://www.salesforce.com/au/news/press-releases/2026/12/02/chatgptforce-announcement/",
+          "source": "Salesforce Newsroom",
+          "summary": "Salesforce and OpenAI announced an expanded partnership with a ChatGPT plugin built on a new Salesforce MCP server. It extends the October 2025 alliance and puts CRM data and agents inside ChatGPT."
+        },
+        {
+          "title": "Winter '27 release announcement focuses on AI agents",
+          "url": "https://salesforce.com/news/stories/winter-2027-product-release-announcement",
+          "source": "Salesforce Newsroom",
+          "summary": "The Winter '27 release highlights agentic work across the enterprise, including Slack Code. Published earlier than the 48-hour window; the most recent product-release summary found."
+        },
+        {
+          "title": "Salesforce holds investor webinar on customer success and monetisation",
+          "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Investor-Relations-Webinar/default.aspx",
+          "source": "Salesforce Investor Relations",
+          "summary": "An investor relations webinar was scheduled for Monday 7 December following the earnings release. It signals the company's focus on explaining AI monetisation to investors."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "issues",
+      "statusNote": "Third-party trackers show minor incidents on several US and EU instances on 6–7 December; no AU/APAC, Marketing Cloud or Data Cloud impact found. Not confirmed on status.salesforce.com.",
+      "items": [
+        {
+          "title": "Login and console delays on 7 December across six instances",
+          "url": "https://uptimerobot.com/is-it-down/salesforce/2026-12-07/",
+          "source": "UptimeRobot",
+          "summary": "Two incidents hit USA1, USA334, USA350, USA742, USA774S and FRA2S, including a 45-minute degradation and over four hours of Lightning logout delays. No root cause has been published, and no APAC instances were listed."
+        },
+        {
+          "title": "Six-hour disruption logged on 6 December",
+          "url": "https://uptimerobot.com/is-it-down/salesforce/2026-12-06/",
+          "source": "UptimeRobot",
+          "summary": "A tracker logged a disruption of just over six hours affecting an IA6 data centre instance. Details are third-party only and not confirmed by Salesforce Trust."
+        },
+        {
+          "title": "Data Cloud and MuleSoft blips recorded on 4 December",
+          "url": "https://uptimerobot.com/is-it-down/salesforce/2026-12-04/",
+          "source": "UptimeRobot",
+          "summary": "Brief Data Cloud and performance incidents plus a longer MuleSoft disruption were logged. Check status.salesforce.com for planned maintenance in the coming week."
+        }
+      ]
+    },
+    "australia": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Australia Post cyber attack victims report suspicious card activity",
+          "url": "https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526",
+          "source": "ABC News",
+          "summary": "Several people say unusual transactions appeared on their credit cards after the Australia Post hack, and the government is investigating. Affected customers should watch their statements."
+        },
+        {
+          "title": "Government holds emergency talks with supermarkets after cyber attacks",
+          "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880",
+          "source": "ABC News",
+          "summary": "Ministers met supermarkets over the recent run of cyber attacks. The meeting reflects concern about supply-chain resilience going into the Christmas rush."
+        },
+        {
+          "title": "Woolworths distribution centres switch to manual systems after hack",
+          "url": "https://www.abc.net.au/news/2026-12-09/woolworths-hack-distribution-centres-manual-system-stock-shelves/107478474",
+          "source": "ABC News",
+          "summary": "Woolworths is running distribution centres manually after the hack, which may affect stock on shelves. The extent and duration of any shortages are not yet clear."
+        },
+        {
+          "title": "RBA holds cash rate at 4.85% in unanimous decision",
+          "url": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-inch-lower-after-rba-rate-hold.html",
+          "source": "CommBank Newsroom",
+          "summary": "Governor Michele Bullock was cautiously optimistic but did not expect better times within about six months. The outlook could cloud hopes of rate cuts in 2027."
+        },
+        {
+          "title": "Emergency warning as bushfire burns at St Helens Park in Sydney's south-west",
+          "url": "https://www.abc.net.au/news/2026-12-09/nsw-emergency-warning-for-st-helens-park-bushfire/107479620",
+          "source": "ABC News",
+          "summary": "Residents were told it is too late to leave as the fire burns. It is an early reminder of the summer fire season."
+        }
+      ]
+    },
+    "india": {
+      "ok": true,
+      "items": [
+        {
+          "title": "RBI raises repo rate by 50 basis points to 6%",
+          "url": "https://www.deccanherald.com/business/rbi-mpc-meeting-live-updtaes-repo-rate-hiked-by-50-bps-to-6-4241534",
+          "source": "Deccan Herald",
+          "summary": "The MPC voted five to one on 4 December for the hike and kept its calibrated tightening stance, while lifting its FY27 growth forecast to 7.5%. The next meeting is 3–5 February 2027. Sources differ on the prior rate."
+        },
+        {
+          "title": "Winter Session of Parliament set for 21–30 December",
+          "url": "https://www.deccanherald.com/india/parliament-winter-session-from-december-21-to-30-4242330",
+          "source": "Deccan Herald",
+          "summary": "Only seven sittings are planned, making it the shortest winter session since 2004, and opposition leaders have questioned the dates. Supplementary demands for grants are the stated reason."
+        },
+        {
+          "title": "Monsoon Session ends after record four months with delimitation-linked bill",
+          "url": "https://news24online.com/india/parliament-winter-session-to-begin-on-december-21-as-monsoon-session-ends-after-record-four-months-delimitation-bill/959813/",
+          "source": "News24",
+          "summary": "Parliament was prorogued on 4 December after passing a constitutional amendment linked to women's reservation and delimitation. The change reshapes future representation."
+        },
+        {
+          "title": "Nipah virus alert issued in southern India after new infections",
+          "url": "https://aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections",
+          "source": "Al Jazeera",
+          "summary": "Telangana authorities said several people fell ill after consuming contaminated palm toddy. Neighbouring states, including Andhra Pradesh, have stepped up preparedness."
+        },
+        {
+          "title": "BJP leader hails women's quota as a new era of empowerment",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/madhav-refers-to-womens-quota-as-new-era-of-empowerment-2012135",
+          "source": "Deccan Chronicle",
+          "summary": "Madhav accused Congress of stalling women's reservation for decades. It shows how the new amendment is being framed politically."
+        }
+      ]
+    },
+    "andhra": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Naidu sets July 2027 deadline for pattadar passbook distribution",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-sets-july-2027-deadline-for-distribution-of-pattadar-passbooks-2012153",
+          "source": "Deccan Chronicle",
+          "summary": "The Chief Minister ordered faster revenue reforms, quicker land-dispute resolution and wider use of blockchain-based land records. The target aims to speed up land-title certainty."
+        },
+        {
+          "title": "Amaravati targets global top five quantum hubs by 2030",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/amaravati-aims-to-enter-global-top-five-quantum-hubs-by-2030-2012127",
+          "source": "Deccan Chronicle",
+          "summary": "Quantum Valley is set to be inaugurated on 3 February 2027. It underpins the state's push for a deep-tech capital."
+        },
+        {
+          "title": "Andhra Pradesh steps up Nipah preparedness with 56 isolation beds",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/andhra-pradesh-steps-up-nipah-preparedness-sets-up-56-isolation-beds-2012131",
+          "source": "Deccan Chronicle",
+          "summary": "The government says no Nipah cases have been reported in the state. Collectors have also been told to run round-the-clock control rooms."
+        },
+        {
+          "title": "Naidu wants Polavaram spillway to reflect Indian architecture",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-wants-polavaram-spillway-to-reflect-grandeur-of-indian-architecture-2012146",
+          "source": "Deccan Chronicle",
+          "summary": "The Chief Minister sought better road links on both Godavari banks and an inland waterways system. The project is a flagship irrigation work for the state."
+        },
+        {
+          "title": "SVU chosen for quantum technology teaching lab",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/svu-selected-for-quantum-technology-teaching-lab-2012170",
+          "source": "Deccan Chronicle",
+          "summary": "Sri Venkateswara University is the only Andhra Pradesh university picked under the National Quantum Mission, with an initial Rs 1 crore grant. It supports the state's quantum skills ambitions."
+        }
+      ]
+    },
+    "usstocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "S&P 500 (Mon 8 Dec close)",
+          "value": "7,222.54",
+          "change": "-1.0%"
+        },
+        {
+          "label": "Nasdaq Composite",
+          "value": "23,826.04",
+          "change": "-1.5%"
+        },
+        {
+          "label": "Dow Jones",
+          "value": "50,420.61",
+          "change": "-0.7%"
+        },
+        {
+          "label": "US 10-year yield",
+          "value": "5.00%",
+          "change": "eased"
+        }
+      ],
+      "items": [
+        {
+          "title": "Nvidia and AI stocks drag Wall Street lower",
+          "url": "https://www.commbank.com.au/articles/newsroom/2026/12/nvidia-ai-stocks-drag-wall-street-lower-tesla-tumbles.html",
+          "source": "CommBank Newsroom",
+          "summary": "Nvidia fell 5.7% after delaying its quarterly filing, with Micron down 6.7% and Broadcom 2.2%. Investors are questioning whether AI profits will justify spending."
+        },
+        {
+          "title": "Tesla tumbles 10% after merger talks with SpaceX end",
+          "url": "https://www.commbank.com.au/articles/newsroom/2026/12/nvidia-ai-stocks-drag-wall-street-lower-tesla-tumbles.html",
+          "source": "CommBank Newsroom",
+          "summary": "Tesla dropped 10.4% and SpaceX shares fell 2.9%. Caterpillar, United Airlines and FedEx also fell. Figures are for the Monday session; the Tuesday close was not found."
+        },
+        {
+          "title": "Fed meeting under way with a rate hike widely expected",
+          "url": "https://www.commbank.com.au/articles/newsroom/2026/12/nvidia-ai-stocks-drag-wall-street-lower-tesla-tumbles.html",
+          "source": "CommBank Newsroom",
+          "summary": "The Fed's two-day final meeting of the year began Tuesday, US time, with markets expecting a hike. November CPI is due Thursday, with annual inflation expected around 3.7%."
+        }
+      ]
+    },
+    "austocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "ASX 200 (Tue 8 Dec close)",
+          "value": "9,135.8",
+          "change": "-0.07%"
+        },
+        {
+          "label": "AUD/USD",
+          "value": "65.73 US cents",
+          "change": "from 65.83"
+        }
+      ],
+      "items": [
+        {
+          "title": "ASX edges lower after RBA holds at 4.85%",
+          "url": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-inch-lower-after-rba-rate-hold.html",
+          "source": "CommBank Newsroom",
+          "summary": "Nine of 11 sectors fell, with financials up 0.6% limiting losses. Today's session close and futures were not found."
+        },
+        {
+          "title": "WiseTech drops more than 10% as co-founder sells more shares",
+          "url": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-inch-lower-after-rba-rate-hold.html",
+          "source": "CommBank Newsroom",
+          "summary": "Richard White sold further holdings, weighing heavily on the stock. Energy shares also fell almost 1% as oil kept declining."
+        },
+        {
+          "title": "Megaport halted amid reported cyber incident; Northern Star rejects bid",
+          "url": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-inch-lower-after-rba-rate-hold.html",
+          "source": "CommBank Newsroom",
+          "summary": "Megaport shares tumbled before a trading halt over a potential cybersecurity incident. Northern Star rejected a sweetened A$39.3 billion takeover offer from Gold Fields."
+        }
+      ]
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Home values record the largest decline in at least 40 years",
+          "url": "https://www.cotality.com/au/insights/articles/australian-home-values-post-largest-decline-in-at-least-40-years",
+          "source": "Cotality",
+          "summary": "The national index fell 1.7% in November, leaving values 8.5% below their peak. It is the largest downturn in records back to the mid-1980s."
+        },
+        {
+          "title": "Sydney and Melbourne lead the slide in November",
+          "url": "https://www.brokernews.com.au/news/breaking-news/home-values-post-steepest-fall-in-40-years-290418.aspx",
+          "source": "Brokers News",
+          "summary": "Sydney reportedly fell 2.0% and Melbourne 0.9% in November. Sales volumes were about 28% lower than a year earlier."
+        },
+        {
+          "title": "Auction clearance rate lifts to 44.4% nationally; Melbourne at 50.4%",
+          "url": "https://www.cotality.com/au/press-releases/preliminary-auction-clearance-rate-remains-below-50-for-the-fourth-consecutive-week",
+          "source": "Cotality",
+          "summary": "Preliminary results for the week ending 6 December show Melbourne as the only capital above 50%. Volumes were down 35.2% on a year earlier nationally."
+        },
+        {
+          "title": "RBA holds at 4.85% after rate rises this year",
+          "url": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-inch-lower-after-rba-rate-hold.html",
+          "source": "CommBank Newsroom",
+          "summary": "The unanimous hold follows five rises in 2026. The prospect of no cuts soon keeps pressure on borrowers and buyers."
+        },
+        {
+          "title": "House price forecasts downgraded again",
+          "url": "https://www.macrobusiness.com.au/2026/12/australian-house-prices-downgraded-again/",
+          "source": "MacroBusiness",
+          "summary": "The post points to further downgrades to price expectations. Only the headline was seen, so details are not confirmed."
+        }
+      ]
+    }
+  }
+}
