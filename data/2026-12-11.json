@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-11",
+  "longDate": "Friday 11 December 2026",
+  "clock": "9:03 pm AEDT",
+  "generatedAt": "2026-12-11T10:03:58.609Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — the RBA has held the cash rate at 4.85% with a cautious tone, and Albanese heads to the G20 to confront AI chiefs over cyber attacks.",
+  "highlights": [
+    {
+      "label": "RBA hold",
+      "text": "The Reserve Bank held the cash rate at 4.85% on 8 December, with banks tipping a first cut around August 2027."
+    },
+    {
+      "label": "AI summit",
+      "text": "Albanese will meet the heads of Anthropic, Google and OpenAI at the G20 in Miami over AI firms' obligations amid cyber attacks."
+    },
+    {
+      "label": "Weak auctions",
+      "text": "Capital-city auction clearance rates stayed below 50% for a fourth week, at a preliminary 44.4%, with Melbourne the only capital above half."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Take a ten-minute post-dinner stroll",
+        "body": "A gentle walk after your evening meal is an easy way to add movement without needing gym gear or a plan. It also gives you a screen-free pause to close out the working week. Keep the pace comfortable and stop if anything feels wrong."
+      },
+      "quote": {
+        "text": "Motivation is what gets you started. Habit is what keeps you going.",
+        "author": "Jim Ryun"
+      }
+    },
+    "martech": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Zeta Global buys customer-data firm Tealium",
+          "url": "https://www.cmswire.com/customer-data-platforms/zeta-global-to-acquire-cdp-provider-tealium-for-525-million/",
+          "source": "CMSWire",
+          "summary": "Zeta Global agreed to acquire Tealium for US$525 million upfront, with up to US$200 million more in earnouts. A later SEC filing reportedly says the deal closed on 8 December, though early reports gave a different timeline, so the closing date should be checked."
+        },
+        {
+          "title": "Salesforce and OpenAI link conversion data to ChatGPT ads",
+          "url": "https://www.contentgrip.com/salesforce-chatgptforce-ad-conversions/",
+          "source": "ContentGrip",
+          "summary": "Announced on 2 December, ChatGPTforce lets Marketing Cloud and Data 360 customers send online and offline conversion events to OpenAI's ads platform. Audience building is reportedly not yet available, and pricing was not disclosed."
+        },
+        {
+          "title": "New tools track brand visibility in AI answers and agentic shopping",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-3-2026/",
+          "source": "Agile Brand Guide",
+          "summary": "A daily roundup notes TapClicks launching AI-visibility tracking and NIQ with Similarweb releasing an agentic commerce measurement tool. Marketers are increasingly judged on how often AI assistants mention and recommend their brands. Details come from a single newsletter and are not independently confirmed."
+        },
+        {
+          "title": "Optimove partners with sports AI agent developer Machina Sports",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-5-2026/",
+          "source": "Agile Brand Guide",
+          "summary": "The 5 December roundup reports a partnership between CRM marketing platform Optimove and Machina Sports. It points to growing use of AI agents in customer engagement. Not independently confirmed."
+        }
+      ]
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce unveils ChatGPTforce with OpenAI",
+          "url": "https://www.cmswire.com/customer-experience/salesforce-openai-launch-chatgptforce-integration/",
+          "source": "CMSWire",
+          "summary": "Salesforce and OpenAI announced an expanded partnership on 2 December that puts Salesforce data and workflows inside ChatGPT, including Tableau and MuleSoft plugins. It deepens Salesforce's bet on third-party AI platforms as a channel for its products."
+        },
+        {
+          "title": "Salesforce widens AI partnerships to cover ads and websites",
+          "url": "https://www.mediapost.com/publications/article/409869/",
+          "source": "MediaPost",
+          "summary": "Coverage describes Salesforce expanding ties with both OpenAI and Anthropic to support advertising and websites. Marketers on the platform gain more routes to connect first-party data with AI tools. Date of the article is not confirmed."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "issues",
+      "statusNote": "Third-party trackers show several incidents in the past week, including a roughly six-hour disruption on 6 December; no APAC-specific or planned-maintenance detail was found, so check status.salesforce.com directly.",
+      "items": [
+        {
+          "title": "Roughly six-hour disruption affects around 26 instances on 6 December",
+          "url": "https://uptimerobot.com/is-it-down/salesforce/2026-12-06/",
+          "source": "UptimeRobot",
+          "summary": "Status trackers describe a major incident that left some users unable to log in or reach external services, now marked resolved. One tracker attributes it to unresponsive DNS servers; this is third-party reporting and the root cause is not confirmed by Salesforce."
+        },
+        {
+          "title": "Further incidents logged on 7 December across several instances",
+          "url": "https://uptimerobot.com/is-it-down/salesforce/2026-12-07/",
+          "source": "UptimeRobot",
+          "summary": "The tracker lists problems on instances including USA1 and FRA2S. Recurring incidents may warrant closer monitoring of scheduled jobs and sends."
+        },
+        {
+          "title": "Agentforce performance degradation with wider impact than first thought",
+          "url": "https://isdown.app/status/salesforce/incidents/706309-agentforce-performance-degradation",
+          "source": "IsDown",
+          "summary": "An aggregator entry records an Agentforce degradation whose impact was later found to be broader than initially reported. Teams running agents in production should check the official Trust site for current status."
+        }
+      ]
+    },
+    "australia": {
+      "ok": true,
+      "items": [
+        {
+          "title": "RBA holds cash rate at 4.85% in its final meeting of 2026",
+          "url": "https://www.westpac.com.au/news/making-news/2026/12/rba-last-hold-of-the-year-comes-with-a-catch/amp/",
+          "source": "Westpac",
+          "summary": "The Monetary Policy Board held the rate unanimously on 8 December, following five increases earlier in 2026. Banks differ on timing, but several tip a first cut around August 2027; the next meeting is reportedly 9 February."
+        },
+        {
+          "title": "Albanese to meet AI chiefs on G20 sidelines over cyber attacks",
+          "url": "https://www.abc.net.au/news/2026-12-11/albanese-to-meet-with-ai-top-bosses/107490202",
+          "source": "ABC News",
+          "summary": "The Prime Minister will meet leaders of Anthropic, Google and OpenAI at the G20 in Miami to press AI firms on their obligations amid rising cyber attacks. Opposition Leader Angus Taylor has criticised the trip given inflation and interest-rate pressures at home."
+        },
+        {
+          "title": "M Resources named preferred bidder for Whyalla steelworks",
+          "url": "https://www.abc.net.au/news/2026-12-10/prime-minister-confirms-m-resources-as-whyalla-preferred-bidder/107482214",
+          "source": "ABC News",
+          "summary": "Albanese confirmed M Resources as the preferred bidder on 10 December. Taylor welcomed the outcome but warned against further taxpayer-funded bailouts."
+        },
+        {
+          "title": "Labor's primary vote falls as Coalition moves ahead",
+          "url": "https://thenightly.com.au/politics/australia-politics-live-updates-anthony-albanese-governments-primary-vote-crashes-as-coalition-jumps-ahead-c-23260814",
+          "source": "The Nightly",
+          "summary": "A politics recap reports the Coalition ahead on primary vote while Albanese remains preferred prime minister. Taylor declined to comment on leadership speculation within Labor; poll details are not independently confirmed."
+        }
+      ]
+    },
+    "india": {
+      "ok": false,
+      "error": "Searches returned no reliable articles from the last 48 hours from preferred Indian outlets."
+    },
+    "andhra": {
+      "ok": false,
+      "error": "Searches returned only undated or older Andhra Pradesh stories, so no reliable current items could be confirmed."
+    },
+    "usstocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "S&P 500 (Wed 9 Dec)",
+          "value": "7,258.07",
+          "change": "+0.01%"
+        },
+        {
+          "label": "Nasdaq Composite (Wed 9 Dec)",
+          "value": "24,063.38",
+          "change": "+0.16%"
+        },
+        {
+          "label": "Dow Jones (Wed 9 Dec)",
+          "value": "50,735.17",
+          "change": "-0.01%"
+        }
+      ],
+      "items": [
+        {
+          "title": "Wall Street ends Wednesday almost flat after tech rebound",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-1292026-nid09122026/",
+          "source": "La Nación (AP)",
+          "summary": "The S&P 500 and Nasdaq edged higher while the Dow dipped slightly, following a rebound on Tuesday after a two-day tech sell-off. Thursday 10 December closing figures could not be found, so this is the latest confirmed session; percentage changes are calculated from point moves."
+        }
+      ]
+    },
+    "austocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "ASX 200 (Tue 8 Dec, latest confirmed)",
+          "value": "n/a",
+          "change": "-0.07%"
+        },
+        {
+          "label": "AUD/USD (8 Dec)",
+          "value": "65.73 US cents",
+          "change": "-0.15%"
+        }
+      ],
+      "items": [
+        {
+          "title": "Aussie shares inch lower after RBA's cautious hold",
+          "url": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-inch-lower-after-rba-rate-hold.html",
+          "source": "CommBank Newsroom",
+          "summary": "The ASX 200 finished roughly flat on 8 December after the unanimous RBA hold, while the dollar eased to about 65.73 US cents. The governor's cautious tone left markets unsure whether cuts could arrive in 2027. Thursday and Friday closes and the index level were not found."
+        }
+      ]
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Capital-city clearance rate stays under 50% for a fourth week",
+          "url": "https://www.cotality.com/au/press-releases/preliminary-auction-clearance-rate-remains-below-50-for-the-fourth-consecutive-week",
+          "source": "Cotality",
+          "summary": "The preliminary combined-capitals rate for the week to 6 December was 44.4%, up from 41.1% a week earlier. Preliminary figures are often revised."
+        },
+        {
+          "title": "Final clearance rate for late November was lowest since April 2020",
+          "url": "https://www.cotality.com/au/press-releases/final-clearance-rates-week-ending-29-november-2026",
+          "source": "Cotality",
+          "summary": "The final rate for the week ending 29 November came in at 38.0%. It signals very weak buyer demand heading into the end of the year."
+        },
+        {
+          "title": "Melbourne the only capital clearing more than half its auctions",
+          "url": "https://eliteagent.com/capital-city-auction-clearance-rates-stay-under-50/",
+          "source": "Elite Agent",
+          "summary": "Melbourne cleared a preliminary 50.4% of auctions, ahead of other capitals. Volumes were about 35% lower than a year earlier."
+        },
+        {
+          "title": "Listings climb while unsold homes pile up",
+          "url": "https://propertyinvestmentprofessionals.com.au/market/week-of-december-6-2026",
+          "source": "Property Investment Professionals",
+          "summary": "Total listings are reported up 24% with new listings flat, suggesting growing unsold stock. Buyers have more choice, but sellers face longer campaigns."
+        },
+        {
+          "title": "What the 4.85% cash rate hold means for mortgages in 2027",
+          "url": "https://kalkine.com.au/news/economic-news/what-the-rbas-485-cash-rate-hold-could-mean-for-mortgages-in-2027",
+          "source": "Kalkine",
+          "summary": "The RBA's hold keeps borrowing costs at an 18-year high after five hikes this year. Lenders and economists expect relief no earlier than mid-2027."
+        }
+      ]
+    }
+  }
+}
