@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The MrB Morning Brief, Saturday 12 December 2026</title>
+<meta name="description" content="Wall Street&#39;s broad AI-led selloff dragged the ASX 200 down about 2.4% on Friday, while Salesforce doubled down on AI partnerships with Google and OpenAI.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2212%22 fill=%22%23121212%22/><text x=%2250%22 y=%2272%22 font-family=%22Georgia%22 font-weight=%22700%22 font-size=%2266%22 fill=%22white%22 text-anchor=%22middle%22>B</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,700;1,6..72,400;1,6..72,500&family=Libre+Franklin:wght@400;500;600;700&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#E6E9E3; --paper:#FBFBF8; --ink:#16181A; --body:#34383C; --muted:#5E6469; --hair:#DCDFD8; --rule:#16181A;
+  --link:#2F5F86; --up:#0A7A3E; --down:#C3201F; --tint:#F0F2EC; --accent:#7A1F2B;
+  --head:"Newsreader","Iowan Old Style","Times New Roman",Georgia,serif;
+  --text:"Newsreader","Iowan Old Style",Georgia,serif;
+  --sans:"Libre Franklin","Franklin Gothic Medium","Helvetica Neue",Arial,sans-serif;
+  --black:"UnifrakturMaguntia","Old English Text MT",Georgia,serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --desk:#0D0F10; --paper:#17191B; --ink:#ECEDEA; --body:#D0D3CF; --muted:#9EA4A8; --hair:#2C3033; --rule:#ECEDEA;
+  --link:#86B6DE; --up:#5CC48A; --down:#F0716F; --tint:#1E2124; --accent:#E08A95; color-scheme:dark;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--desk);color:var(--ink);font:400 17px/1.55 var(--text);padding-bottom:env(safe-area-inset-bottom,0);font-optical-sizing:auto}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--muted)}
+a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.page{max-width:80rem;margin:1.5rem auto;padding:0 2.25rem;background:var(--paper);box-shadow:0 1px 2px rgba(20,24,28,.06),0 12px 40px -12px rgba(20,24,28,.18)}
+
+/* Masthead */
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:1rem;padding:calc(env(safe-area-inset-top,0px) + 1rem) 0 .4rem;font:500 .78rem/1.4 var(--sans)}
+.top .date{font-weight:700}
+.top .date span{display:block;font-weight:400;color:var(--muted)}
+.top .hello{text-align:center;font:italic 400 .95rem/1.3 var(--head);color:var(--body)}
+.top .days{display:flex;gap:.9rem;justify-content:flex-end}
+.top .days a:hover{text-decoration:underline}
+.mast{text-align:center;margin:.2rem 0 .9rem}
+.mast a{font:400 clamp(2.4rem,6.6vw,4.6rem)/1 var(--black);color:var(--ink);letter-spacing:.005em}
+.secbar{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);position:relative;margin-bottom:3px}
+.secbar::after{content:"";position:absolute;left:0;right:0;bottom:-4px;border-bottom:1px solid var(--rule)}
+.secbar ul{list-style:none;margin:0;padding:.55rem 0;display:flex;justify-content:center;flex-wrap:wrap;gap:.35rem 1.4rem;font:500 .8rem/1.3 var(--sans)}
+.secbar a:hover{text-decoration:underline}
+
+/* Front page */
+.front{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr) minmax(0,.95fr);margin-top:1.4rem;border-bottom:1px solid var(--rule)}
+.front>*{padding:0 1.4rem 1.6rem;border-left:1px solid var(--hair)}
+.front>*:first-child{padding-left:0;border-left:0}
+.front>*:last-child{padding-right:0}
+.kicker{font:700 .74rem/1.3 var(--sans);margin:0 0 .5rem;color:var(--accent)}
+.top-story h1{font:700 clamp(1.9rem,3.5vw,2.8rem)/1.08 var(--head);margin:0 0 1.1rem;letter-spacing:-.018em;text-wrap:balance}
+.bullets{margin:0;padding-left:1.1rem;color:var(--body)}
+.bullets li{margin:0 0 .65rem;font-size:1rem;line-height:1.45}
+.bullets li::marker{color:var(--muted)}
+.bullets b{font:700 .95rem/1.3 var(--head);color:var(--ink)}
+.stamp{margin:1rem 0 0;font:400 .75rem/1.3 var(--sans);color:var(--muted)}
+
+.box h2{font:700 .72rem/1.3 var(--sans);margin:0 0 .6rem}
+.box+.box{margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid var(--hair)}
+.status{display:flex;gap:.5rem;align-items:baseline;font:700 1.05rem/1.3 var(--head);margin:0 0 .35rem}
+.status i{width:.55rem;height:.55rem;border-radius:50%;flex:none;background:var(--muted);transform:translateY(-.05rem)}
+.status i.clear{background:var(--up)}.status i.issues{background:var(--down)}
+.note{margin:0;color:var(--body);font-size:.92rem;line-height:1.45}
+.inc{list-style:none;margin:.7rem 0 0;padding:0}
+.inc li{padding:.55rem 0;border-top:1px solid var(--hair);font-size:.88rem;line-height:1.4;color:var(--body)}
+.inc a{display:block;font:700 .95rem/1.3 var(--head);color:var(--ink);margin-bottom:.15rem}
+table.mkt{width:100%;border-collapse:collapse;font:400 .85rem/1.3 var(--sans);font-variant-numeric:tabular-nums}
+table.mkt caption{text-align:left;font:700 .78rem/1.3 var(--sans);padding:.2rem 0 .3rem;color:var(--muted)}
+table.mkt td{padding:.38rem 0;border-top:1px solid var(--hair)}
+table.mkt td:nth-child(2),table.mkt td:nth-child(3){text-align:right;white-space:nowrap}
+table.mkt td:nth-child(3){width:4.8rem;font-weight:700}
+table.mkt+table.mkt{margin-top:.8rem}
+.up{color:var(--up)}.down{color:var(--down)}
+
+.opinion{background:var(--tint)}
+.front>.opinion{padding:1.2rem 1.3rem 1.4rem;border-left:0;margin-bottom:1.6rem;align-self:start}
+.opinion blockquote{margin:0;font:italic 500 1.4rem/1.32 var(--head);text-wrap:balance}
+.opinion cite{display:block;margin:.55rem 0 0;font:500 .8rem/1.3 var(--sans);font-style:normal;color:var(--muted)}
+.opinion h3{font:700 1.05rem/1.25 var(--head);margin:1.3rem 0 .3rem;padding-top:1rem;border-top:1px solid var(--hair)}
+.opinion h3+p{margin:0;font-size:.95rem;line-height:1.5;color:var(--body)}
+.opinion .kicker{margin:0 0 .5rem}
+
+/* Sections */
+.sec{margin-top:2.2rem;padding-top:.5rem;border-top:1px solid var(--rule);scroll-margin-top:1rem}
+.sec>h2{font:700 1rem/1.3 var(--sans);margin:0 0 1rem;color:var(--accent)}
+.sec>h2 a::after{content:" ›";color:var(--muted)}
+.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.grid>*{padding:0 1.4rem;border-left:1px solid var(--hair)}
+.grid>*:first-child{padding-left:0;border-left:0}
+.grid>*:last-child{padding-right:0}
+.lead h3{font:700 clamp(1.45rem,2.4vw,1.85rem)/1.14 var(--head);margin:0 0 .55rem;letter-spacing:-.012em;text-wrap:balance}
+.lead p{margin:0;font-size:1.02rem;line-height:1.5;color:var(--body);max-width:60ch}
+.src{display:block;margin-top:.6rem;font:500 .72rem/1.3 var(--sans);color:var(--muted)}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:.85rem 0;border-top:1px solid var(--hair)}
+.list li:first-child{padding-top:0;border-top:0}
+.list h3{font:700 1.08rem/1.25 var(--head);margin:0 0 .3rem;letter-spacing:-.005em}
+.list p{margin:0;font-size:.9rem;line-height:1.45;color:var(--muted)}
+.missing{margin:0;color:var(--muted);font-style:italic}
+.lead a:hover,.list a:hover,.inc a:hover{color:var(--muted)}
+
+/* Archive */
+.arch{list-style:none;margin:1.5rem 0 0;padding:0;max-width:46rem}
+.arch li{padding:1.1rem 0;border-top:1px solid var(--hair)}
+.arch .d{font:700 .75rem/1.3 var(--sans);color:var(--muted)}
+.arch a{display:block;margin-top:.3rem;font:700 1.3rem/1.25 var(--head)}
+.arch-title{font:700 2rem/1.15 var(--head);margin:1.6rem 0 0}
+
+footer.f{margin-top:3rem;padding:1.2rem 0 3rem;border-top:1px solid var(--rule);font:400 .78rem/1.5 var(--sans);color:var(--muted)}
+footer.f .fm{font:400 1.5rem/1 var(--black);color:var(--ink);display:block;margin-bottom:.6rem}
+
+@media (max-width:980px){
+  .page{margin:0 auto}
+  .front>.opinion{margin-bottom:1.6rem}
+  .front{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .front .top-story{grid-column:1/-1;padding:0 0 1.6rem;border-left:0;border-bottom:1px solid var(--hair);margin-bottom:1.4rem}
+  .front .markets{padding-left:0;border-left:0}
+}
+@media (max-width:680px){
+  body{font-size:15px}
+  .page{padding:0 1rem;margin:0;box-shadow:none}
+  .top{grid-template-columns:1fr auto}
+  .top .hello{display:none}
+  .mast a{font-size:min(2.35rem,8.4vw);white-space:nowrap}
+  .secbar ul{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding:.55rem .1rem;scrollbar-width:none}
+  .secbar ul::-webkit-scrollbar{display:none}
+  .secbar li{flex:none}
+  .front{grid-template-columns:1fr}
+  .front>*{padding:0 0 1.4rem;border-left:0}
+  .front>*+*{border-top:1px solid var(--hair);padding-top:1.2rem}
+  .front .top-story{margin-bottom:0}
+  .grid{grid-template-columns:1fr}
+  .grid>*{padding:0;border-left:0}
+  .grid .list{margin-top:1rem;padding-top:.9rem;border-top:1px solid var(--hair)}
+}
+</style>
+</head>
+<body><div class="page">
+<header>
+<div class="top"><div class="date">Saturday 12 December 2026<span>Prepared 9:28 pm AEDT</span></div><div class="hello">Hello Mr.Bhaskar</div><nav class="days" aria-label="Other days"><a href="/2026-12-11/">‹ Fri, 11 Dec</a><a href="/archive/">Archive</a></nav></div>
+<div class="mast"><a href="/">The MrB Morning Brief</a></div>
+<nav class="secbar" aria-label="Sections"><ul><li><a href="#martech">MarTech</a></li><li><a href="#salesforce">Salesforce news</a></li><li><a href="#australia">Australia top 5</a></li><li><a href="#india">India top 5</a></li><li><a href="#andhra">Andhra Pradesh top 5</a></li><li><a href="#usstocks">US stocks</a></li><li><a href="#austocks">AU stocks</a></li><li><a href="#property">Australian real estate top 5</a></li></ul></nav>
+</header>
+<main>
+<section class="front">
+<article class="top-story"><p class="kicker">Today’s top stories</p><h1>Wall Street&#39;s broad AI-led selloff dragged the ASX 200 down about 2.4% on Friday, while Salesforce doubled down on AI partnerships with Google and OpenAI.</h1><ul class="bullets"><li><b>ASX sell-off.</b> The ASX 200 fell about 2.4% to roughly 8,875 on Friday, its worst day since March, ending the week down 3.1%.</li><li><b>Salesforce AI tie-ups.</b> Salesforce unveiled Geminiforce with Google Cloud, following ChatGPTforce with OpenAI, putting its CRM inside rival AI assistants.</li><li><b>Housing slump.</b> Cotality says Australian home values fell 1.7% in November, the steepest monthly drop in at least 40 years.</li></ul></article>
+<div class="markets"><section class="box" id="sfstatus"><h2>Salesforce issues &amp; downtime</h2><p class="status"><i class="issues" aria-hidden="true"></i>Issues reported</p><p class="note">Minor incidents were logged in early December, with a six-hour IA6 disruption on 6 December; nothing specific to AU instances and no data after 7 December was found.</p><ul class="inc"><li><a href="https://isdown.app/status/salesforce/incidents/705666-service-disruption" rel="noopener">Six-hour IA6 disruption caused by DNS problems</a>A status aggregator reports unresponsive DNS servers blocked logins and outbound connections for instances in the IA6 data centre on 6 December. It is not an APAC instance, and details are unverified against Salesforce Trust.</li><li><a href="https://uptimerobot.com/is-it-down/salesforce/2026-12-07/" rel="noopener">Minor multi-instance incident on 7 December</a>Instances including USA1, USA334, USA742, USA774S and FRA2S were affected, with reports of logout delays and some login issues. It was still open at the last update, and no root cause was published.</li><li><a href="https://uptimerobot.com/is-it-down/salesforce/2026-12-04/" rel="noopener">Data Cloud and MuleSoft blips on 4 December</a>Three incidents were recorded, including a seven-minute Data Cloud disruption and a MuleSoft feature disruption lasting over two hours. All appear resolved. Check status.salesforce.com for AU instance maintenance this week.</li></ul></section><section class="box"><h2>Markets</h2><table class="mkt"><caption>US stocks</caption><tbody><tr><td>S&amp;P 500</td><td>7,066.17</td><td class="up">▲ 0.28%</td></tr><tr><td>Nasdaq Composite</td><td>23,587.96</td><td class="up">▲ 1.09%</td></tr><tr><td>Dow Jones</td><td>48,993.88</td><td class="down">▼ 0.31%</td></tr></tbody></table><table class="mkt"><caption>AU stocks</caption><tbody><tr><td>ASX 200</td><td>8,874.8</td><td class="down">▼ 2.44%</td></tr><tr><td>AUD/USD</td><td>Not found</td><td class=""> n/a</td></tr></tbody></table></section></div>
+<aside class="opinion" id="health"><p class="kicker">Health &amp; fitness</p>
+<blockquote>“We are what we repeatedly do. Excellence, then, is not an act, but a habit.”<cite>Will Durant (summarising Aristotle&#39;s ideas)</cite></blockquote>
+<h3>Set a screen-free wind-down</h3><p>Pick a time tonight, ideally 30 to 60 minutes before bed, and put phones and laptops away. Swap them for something low-key such as stretching, reading a paper book or tidying the kitchen. A consistent wind-down cue helps the body shift into sleep mode.</p></aside>
+</section>
+<section class="sec" id="martech"><h2><a href="#martech">MarTech</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.cmswire.com/customer-data-platforms/zeta-global-to-acquire-cdp-provider-tealium-for-525-million/" rel="noopener">Zeta Global buys Tealium for US$525 million</a></h3><p>Zeta Global agreed on 2 December to acquire the customer data platform Tealium for US$525 million upfront, with up to US$200 million more in earnouts reported. The deal folds data collection, identity and consent tooling into Zeta&#39;s marketing platform and signals further CDP consolidation.</p><span class="src">CMSWire</span></article>
+<ul class="list"><li><h3><a href="https://ppc.land/zeta-global-to-buy-tealium-for-525m-less-than-half-its-2021-valuation/" rel="noopener">Deal analysis: Tealium sold for less than half its 2021 valuation</a></h3><p>Coverage notes the price is below half of Tealium&#39;s roughly US$1.2 billion valuation in 2021, and that much of the upfront payment is in stock. It highlights how CDP valuations have reset as buyers push for platform consolidation.</p><span class="src">PPC Land</span></li><li><h3><a href="https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/" rel="noopener">Salesforce and OpenAI let Marketing Cloud feed ChatGPT ads</a></h3><p>The ChatGPTforce partnership brings Salesforce into ChatGPT, and marketing roundups say Marketing Cloud and Data 360 customers can send conversion signals to OpenAI&#39;s ads platform. Pricing was not stated, but it opens a new AI-driven advertising channel for marketers.</p><span class="src">Salesforce Newsroom</span></li><li><h3><a href="https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-3-2026/" rel="noopener">AI shopping measurement tool launched by NIQ and Similarweb</a></h3><p>NIQ and Similarweb launched an Agentic Commerce Measurement tool linking products recommended by AI tools to product-page visits and online sales across more than 90 US e-retailers. It gives marketers a first look at how AI assistants influence purchases. Reported via a daily roundup, not independently confirmed.</p><span class="src">Agile Brand Guide</span></li><li><h3><a href="https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-9-2026/" rel="noopener">AI visibility tracking becomes standard martech feature</a></h3><p>Vendors such as TapClicks launched tracking of how often ChatGPT, Google AI Overviews, Claude and Perplexity mention a brand, and a Notified analysis linked descriptive headings in press releases to more AI citations. Marketers are being pushed to treat generative engine optimisation as a measurable channel.</p><span class="src">Agile Brand Guide</span></li></ul></div></section>
+<section class="sec" id="salesforce"><h2><a href="#salesforce">Salesforce news</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.salesforce.com/news/stories/geminiforce-announcement/" rel="noopener">Geminiforce links Salesforce, Slack and Tableau to Google&#39;s Gemini</a></h3><p>Salesforce and Google Cloud announced an expanded partnership, with a Salesforce in Gemini plugin available now in beta. It follows the OpenAI tie-up and shows Salesforce positioning its CRM inside multiple third-party AI assistants.</p><span class="src">Salesforce Newsroom</span></article>
+<ul class="list"><li><h3><a href="https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/" rel="noopener">ChatGPTforce brings Salesforce into ChatGPT</a></h3><p>Salesforce and OpenAI introduced an enhanced Salesforce in ChatGPT plugin, available now. Customers can reach CRM data and actions from inside ChatGPT.</p><span class="src">Salesforce Newsroom</span></li><li><h3><a href="https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/" rel="noopener">AIforce ecosystem expansion targets developers</a></h3><p>Salesforce said general availability of its MCP Server is expected in December 2026, with basic agent registration, identity and observability planned for all editions at no extra cost from 8 December. This lowers the barrier to building governed agents.</p><span class="src">Salesforce Newsroom</span></li><li><h3><a href="https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-ai-partnerships-mean-062030615.html" rel="noopener">Strong third-quarter result and raised guidance</a></h3><p>Salesforce reported Q3 FY27 revenue of about US$11.63 billion and lifted its full-year guidance, according to coverage of the results. Investors are weighing the AI partnership strategy against competition.</p><span class="src">Yahoo Finance</span></li><li><h3><a href="https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Quarterly-Dividend-15a69c32c/default.aspx" rel="noopener">Quarterly dividend of 44 US cents declared</a></h3><p>The board declared a US$0.44 per share dividend, payable 7 January 2027 to holders of record on 17 December 2026. It continues the shareholder-return programme alongside the AI push.</p><span class="src">Salesforce Investor Relations</span></li></ul></div></section>
+<section class="sec" id="australia"><h2><a href="#australia">Australia top 5</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372" rel="noopener">ASX plunges 2.4% as Wall Street AI sell-off bites</a></h3><p>The ASX 200 closed near 8,879 on Friday, with only about 20 stocks higher, after the US sell-off. It also covered David Jones announcing final store closure dates.</p><span class="src">ABC News</span></article>
+<ul class="list"><li><h3><a href="https://business-news-today.com/australia-unveils-a13-2bn-budget-savings-plan-as-disability-infrastructure-and-battery-programmes-face-cuts" rel="noopener">Mid-year budget update promises record $13.2bn net savings</a></h3><p>The MYEFO reportedly shows about $13.2 billion in net savings, but only around $300 million falls in the current year, with the rest deferred past the 2028 election. Cuts reportedly touch disability, infrastructure and battery programs.</p><span class="src">Business News Today</span></li><li><h3><a href="https://abc.net.au/news/2026-12-11/woolworths-hack-data-collection-rewards/107484830" rel="noopener">Woolworths hack prompts calls for privacy law overhaul</a></h3><p>A Woolworths data breach has renewed calls for a right to data erasure and stronger privacy rules. The government has released draft legislation but has not yet taken it to parliament.</p><span class="src">ABC News</span></li><li><h3><a href="https://www.news24.com.au/politics/australian-politics/i-will-do-my-job-pm-defends-latest-overseas-trip-as-cyberattack-fears-grow-and-australia-prepares-to-mark-one-year-since-bondi-massacre/news-story/6d8b20a66bb84dfa653f5698b3b4a802?nk=ebedcc8be1cb8cae68e71327fb8d2afd-1797043579" rel="noopener">PM defends overseas trip as Bondi anniversary nears</a></h3><p>Anthony Albanese defended his latest international trip amid cyberattack fears, saying Australia must be at the table in major forums. The country is preparing to mark one year since the Bondi massacre.</p><span class="src">News24</span></li><li><h3><a href="https://www.abc.net.au/news/2026-12-06/prime-minister-anthony-albanese-to-contest-2028-election/107467048" rel="noopener">Albanese intends to contest the 2028 election</a></h3><p>The Prime Minister said his government is good but not perfect and that he plans to lead Labor to the next election. He also said too much cost-of-living relief could fuel inflation, which is why the fuel excise discount will not be renewed. Dated 6 December, so older than 48 hours.</p><span class="src">ABC News</span></li></ul></div></section>
+<section class="sec" id="india"><h2><a href="#india">India top 5</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://hdfcsky.com/news/sensex-nifty-end-3-day-losing-run-as-rbi-hikes-repo-rate-by-50-bps-to-6percent-december-4-2026" rel="noopener">RBI lifts repo rate 50 basis points to 6%</a></h3><p>The central bank raised the repo rate by 50 basis points to 6% on 4 December and projected FY27 GDP growth of 7.5%. It raises borrowing costs for households and firms. Dated 4 December, so older than 48 hours.</p><span class="src">HDFC Sky</span></article>
+<ul class="list"><li><h3><a href="https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html" rel="noopener">Sensex jumps 765 points, Nifty ends at 25,922</a></h3><p>The Sensex closed 0.91% higher at 84,605.19 and the Nifty gained 0.79% on Friday, led by auto, realty and bank shares. IT and metal stocks lagged.</p><span class="src">Business Standard</span></li><li><h3><a href="https://www.thestatesman.com/india/parliament-winter-session-2026-december-21-30-dates-congress-objections-explained-1503670946.html" rel="noopener">Parliament&#39;s winter session set for 21 to 30 December</a></h3><p>Parliamentary Affairs Minister Kiren Rijiju announced a short session, with supplementary demands for grants a priority. Congress&#39;s KC Venugopal objected that Christmas breaks leave only seven working days.</p><span class="src">The Statesman</span></li><li><h3><a href="https://news.webindia123.com/news/Articles/India/20261206/4529162.html" rel="noopener">Modi welcomes Supreme Court stance on Thiruparankundram lamp</a></h3><p>The Prime Minister thanked the Supreme Court for respecting devotees&#39; sentiments over lighting the lamp at Thiruparankundram hill and criticised Congress and its allies. The row has become a political flashpoint. Dated 6 December.</p><span class="src">WebIndia123</span></li><li><h3><a href="https://www.verdictum.in/weekly-summary/weekly-overview-supreme-court-judgments-november-30-december-4-2026-1627286" rel="noopener">Supreme Court weekly roundup: limits on mandamus in tender disputes</a></h3><p>The week&#39;s judgments included a ruling that a writ of mandamus cannot ordinarily compel specific performance of a tender contract. Older than 48 hours, used because little newer reporting was found.</p><span class="src">Verdictum</span></li></ul></div></section>
+<section class="sec" id="andhra"><h2><a href="#andhra">Andhra Pradesh top 5</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.m9.news/politics/andhra-pradesh-cabinet-decisions-vizag-bay-tech-city-approval/" rel="noopener">Cabinet backs Bay Tech City on the Visakhapatnam coast</a></h3><p>Reports say the cabinet approved a 57 sq km economic hub from Kailasagiri to Bheemili, headed by the Visakhapatnam Economic Region CEO. It is meant to anchor growth in north Andhra.</p><span class="src">M9 News</span></article>
+<ul class="list"><li><h3><a href="https://www.thehansindia.com/andhra-pradesh/ap-cabinet-meets-to-approve-key-proposals-1150102" rel="noopener">Naidu chairs cabinet meeting with MSME and legal reforms on agenda</a></h3><p>The 10 December meeting in Amaravati was set to consider a Right to Business measure for MSMEs, an Advocates Protection Act and raising judicial officers&#39; retirement age from 61 to 62. The measure&#39;s exact legal form is reported inconsistently.</p><span class="src">The Hans India</span></li><li><h3><a href="https://www.thehansindia.com/news/cities/amaravati/cabinet-clears-rs-6k-cr-mining-revenue-plan-1150262" rel="noopener">Cabinet clears Rs 6,000 crore mining revenue plan</a></h3><p>The cabinet reportedly cleared a plan targeting about Rs 6,000 crore in mining revenue. Details were not fully verified from the headline alone.</p><span class="src">The Hans India</span></li><li><h3><a href="https://thesouthfirst.com/andhrapradesh/infrastructure-and-business-reforms-take-centre-stage-at-andhra-pradesh-cabinet-meet/" rel="noopener">Funding raised for Amaravati government buildings</a></h3><p>Ministers approved funding for the High Court, Assembly and Secretariat buildings, with the integrated Secretariat budget reportedly lifted from Rs 4,688 crore to Rs 6,641 crore. Dated late November, so older than 48 hours.</p><span class="src">The South First</span></li><li><h3><a href="https://www.thehansindia.com/news/cities/amaravati/cabinet-nod-for-rs-31387-cr-ai-data-centre-in-vizag-district-1140914" rel="noopener">Rs 31,387 crore AI data centre approved near Visakhapatnam</a></h3><p>The cabinet approved a 512 MW green AI data centre by AM Intelligence at Bheemunipatnam. Dated 11 November, so older than 48 hours.</p><span class="src">The Hans India</span></li></ul></div></section>
+<section class="sec" id="usstocks"><h2><a href="#usstocks">US stocks</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://eurasiabusinessnews.com/2026/12/11/stock-market-today-december-11-wall-street-rebounds-after-the-years-broadest-selloff-gold-at-3726/" rel="noopener">Wall Street bounces after year&#39;s broadest sell-off</a></h3><p>Stocks steadied on Friday after Thursday&#39;s sharp fall, with semiconductors leading gains and the VIX easing to about 23. Figures vary by source and were captured at different times.</p><span class="src">Eurasia Business News</span></article>
+<ul class="list"><li><h3><a href="https://stockmarketwatch.com/digest/2026-12-11" rel="noopener">Thursday&#39;s sell-off hit nearly every S&amp;P 500 stock</a></h3><p>The S&amp;P 500 fell about 2.9% on Thursday, with roughly 95% of constituents lower. Analysts pointed to AI infrastructure financing worries, sticky inflation and hawkish Fed signals.</p><span class="src">StockMarketWatch</span></li><li><h3><a href="https://www.stl.news/stock-market-today-update-december-11-2026-330-pm-et/" rel="noopener">Intraday view: energy shares under pressure as oil falls</a></h3><p>An afternoon update had WTI crude around US$77, down about 6%, and the 10-year Treasury yield near 4.88%. Intraday figures, not final.</p><span class="src">STL.News</span></li></ul></div></section>
+<section class="sec" id="austocks"><h2><a href="#austocks">AU stocks</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://sharetrader.com.au/news/2026-12-11-asx-200-finishes-week-down-3-1-per-cent-after-friday-sell-off" rel="noopener">ASX 200 finishes week down 3.1% after Friday sell-off</a></h3><p>The index fell 221.7 points to 8,874.8, dropping back below 9,000. ABC reported a slightly different close of 8,879, down 2.39%.</p><span class="src">Sharetrader</span></article>
+<ul class="list"><li><h3><a href="https://swingfolio.com/daily/2026-12-12/weekend" rel="noopener">Banks drag: financials down 4.77% for the week</a></h3><p>Large-stock selling drove the weekly 3.13% fall, with financials the biggest drag. The move followed the S&amp;P 500&#39;s 2.91% drop overnight.</p><span class="src">Swingfolio</span></li><li><h3><a href="https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372" rel="noopener">Breadth was very weak on Friday</a></h3><p>About 20 stocks rose against 178 that fell. David Jones also announced final store closure dates.</p><span class="src">ABC News</span></li><li><h3><a href="https://propertyupdate.com.au/rate-pause-an-early-christmas-gift-for-the-housing-market/" rel="noopener">RBA holds cash rate at 4.85% after five hikes this year</a></h3><p>The RBA paused on 8 December, and economists reportedly expect the first cut between June and November 2027. ASX futures were not found; markets are closed until Monday.</p><span class="src">Property Update</span></li></ul></div></section>
+<section class="sec" id="property"><h2><a href="#property">Australian real estate top 5</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://propertyinvestmentprofessionals.com.au/research-insights/cotality-home-value-index-november-2026-eighth-fall-largest-downturn-40-years" rel="noopener">Home values fall 1.7% in November, steepest in 40 years</a></h3><p>Cotality&#39;s November index shows the biggest monthly fall in at least 40 years, leaving values about 8.5% below peak. Brisbane and Perth fell hardest, and Melbourne dropped 0.9%.</p><span class="src">Property Investment Professionals</span></article>
+<ul class="list"><li><h3><a href="https://eliteagent.com/capital-city-auction-clearance-rates-stay-under-50/" rel="noopener">Capital city clearance rate stays below 50% for a fourth week</a></h3><p>The preliminary rate was 44.4% in the week to 6 December, with Melbourne the only capital above 50% at 50.4%. Volumes were down 35.2% on a year earlier.</p><span class="src">Elite Agent</span></li><li><h3><a href="https://www.cotality.com/au/press-releases/preliminary-auction-clearance-rate-remains-below-50-for-the-fourth-consecutive-week" rel="noopener">Daily index shows annual falls of 8.2% across capitals</a></h3><p>Cotality&#39;s daily index fell 0.5% over the week, with Sydney down 12.1% and Melbourne 8.8% over 12 months. Adelaide was the exception, up 0.1%.</p><span class="src">Cotality</span></li><li><h3><a href="https://propertyupdate.com.au/rate-pause-an-early-christmas-gift-for-the-housing-market/" rel="noopener">RBA pause offers early Christmas relief for housing</a></h3><p>The RBA held at 4.85% on 8 December after five rises this year. Big Four banks reportedly see cuts only from mid-2027.</p><span class="src">Property Update</span></li><li><h3><a href="https://news.dmafs.com.au/weaker-housing-market-tipped-as-rate-hike-fears-mount/" rel="noopener">Weaker housing market tipped as rate hike fears mount</a></h3><p>Forecasters expect pressure into 2027 from higher rates, a softer labour market and weak sentiment. Rents are still rising, lifting gross yields to the highest since 2019.</p><span class="src">DMA Financial Services</span></li></ul></div></section>
+</main>
+<footer class="f"><span class="fm">The MrB Morning Brief</span>Written each morning by AI from public reporting. Summaries are paraphrased and may contain errors, so check the source before acting. Market content is information, not financial advice.</footer>
+</div></body></html>
