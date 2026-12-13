@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-13",
+  "longDate": "Sunday 13 December 2026",
+  "clock": "7:26 pm AEDT",
+  "generatedAt": "2026-12-13T08:26:45.655Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — Wall Street and the ASX ended a rough week with sharp AI-led falls, and Australian home values recorded their steepest monthly drop in at least 40 years.",
+  "highlights": [
+    {
+      "label": "ASX sell-off",
+      "text": "The ASX 200 fell 2.44% to 8,874.8 on Friday, finishing the week down 3.13% amid a global tech sell-off."
+    },
+    {
+      "label": "Home values",
+      "text": "Cotality reports national home values fell 1.7% in November, the largest monthly fall in at least 40 years."
+    },
+    {
+      "label": "Winter session",
+      "text": "India's Parliament will sit from 21 to 30 December, with the Opposition criticising the short schedule."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Do a ten-minute strength snack",
+        "body": "Pick two or three bodyweight moves such as squats, push-ups against a bench and a plank, and cycle through them for about ten minutes. Short, regular strength sessions add up across a week and are easy to fit around work. Stop if anything hurts, and keep the effort comfortably challenging rather than exhausting."
+      },
+      "quote": {
+        "text": "A journey of a thousand miles begins with a single step.",
+        "author": "Lao Tzu"
+      }
+    },
+    "martech": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Adobe adds AI modules to Advertising Cloud",
+          "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
+          "source": "MarTech",
+          "summary": "Adobe released Creative Studio AI modules inside Adobe Advertising Cloud on 3 December, covering ad creation, decisioning and analytics. It continues the push to embed generative AI across the paid media workflow. Older than 48 hours."
+        },
+        {
+          "title": "Braze launches composability features and AI assistant access",
+          "url": "https://cleargoals.com/insights",
+          "source": "Cleargoals",
+          "summary": "Braze announced composability updates covering warehouse data flows, its Operator feature and MCP access from Claude and ChatGPT. Not independently confirmed beyond this roundup."
+        },
+        {
+          "title": "Salesforce's pending Braze acquisition reshapes the engagement market",
+          "url": "https://www.martechtherapy.com/who-gets-to-own-the-customer-loop/",
+          "source": "Martech Therapy",
+          "summary": "Analysis of Salesforce's agreed purchase of Braze, reported at about US$5.66 billion and announced on 20 October, which remains pending. It raises questions for email and customer-engagement platforms about who owns the customer loop."
+        },
+        {
+          "title": "Press releases with clear headings earn more AI citations",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-9-2026/",
+          "source": "The Agile Brand Guide",
+          "summary": "Notified analysed more than 25,000 GlobeNewswire releases and found those with descriptive section headings achieved wider distribution and more AI citations. It suggests content structure now affects visibility in AI answers."
+        }
+      ]
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce reports record Q3 fiscal 2027 results",
+          "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+          "source": "SEC filing (Salesforce)",
+          "summary": "Salesforce reported third-quarter results on 2 December and lifted its guidance midpoint, with Slackbot reportedly passing 2 million monthly active users. Older than 48 hours, but the most recent major company update found."
+        },
+        {
+          "title": "Salesforce's pending Braze deal draws scrutiny from email platforms",
+          "url": "https://www.martechtherapy.com/who-gets-to-own-the-customer-loop/",
+          "source": "Martech Therapy",
+          "summary": "The agreed acquisition of Braze, reported at about US$5.66 billion, remains pending. It would extend Salesforce's reach in customer engagement."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "unknown",
+      "statusNote": "No live status data was available; no incident in the last 48 hours was found, so check status.salesforce.com directly.",
+      "items": [
+        {
+          "title": "Earlier global outage in September recovered",
+          "url": "https://www.theregister.com/2026/09/16/salesforce-staggers-back-to-feet-after-global-outage/5296800",
+          "source": "The Register",
+          "summary": "Salesforce suffered an hours-long global disruption on 16 September that has since been resolved. Included for context only; it is not a current incident."
+        }
+      ]
+    },
+    "australia": {
+      "ok": true,
+      "items": [
+        {
+          "title": "ASX plunges 2.4% as tech sell-off spreads",
+          "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372",
+          "source": "ABC News",
+          "summary": "The local share market fell sharply on Friday following a Wall Street AI-led sell-off. The same live blog notes final David Jones store closure dates were announced."
+        },
+        {
+          "title": "Albanese distances himself from Victorian Labor wipeout",
+          "url": "https://www.thenewdaily.com.au/news/politics/australian-politics/2026/12/01/albanese-victorian-labor-wipeout",
+          "source": "The New Daily",
+          "summary": "Labor lost heavily at the Victorian state election after 12 years in office, and the Prime Minister said the federal party would learn from the result. Dated 1 December, so older than 48 hours."
+        },
+        {
+          "title": "Greens seen as biggest threat to Albanese from the left",
+          "url": "https://www.abc.net.au/news/2026-12-07/greens-election-result-labor-threat-from-left/107467814",
+          "source": "ABC News",
+          "summary": "ABC analysis says the government faces its biggest political challenge from its left flank amid slipping poll numbers. Dated 7 December."
+        },
+        {
+          "title": "Commentary: Victorian result a warning for federal Labor",
+          "url": "https://www.spectator.com.au/2026/12/the-rot-in-victoria-snuffed-out/",
+          "source": "The Spectator Australia",
+          "summary": "An opinion column argues the Victorian outcome is a bad omen for the Albanese government federally. This is commentary rather than news reporting."
+        }
+      ]
+    },
+    "india": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Parliament's winter session set for 21 to 30 December",
+          "url": "https://www.business-standard.com/india-news/winter-session-of-parliament-to-be-held-from-dec-21-30-kiren-rijiju-126120500161_1.html",
+          "source": "Business Standard",
+          "summary": "Minister Kiren Rijiju announced seven sittings across the period with a Christmas break. Opposition leaders criticised the short schedule."
+        },
+        {
+          "title": "Opposition slams schedule as 'dismantling of democracy'",
+          "url": "https://www.etvbharat.com/en/bharat/parliament-winter-session-to-commence-on-dec-21-enn26120407120",
+          "source": "ETV Bharat",
+          "summary": "Opposition parties objected to the dates for the upcoming session. It sets up a contentious run-in to the sitting."
+        },
+        {
+          "title": "States ratify 132nd Constitutional Amendment on delimitation",
+          "url": "https://aninews.in/news/national/politics/andhra-pradesh-cm-chandrababu-naidu-introduces-resolution-to-ratify-132nd-constitutional-amendment-in-assembly20261207113742/",
+          "source": "ANI",
+          "summary": "After the Rajya Sabha passed the amendment on 3 December, state assemblies are moving to ratify it. Andhra Pradesh's Chief Minister said the change could lift the state's Lok Sabha seats from 25 to 38."
+        }
+      ]
+    },
+    "andhra": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Assembly moves to ratify 132nd Constitutional Amendment",
+          "url": "https://aninews.in/news/national/politics/andhra-pradesh-cm-chandrababu-naidu-introduces-resolution-to-ratify-132nd-constitutional-amendment-in-assembly20261207113742/",
+          "source": "ANI",
+          "summary": "Chief Minister Chandrababu Naidu introduced a ratification resolution on 7 December. He said post-delimitation seats could rise from 25 to 38."
+        },
+        {
+          "title": "Naidu wants Godavari Pushkarams planned on Kumbh scale",
+          "url": "https://www.thenewsminute.com/andhra-pradesh/chandrababu-naidu-asks-officials-to-plan-godavari-pushkarams-on-kumbh-mela-scale",
+          "source": "The News Minute",
+          "summary": "Officials were asked to prepare for the 2027 festival, including a 41-km procession and more than 100 bathing ghats. It signals large infrastructure and crowd planning ahead."
+        },
+        {
+          "title": "Naidu cites state's agriculture and fisheries rankings",
+          "url": "https://web.matrixnews.in/news/c2uqmk2jovxm4/naidu-highlights-andhra-pradeshs-agriculture-and-fisheries-rankings",
+          "source": "Matrix News",
+          "summary": "On 5 December the Chief Minister pointed to RBI 2025-26 handbook data on farming, fisheries and credit. Figures are as cited by the government."
+        }
+      ]
+    },
+    "usstocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "S&P 500",
+          "value": "7,066.17",
+          "change": "about flat (approx.)"
+        },
+        {
+          "label": "Nasdaq Composite",
+          "value": "23,587.96",
+          "change": "+1.1%"
+        },
+        {
+          "label": "Dow Jones",
+          "value": "48,993.88 (approx.)",
+          "change": "-0.31%"
+        }
+      ],
+      "items": [
+        {
+          "title": "Nasdaq rebounds but Wall Street ends a rough week",
+          "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/",
+          "source": "Eurasia Business News",
+          "summary": "The Nasdaq rose about 1.1% on Friday after Thursday's sharp fall, led by chip stocks. For the week the S&P 500 reportedly fell 3.2%, the Dow 3.5% and the Nasdaq 2.5%; figures vary by source."
+        },
+        {
+          "title": "Tech shares show signs of recovery as Micron climbs",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-midday-dec-11-tech-shares-rebound-slightly-micron-climbs/",
+          "source": "The Motley Fool",
+          "summary": "Micron rose about 7% at midday as tech stocks steadied. The move followed worries about AI infrastructure financing and hawkish Fed signals."
+        }
+      ]
+    },
+    "austocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "ASX 200",
+          "value": "8,874.8",
+          "change": "-2.44%"
+        },
+        {
+          "label": "AUD/USD",
+          "value": "Not available",
+          "change": "n/a"
+        }
+      ],
+      "items": [
+        {
+          "title": "ASX 200 finishes week down 3.1% after Friday sell-off",
+          "url": "https://sharetrader.com.au/news/2026-12-11-asx-200-finishes-week-down-3-1-per-cent-after-friday-sell-off",
+          "source": "ShareTrader",
+          "summary": "The index closed on its session low, with materials down about 4% and financials about 2.8%. Only 20 stocks rose against 178 that fell; ABC reported a slightly different close of 8,879."
+        },
+        {
+          "title": "ASX falls 2% as David Jones closure dates announced",
+          "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372",
+          "source": "ABC News",
+          "summary": "ABC's live coverage tracked the Wall Street-driven sell-off through Friday. Monday's open is likely to take cues from US futures."
+        }
+      ]
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Home values fall 1.7% in November, steepest monthly drop in 40 years",
+          "url": "https://propertyinvestmentprofessionals.com.au/research-insights/cotality-home-value-index-november-2026-eighth-fall-largest-downturn-40-years",
+          "source": "Property Investment Professionals of Australia",
+          "summary": "Cotality's index shows an eighth straight monthly fall, with values 8.5% below the April peak and down 4.5% over three months. Brisbane (-3.0%) and Perth (-2.5%) led the declines, with Sydney down 2.0% and Melbourne 0.9%."
+        },
+        {
+          "title": "National home values now 8.5% below their peak",
+          "url": "https://mlq.ai/news/australian-home-values-fall-17-in-november-85-below-their-peak/",
+          "source": "MLQ.ai",
+          "summary": "A second write-up of the same Cotality release confirms the 1.7% November fall. Released 1 December, so older than 48 hours."
+        }
+      ]
+    }
+  }
+}
