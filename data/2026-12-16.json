@@ -1,68 +1,68 @@
 {
   "date": "2026-12-16",
   "longDate": "Wednesday 16 December 2026",
-  "clock": "1:56 am AEDT",
-  "generatedAt": "2026-12-15T14:56:33.688Z",
+  "clock": "8:09 pm AEDT",
+  "generatedAt": "2026-12-16T09:09:42.374Z",
   "model": "Claude Code (subscription)",
-  "headline": "Good morning — Woolworths' cyber-attack fallout keeps spreading as the Australian dollar hits a one-year low, and India and the US sign an interim trade deal.",
+  "headline": "Good morning — Australian home values are in their deepest slump on record and Zeta has closed its Tealium purchase, while Wall Street and the ASX stay jittery.",
   "highlights": [
     {
-      "label": "Woolworths fallout",
-      "text": "Supply gaps from the Woolworths cyber attack have reached Sydney and Melbourne, and the company has warned of a difficult few days."
-    },
-    {
       "label": "Housing slump",
-      "text": "About $500 billion has been wiped from Australian residential property values over the year to November, according to ABC reporting."
+      "text": "Cotality says national home values fell 1.7% in November, taking them 8.5% below the peak in the largest downturn on record."
     },
     {
-      "label": "India-US deal",
-      "text": "India and the US signed an interim trade agreement, lifting the rupee to a nine-month high near 92 per dollar."
+      "label": "Zeta buys Tealium",
+      "text": "Zeta Global completed its roughly US$525 million purchase of CDP vendor Tealium on 8 December, reshaping the customer data market."
+    },
+    {
+      "label": "Short winter session",
+      "text": "India's Parliament will sit only from 21 to 30 December, with the opposition criticising the brevity of the session."
     }
   ],
   "sections": {
     "health": {
       "ok": true,
       "tip": {
-        "title": "Try a two-minute breathing reset",
-        "body": "Sit comfortably and breathe in through your nose for four seconds, then out slowly for six, for about two minutes. Longer exhales tend to settle the body's stress response, so it works well before a tough meeting or when the day feels rushed. Repeat it whenever tension creeps in."
+        "title": "Add a sit-to-stand set",
+        "body": "Next time you are at your desk, stand up and sit down slowly from your chair ten times, using your legs rather than your hands. It takes about a minute, builds leg strength and gets blood moving. Repeat once or twice more through the day if it feels comfortable."
       },
       "quote": {
-        "text": "Don't count the days, make the days count.",
-        "author": "Muhammad Ali"
+        "text": "What we do every day matters more than what we do once in a while.",
+        "author": "Gretchen Rubin"
       }
     },
     "martech": {
       "ok": true,
       "items": [
         {
-          "title": "Salesforce's Braze acquisition remains pending",
-          "url": "https://cdp.com/articles/salesforce-braze-acquisition/",
-          "source": "CDP.com",
-          "summary": "Salesforce agreed in October to buy Braze for about US$5.66 billion, or US$47.50 a share in cash, and the deal has not yet closed. Marketers on either platform should watch for integration plans, as Salesforce says it will bolster real-time personalisation in Marketing Cloud."
+          "title": "Zeta Global completes Tealium takeover",
+          "url": "https://www.cmswire.com/customer-data-platforms/zeta-global-to-acquire-cdp-provider-tealium-for-525-million/",
+          "source": "CMSWire",
+          "summary": "Zeta Global agreed on 2 December to buy customer data platform Tealium for a reported US$525 million, and later reports say the deal closed on 8 December. The price is reported differently in some outlets, so the figure should be checked against Zeta's own filings."
         },
         {
-          "title": "HubSpot flags breaking response changes in 2027.03 APIs",
-          "url": "https://martechnotes.com/hubspot-announces-breaking-response-changes-for-2027-03-apis",
-          "source": "Martech Notes",
-          "summary": "HubSpot has announced breaking changes to API responses in its 2027.03 version. Teams with custom integrations should review them before migrating."
-        },
-        {
-          "title": "Salesforce and SharkNinja pilot live video guidance in Agentforce",
-          "url": "https://martechnotes.com/salesforce-and-sharkninja-pilot-live-video-and-voice-guidance-in-agentforce",
-          "source": "Martech Notes",
-          "summary": "The pilot adds live video and voice guidance to Agentforce for customer support. It shows how agentic AI is moving from text chat into richer service experiences."
-        },
-        {
-          "title": "Adobe, Salesforce and HubSpot AI updates in early-December roundup",
+          "title": "Salesforce and OpenAI link Marketing Cloud to ChatGPT ads",
           "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-3-2026/",
           "source": "The Agile Brand Guide",
-          "summary": "The 3 December roundup covers Adobe's AI creative modules in Advertising Cloud and Salesforce Marketing Cloud data feeding ChatGPT ads. This is slightly older than 48 hours, as little fresher martech coverage was found."
+          "summary": "A roundup reports that Salesforce and OpenAI launched a tool letting Marketing Cloud and Data 360 customers send online and offline conversion signals to OpenAI's ads platform. Pricing was not stated, and the details were not independently confirmed."
         },
         {
-          "title": "MarTech.org tracks the latest AI-powered martech releases",
-          "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
-          "source": "MarTech.org",
-          "summary": "MarTech.org's running list collects recent vendor AI launches across the stack. Useful for scanning which platforms are adding agentic features; individual dates were not confirmed."
+          "title": "TapClicks launches AI-search visibility tracking",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-5-2026/",
+          "source": "The Agile Brand Guide",
+          "summary": "TapClicks released tools to track how often ChatGPT, Google AI Overviews, Claude and Perplexity mention a brand. Marketers are increasingly measuring visibility inside AI answers, not just search rankings."
+        },
+        {
+          "title": "Press release structure linked to more AI citations",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-9-2026/",
+          "source": "The Agile Brand Guide",
+          "summary": "Notified analysed more than 25,000 GlobeNewswire releases and reported that those with descriptive headings and own-site links earned notably more AI citations. This is a vendor study and has not been independently verified."
+        },
+        {
+          "title": "Optimove partners with sports-AI firm Machina Sports",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-5-2026/",
+          "source": "The Agile Brand Guide",
+          "summary": "CRM marketing platform Optimove announced a partnership with Machina Sports, which builds AI agents for sports. It points to growing use of agentic AI in lifecycle marketing."
         }
       ]
     },
@@ -70,75 +70,94 @@
       "ok": true,
       "items": [
         {
-          "title": "Google Cloud and Salesforce launch Geminiforce for sellers",
-          "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+          "title": "Salesforce posts US$11.63bn quarter, shares slip",
+          "url": "https://ppc.land/salesforce-shares-drop-11-after-hours-despite-record-11-6bn-quarter/",
+          "source": "PPC Land",
+          "summary": "Salesforce reported quarterly revenue of US$11.63 billion, up 13% year on year, on 2 December, and the share price fell afterwards. Investor concern centred on the outlook, particularly current remaining performance obligation."
+        },
+        {
+          "title": "Salesforce CRM comes to ChatGPT",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-3-2026/",
+          "source": "The Agile Brand Guide",
+          "summary": "Salesforce and OpenAI announced on 2 December an integration bringing Salesforce data and conversion signals into ChatGPT. It deepens Salesforce's push to put Agentforce and Marketing Cloud inside third-party AI channels."
+        },
+        {
+          "title": "Salesforce unveils Missionforce Foundry for government",
+          "url": "https://www.salesforce.com/news/stories/sf_press_release/",
           "source": "Salesforce Newsroom",
-          "summary": "Announced on 9 December, Geminiforce lets sellers prepare, pitch and follow up without switching apps. It deepens Salesforce's partnerships with major AI model providers."
+          "summary": "A 1 December announcement describes Missionforce Foundry, which lets government and regulated industries build and control their own AI models. Details were taken from a listing page and not confirmed in full."
         },
         {
-          "title": "SmallBusinessLoans launches Alto, an AI agent built on Salesforce",
-          "url": "https://www.salesforce.com/news/linked-content/smallbusinessloans-launches-alto-an-ai-agent-powered-by-salesforce-to-modernize-small-business-marketplace-experiences/",
+          "title": "Salesforce outage during Dreamforce (older story)",
+          "url": "https://www.salesforceben.com/salesforce-hit-by-global-service-disruption-during-dreamforce-2026/",
+          "source": "Salesforce Ben",
+          "summary": "A global service disruption hit customers during Dreamforce in September. Older than 48 hours, included because few newer Salesforce Ben items were found."
+        },
+        {
+          "title": "Agentforce 360 launch (older background)",
+          "url": "https://www.salesforce.com/news/press-releases/2025/10/14/agentic-enterprise-announcement/",
           "source": "Salesforce Newsroom",
-          "summary": "The marketplace has launched an AI agent to modernise how small businesses use its platform (8 December). It is a customer example of Agentforce in production."
-        },
-        {
-          "title": "Survey: 54% of SMB leaders lack in-house agent-building skills",
-          "url": "https://www.salesforce.com/news/stories/smb-ai-trends/",
-          "source": "Salesforce Newsroom",
-          "summary": "Salesforce research published 8 December says small and mid-sized business leaders see AI as helping them stay lean and competitive. The skills gap highlights demand for low-code agent tooling."
-        },
-        {
-          "title": "Salesforce record Q3 FY27 results released 2 December",
-          "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
-          "source": "SEC filing (Salesforce)",
-          "summary": "Salesforce reported a record third quarter and raised the midpoint of its FY27 revenue guidance by US$75 million, per secondary reports. Check the filing for the exact figures."
-        },
-        {
-          "title": "Braze takeover still pending, with shareholder vote reported for January",
-          "url": "https://cleargoals.com/insights/salesforce-acquires-braze",
-          "source": "ClearGoals",
-          "summary": "The roughly US$5.66 billion Braze acquisition has not closed, and one source lists a shareholder vote on 12 January 2027. Timelines differ between sources, so treat dates as unconfirmed."
+          "summary": "Agentforce 360 became generally available in October 2025 with agents for sales, service, marketing and IT. Older than 48 hours, included as context for current Agentforce announcements."
         }
       ]
     },
     "sfstatus": {
       "ok": true,
-      "status": "unknown",
-      "statusNote": "No live incident data for the last 48 hours could be retrieved; check status.salesforce.com directly for AU/APAC instances.",
-      "items": []
+      "status": "issues",
+      "statusNote": "Third-party trackers logged several Salesforce incidents in early December, but the official Trust site was not checked and no APAC-specific or planned-maintenance details were found.",
+      "items": [
+        {
+          "title": "Lightning logout delays and login issues on 7 December",
+          "url": "https://uptimerobot.com/is-it-down/salesforce/2026-12-07/",
+          "source": "UptimeRobot",
+          "summary": "Salesforce reported logout delays of up to five minutes in the Lightning console, followed by some login problems on several instances. No root cause had been published at last update, and the current status is unknown."
+        },
+        {
+          "title": "Six-hour IA6 disruption on 6 December",
+          "url": "https://uptimerobot.com/is-it-down/salesforce/2026-12-06/",
+          "source": "UptimeRobot",
+          "summary": "A disruption of about six hours affected instances in the IA6 data centre, with login and external connection problems. It appears resolved and is outside the last 48 hours."
+        },
+        {
+          "title": "Data Cloud and MuleSoft blips on 4 December",
+          "url": "https://uptimerobot.com/is-it-down/salesforce/2026-12-04/",
+          "source": "UptimeRobot",
+          "summary": "Three incidents were logged, including a brief Data Cloud disruption and a MuleSoft feature disruption of over two hours. These are older than 48 hours and not confirmed against Salesforce Trust."
+        }
+      ]
     },
     "australia": {
       "ok": true,
       "items": [
         {
-          "title": "Woolworths hack: stock chaos and shift cuts a week on",
-          "url": "https://www.abc.net.au/news/2026-12-15/woolworths-staff-and-stock-chaos/107500698",
-          "source": "ABC News",
-          "summary": "Internal messages show staff tracking stock by hand and losing shifts, while Woolworths says supply is plentiful. Supply gaps have spread to Sydney and Melbourne."
-        },
-        {
-          "title": "Housing market loses about $500 billion in a year",
-          "url": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826",
-          "source": "ABC News",
-          "summary": "Residential property value fell from $12.2 trillion to $11.7 trillion in the year to November, with Sydney down the most. It adds to pressure on household wealth and the broader economy."
-        },
-        {
-          "title": "NSW justice system hit by spate of cyber attacks",
-          "url": "https://www.sbs.com.au/news/article/nsw-justice-system-hit-with-spate-of-cyber-attacks/a7txodj3r",
+          "title": "Jess Wilson leads Victoria after Coalition landslide",
+          "url": "https://www.sbs.com.au/news/article/jess-wilson-sworn-in-victoria-premier/vdp50n1ls",
           "source": "SBS News",
-          "summary": "Legal Aid NSW and the NSW Police website are among the latest targets in a run of attacks. It raises questions about government cyber resilience."
+          "summary": "Jess Wilson was sworn in as Victoria's 51st premier on 30 November after the Coalition won the state election. Her ministry followed in early December, ending 12 years of Labor government (older than 48 hours)."
         },
         {
-          "title": "Victorian election results show Labor close to winning no seats",
-          "url": "https://www.abc.net.au/news/2026-12-15/victoria-election-final-results-analysis-casey-briggs/107500520",
-          "source": "ABC News",
-          "summary": "Casey Briggs analyses final results from the Victorian election, which show Labor came perilously close to winning no seats. The analysis is relevant to Victoria's political landscape."
+          "title": "Albanese blames Victorian Labor for election wipeout",
+          "url": "https://www.thenewdaily.com.au/news/politics/australian-politics/2026/12/01/albanese-victorian-labor-wipeout",
+          "source": "The New Daily",
+          "summary": "The prime minister described the result as mainly a verdict on the state government after 12 years. The Coalition accused him of avoiding the issue, and reports point to federal tensions (older than 48 hours)."
         },
         {
-          "title": "Australia marks one year since the Bondi attack",
-          "url": "https://www.sbs.com.au/news/article/bondi-bravery-honoured-a-year-on/lc265r8kn",
-          "source": "SBS News",
-          "summary": "People who showed bravery during the attack are being recognised a year on. Memorial events were held at Bondi."
+          "title": "Wilson's new cabinet sworn in",
+          "url": "https://thenightly.com.au/australia/victoria/james-newbury-brad-battin-and-matthew-guy-are-among-the-key-appointments-in-jess-wilsons-new-victorian-cabinet-c-23248248",
+          "source": "The Nightly",
+          "summary": "The premier named her ministry, which includes James Newbury, Brad Battin and Matthew Guy. It is Victoria's first Coalition cabinet in 12 years (older than 48 hours)."
+        },
+        {
+          "title": "RBA holds rates at final meeting of 2026",
+          "url": "https://www.theurbandeveloper.com/articles/rba-december-2026-rates-hold",
+          "source": "The Urban Developer",
+          "summary": "The Reserve Bank kept the cash rate unchanged in December after a year of hikes, with the governor saying inflation remains uncomfortably high. Banks reportedly see cuts no earlier than mid-2027."
+        },
+        {
+          "title": "ASX 200 suffers heavy weekly fall",
+          "url": "https://smallcaps.com.au/article/asx-weekly-wrap-11-december-2026",
+          "source": "Smallcaps",
+          "summary": "The ASX 200 fell 3.13% in the week to 11 December, with large banks, grocery stocks and resources leading losses. The slide followed a sharp US tech selloff."
         }
       ]
     },
@@ -146,34 +165,34 @@
       "ok": true,
       "items": [
         {
-          "title": "India and the US sign interim trade agreement",
-          "url": "https://www.tmgm.com/eng/analysis/market-news/article/indian-rupee-retakes-nine-month-high-on-us-india-deal-signing-202612150521",
-          "source": "TMGM Analysis",
-          "summary": "The two countries signed an interim deal after nearly two years of talks, aiming to double bilateral trade to US$500 billion by 2030. A final US tariff decision is reportedly expected in late January."
+          "title": "Parliament's winter session set for 21–30 December",
+          "url": "https://www.deccanherald.com/india/parliament-winter-session-from-december-21-to-30-4242330",
+          "source": "Deccan Herald",
+          "summary": "The ninth session of the 18th Lok Sabha will run from 21 to 30 December, with a break for Christmas. The government is expected to seek approval for supplementary demands for grants for 2026-27."
         },
         {
-          "title": "Rupee settles near 92 per dollar, strongest since March",
-          "url": "https://www.business-standard.com/finance/news/rupee-settles-at-92-highest-since-march-10-on-india-us-interim-deal-126121501142_1.html",
-          "source": "Business Standard",
-          "summary": "The rupee climbed on the trade deal and equity inflows, though RBI intervention capped gains. The currency move eases import costs."
+          "title": "Opposition attacks short winter session",
+          "url": "https://deccanherald.com/india/opposition-slams-short-winter-session-says-parliament-being-made-increasingly-irrelevant-4243101",
+          "source": "Deccan Herald",
+          "summary": "Opposition leaders say the brief sitting makes Parliament increasingly irrelevant. Another report calls it the shortest winter session since 2004."
         },
         {
-          "title": "Sensex and Nifty end lower in volatile trade",
-          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html",
-          "source": "Business Standard",
-          "summary": "The Sensex fell 143 points and the Nifty closed at 25,901, with banking and real estate stocks weighing. Investors were still assessing the trade deal."
+          "title": "Seven-day session: what to know",
+          "url": "https://openthemagazine.com/politics/quick-take-parliaments-seven-day-winter-session-seven-things-to-know-about-the-schedule",
+          "source": "Open Magazine",
+          "summary": "An explainer sets out the compressed schedule and number of working days. Limited sitting time may constrain debate on pending legislation."
         },
         {
-          "title": "Record November trade deficit and CPI at 6.2%",
-          "url": "https://finscans.com/news/2026/12/15/indian-rupee-gains-against-usd-as-trade-deal-and-equity",
-          "source": "FinScans",
-          "summary": "India reported a record trade deficit of US$49.6 billion for November, with CPI inflation at 6.2%, above the RBI's target. Secondary source; verify against official data."
+          "title": "Sensex and Nifty end flat ahead of inflation data",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-14-2026-sensex-nifty-end-flat-after-volatile-session-as-inflation-data-looms",
+          "source": "HDFC Sky",
+          "summary": "Indian benchmarks closed flat on 14 December after a volatile session, with inflation data awaited. The Sensex finished near 84,600 and the Nifty near 25,930, per the report."
         },
         {
-          "title": "Winter session of Parliament set for 21–30 December",
-          "url": "https://aninews.in/news/national/politics/parliaments-winter-session-to-be-held-from-december-21-to-3020261205090203/",
-          "source": "ANI",
-          "summary": "The nine-day session is reported to be the shortest winter session since 1989. The opposition has criticised the limited time for scrutiny."
+          "title": "Benchmarks recover to close higher on 11 December",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/",
+          "source": "Kotak Neo",
+          "summary": "Indian indices recovered from early selling to close positive on 11 December. Older than 48 hours, included because few newer national stories were found."
         }
       ]
     },
@@ -181,68 +200,58 @@
       "ok": true,
       "items": [
         {
-          "title": "Naidu sets growth targets as state GSDP reaches ₹16.24 lakh crore",
-          "url": "https://www.nationpress.com/all/naidu-tells-collectors-make-every-district-grow",
-          "source": "Nation Press",
-          "summary": "At the 9th District Collectors' conference, Naidu cited GSDP of ₹16.24 lakh crore for 2025-26 and a ₹18.77 lakh crore target for 2026-27. The push is for every district to grow."
+          "title": "Cabinet approves Bay Tech City on Visakhapatnam coast",
+          "url": "https://swarajyamag.com/news-brief/andhra-cabinet-greenlights-bay-tech-city-on-vizag-coast-among-22-key-decisions",
+          "source": "Swarajya",
+          "summary": "The Andhra Pradesh Cabinet cleared 22 proposals on 10 December, including a 57 sq km Bay Tech City from Kailasagiri to Bheemili. The project is meant to anchor technology investment around Visakhapatnam."
         },
         {
-          "title": "Naidu calls for stepping up economic activity",
-          "url": "https://www.socialnews.xyz/2026/12/15/andhra-cm-naidu-calls-for-stepping-up-economic-activity/",
-          "source": "Social News XYZ",
-          "summary": "The CM named Visakhapatnam, Amaravati and Tirupati as growth centres, with proposed anchors including BayTech City and Quantum Valley. Secondary source."
+          "title": "Draft Advocates Protection Act approved",
+          "url": "https://swarajyamag.com/amp/story/news-brief%2Fandhra-cabinet-greenlights-bay-tech-city-on-vizag-coast-among-22-key-decisions",
+          "source": "Swarajya",
+          "summary": "The same cabinet meeting approved a draft Andhra Pradesh Advocates Protection Act, 2026, aimed at protecting lawyers, their families and property. It still needs to go through the legislative process."
         },
         {
-          "title": "Nadda: NDA developing Amaravati as a top capital",
-          "url": "https://www.thehansindia.com/news/cities/vijayawada/nda-developing-amaravati-as-one-of-the-top-capitals-jp-nadda-1151492",
+          "title": "Naidu pitches Amaravati as deep-tech capital",
+          "url": "https://telanganatoday.com/amaravati-will-be-developed-as-deep-tech-capital-says-chandrababu-naidu",
+          "source": "Telangana Today",
+          "summary": "The chief minister said Amaravati will be developed as a deep-tech capital. The report is from late November, so older than 48 hours."
+        },
+        {
+          "title": "Cabinet clears large investment approvals",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cabinet-blitz-rs9-lakh-crore-investments-approved-1939622",
+          "source": "Deccan Chronicle",
+          "summary": "A report on the cabinet approving about Rs 9 lakh crore of investments. Its date could not be confirmed and it may be older."
+        },
+        {
+          "title": "Cabinet backs mining revenue plan",
+          "url": "https://www.thehansindia.com/news/cities/amaravati/cabinet-clears-rs-6k-cr-mining-revenue-plan-1150262",
           "source": "The Hans India",
-          "summary": "JP Nadda credited central support of ₹15,000 crore and said Assembly seats are set to rise from 175 to 263. The seat figures reflect his statement and are not independently confirmed."
-        },
-        {
-          "title": "Google's expansion plans put Vizag AI hub in focus",
-          "url": "https://www.telugubulletin.com/googles-big-ap-expansion-vizag-ai-hub-amaravati-digital-push-239189",
-          "source": "Telugu Bulletin",
-          "summary": "Reported on 3 December, the plans would position Visakhapatnam as a leading AI destination. This is older than 48 hours."
-        },
-        {
-          "title": "Foggy mornings and chilly nights across AP and Telangana",
-          "url": "https://newsable.asianetnews.com/india/andhra-pradesh-telangana-weather-latest-update-morning-fog-chilly-nights-check-hyderabad-articleshow-1w62v96",
-          "source": "Asianet Newsable",
-          "summary": "Morning fog and cool nights are forecast. The IMD reportedly has no heavy-rain warnings for coastal Andhra and Rayalaseema for 15–21 December."
+          "summary": "The Hans India reports the cabinet cleared a Rs 6,000 crore mining revenue plan. The date was not confirmed and the item may be older."
         }
       ]
     },
     "usstocks": {
       "ok": true,
-      "snapshot": [
-        {
-          "label": "S&P 500 (Mon 14 Dec)",
-          "value": "6,984.58",
-          "change": "-1.2%"
-        },
-        {
-          "label": "Nasdaq Composite (Mon 14 Dec)",
-          "value": "23,308.75",
-          "change": "-1.2%"
-        },
-        {
-          "label": "Dow Jones (Mon 14 Dec)",
-          "value": "48,499.55",
-          "change": "-1.0%"
-        }
-      ],
+      "snapshot": [],
       "items": [
         {
-          "title": "Wall Street slides as banks, chips and Boeing fall",
-          "url": "https://rates.my/insights/us-stocks-today-15-december-2026",
-          "source": "Rates.my",
-          "summary": "JPMorgan fell 2.9%, Nvidia 3.1% and Boeing 5.4%, while a Fed official said rates are still too low. Bristol Myers and Stellantis also dropped sharply."
+          "title": "Dow extends losing streak as tech rally fades",
+          "url": "https://finviz.com/news/433394/dow-extends-losing-streak-as-tech-rally-fades",
+          "source": "Finviz",
+          "summary": "The Dow fell 494 points on 14 December for a fourth straight loss, and the S&P 500 also closed firmly lower. Both hit their lowest closes since 20 November."
         },
         {
-          "title": "Oracle results, US PPI and Micron loom",
-          "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290",
-          "source": "ABC News",
-          "summary": "Oracle reports after the US close and is seen as a test of AI spending, with US PPI due and a New York Fed speech. The 15 December US session had not completed at time of writing; Micron reports Thursday."
+          "title": "Wall Street rebounds in early trade on 15 December",
+          "url": "https://theedgemalaysia.com/node/829702",
+          "source": "The Edge Malaysia",
+          "summary": "Tech leaders lifted indices in morning trade after the recent AI-funding selloff, with the Nasdaq up about 1% and the S&P 500 up about 0.7%. These are intraday figures and the official close was not found."
+        },
+        {
+          "title": "Chips offset megacap weakness before the Fed decision",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/wall-street-ticks-higher-chip-gains-offset-megacap-weakness-fed",
+          "source": "Kitco / Reuters",
+          "summary": "A 9 December report said AI worries had pushed Wall Street into correction territory last month before it regained some footing. Older than 48 hours; closing index levels for 15 December could not be confirmed."
         }
       ]
     },
@@ -250,39 +259,29 @@
       "ok": true,
       "snapshot": [
         {
-          "label": "ASX 200 (Tue 15 Dec)",
-          "value": "8,838.30",
-          "change": "-0.31%"
-        },
-        {
-          "label": "AUD/USD",
-          "value": "64.40 US cents",
-          "change": "about -1%"
-        },
-        {
-          "label": "ASX 200 futures",
-          "value": "Not available",
-          "change": "n/a"
+          "label": "ASX 200 (close, 11 Dec; latest found)",
+          "value": "8,874.8",
+          "change": "-3.13% (week)"
         }
       ],
       "items": [
         {
-          "title": "Australian dollar slumps to lowest in over a year",
-          "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290",
-          "source": "ABC News",
-          "summary": "The dollar fell to about 64.40 US cents, and the ASX 200 closed down 0.31%. Westpac says inflation momentum likely peaked in October, and consumer sentiment rose 6.7% to 83.5."
+          "title": "ASX 200 down 3.13% for the week",
+          "url": "https://smallcaps.com.au/article/asx-weekly-wrap-11-december-2026",
+          "source": "Smallcaps",
+          "summary": "Selling in large banks, grocery stocks and resources drove the weekly fall to 8,874.8. A close for 15 December, the AUD/USD rate and futures were not found."
         },
         {
-          "title": "Woolworths cyber fallout weighs on the market",
-          "url": "https://stockhead.com.au/news/closing-bell-asx-slips-as-woolies-cyber-attack-tests-patience-of-shoppers/",
-          "source": "Stockhead",
-          "summary": "Woolworths shares have fallen after the hack, and the company estimates about A$180 million in lost sales. Ingham's also withdrew earnings guidance."
+          "title": "ASX falls 2.44% on budget outlook and tech selloff",
+          "url": "https://journalarta.com/en/2026/12/11/sp-asx-200-falls-2-44-as-budget-outlook-and-tech-selloff-weigh/",
+          "source": "Journal Arta",
+          "summary": "The index dropped 2.44% on 11 December after steep falls on Wall Street. This is a secondary source."
         },
         {
-          "title": "RBA held the cash rate at 4.85% last week",
-          "url": "https://www.ibtimes.com.au/asx-200-flat-rba-holds-rates-cyber-incidents-1880059",
-          "source": "IBTimes Australia",
-          "summary": "The 8 December hold keeps rates at an 18-year high. This is older than 48 hours but frames current market expectations."
+          "title": "ASX 200 rises on the day of the Fed decision",
+          "url": "https://journalarta.com/en/2026/12/10/sp-asx-200-closes-up-0-34-at-9115-as-miners-rally-after-fed-rate-hike",
+          "source": "Journal Arta",
+          "summary": "The ASX 200 closed up 0.34% at 9,115.0 on 10 December as miners rallied. Older than 48 hours and from a secondary source."
         }
       ]
     },
@@ -290,22 +289,34 @@
       "ok": true,
       "items": [
         {
-          "title": "$500 billion wiped from Australian housing in a year",
-          "url": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826",
-          "source": "ABC News",
-          "summary": "Dwelling values fell 5.8% over the year to November, while listings rose 23.5% and sales dropped 15.1%. AMP's Shane Oliver forecasts an 18% peak-to-trough fall."
+          "title": "Home values suffer largest downturn on record",
+          "url": "https://www.cotality.com/au/insights/articles/australian-home-values-post-largest-decline-in-at-least-40-years",
+          "source": "Cotality",
+          "summary": "Cotality's national index fell 1.7% in November, leaving values 8.5% below the peak and wiping about $81,000 from the median dwelling. It is the largest downturn since records began in the mid-1980s (published 1 December, older than 48 hours)."
         },
         {
-          "title": "Cotality: values fall 1.7% in November, eighth monthly drop",
-          "url": "https://propertyinvestmentprofessionals.com.au/research-insights/cotality-home-value-index-november-2026-eighth-fall-largest-downturn-40-years",
-          "source": "Property Investment Professionals",
-          "summary": "National values are reported 8.5% below the April peak, with Brisbane down 3.0% in the month. Figures come from a secondary summary of Cotality data."
+          "title": "Housing boom comes to an abrupt halt",
+          "url": "https://www.scmp.com/news/asia/australasia/article/3376369/australias-years-long-housing-boom-coming-abrupt-halt",
+          "source": "South China Morning Post",
+          "summary": "The report says the November fall followed a revised 1.4% drop in October. It shows the slump is deepening rather than levelling off."
         },
         {
-          "title": "RBA on hold at 4.85% keeps pressure on borrowers",
-          "url": "https://www.ibtimes.com.au/asx-200-flat-rba-holds-rates-cyber-incidents-1880059",
-          "source": "IBTimes Australia",
-          "summary": "The RBA held rates on 8 December at an 18-year high. High borrowing costs are weighing on housing demand."
+          "title": "RBA pause is an early Christmas gift for housing",
+          "url": "https://www.cotality.com/au/press-releases/rate-pause-an-early-christmas-gift-for-the-housing-market",
+          "source": "Cotality",
+          "summary": "Cotality says the RBA's December hold offers some relief to a weakening market. The governor still described inflation as uncomfortably high."
+        },
+        {
+          "title": "RBA holds, with cuts not expected until mid-2027",
+          "url": "https://www.theurbandeveloper.com/articles/rba-december-2026-rates-hold",
+          "source": "The Urban Developer",
+          "summary": "The RBA left rates unchanged at its December meeting after rises earlier in the year. Reported bank forecasts put the first cut between June and August 2027."
+        },
+        {
+          "title": "Savills forecasts stronger rent growth",
+          "url": "https://www.savills.com/research_articles/255800/241131-1",
+          "source": "Savills",
+          "summary": "Savills' Australia research expects rent growth to accelerate in 2027, including about 6% in Melbourne. Forecast only; the report date was not confirmed."
         }
       ]
     }
