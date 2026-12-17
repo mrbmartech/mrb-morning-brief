@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-18",
+  "longDate": "Friday 18 December 2026",
+  "clock": "10:28 am AEDT",
+  "generatedAt": "2026-12-17T23:28:16.256Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — Wall Street staged a huge tech-led rally overnight, while Australia's home values are still sliding after a record monthly fall in November.",
+  "highlights": [
+    {
+      "label": "Wall Street rally",
+      "text": "The Nasdaq jumped about 4.1% and the S&P 500 about 3.2% on Thursday, led by Nvidia, with all 11 sectors higher."
+    },
+    {
+      "label": "Home values",
+      "text": "Cotality's November index fell 1.7%, the largest monthly drop on record, leaving national values about 8.5% below their peak."
+    },
+    {
+      "label": "Cyber national cabinet",
+      "text": "Albanese says a virtual national cabinet will meet next week on cyber attacks and AI, after Tasmania sought a national response."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Take one walking call or meeting",
+        "body": "Pick one call or catch-up today that does not need a screen and take it on foot, indoors or outdoors. Even 10 to 15 minutes of easy walking adds movement to a sitting-heavy day and can help clear the head before the next task."
+      },
+      "quote": {
+        "text": "Energy and persistence conquer all things.",
+        "author": "Benjamin Franklin"
+      }
+    },
+    "martech": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce adds AI discovery tools to Marketing Cloud",
+          "url": "https://cmswire.com/digital-marketing/salesforce-marketing-cloud-gains-ai-discovery-agentic-tools",
+          "source": "CMSWire",
+          "summary": "Salesforce's Marketing Cloud update adds AI discovery and agentic tools, and the company said its own marketing team analysed more than 23,000 buyer prompts. It signals vendors moving from campaign tooling towards visibility inside AI assistants."
+        },
+        {
+          "title": "Salesforce stitches AI tools into Marketing Cloud",
+          "url": "https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what",
+          "source": "MarTech",
+          "summary": "MarTech examines how the new AI pieces fit together across Marketing Cloud and what teams should weigh before adopting them. Publication date not confirmed in search results."
+        },
+        {
+          "title": "Salesforce in Claude now covers marketing, revenue and commerce teams",
+          "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/?bc=DB",
+          "source": "Salesforce Newsroom",
+          "summary": "The integration is generally available for Claude Team and Enterprise plans and adds marketing, commerce and revenue skills. Marketers can now work with CRM data from inside an AI assistant."
+        },
+        {
+          "title": "Notified study links press release formatting to AI citations",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-9-2026/",
+          "source": "Agile Brand Guide",
+          "summary": "Notified, Equiniti's communications technology arm, reported findings on how press release formatting relates to being cited by AI tools. It reflects growing interest in optimising content for AI search. Dated 9 December, so older than 48 hours."
+        },
+        {
+          "title": "Salesforce unveils agentic Marketing Cloud Next",
+          "url": "https://martech.org/salesforce-unveils-agentic-marketing-cloud-next/",
+          "source": "MarTech",
+          "summary": "Marketing Cloud Next offers AI agents that build segments from prompts, generate campaigns and optimise paid media, and existing Account Engagement users can adopt it without migrating. Older background story, included because little else dated this week was found."
+        }
+      ]
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce in Claude reaches general availability",
+          "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/?bc=DB",
+          "source": "Salesforce Newsroom",
+          "summary": "Salesforce in Claude is now generally available for Claude Team and Enterprise plans, with added marketing, commerce and revenue skills. It deepens Salesforce's strategy of reaching users inside third-party AI assistants."
+        },
+        {
+          "title": "Salesforce and Google announce Geminiforce",
+          "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+          "source": "Salesforce Newsroom",
+          "summary": "The expanded partnership connects Salesforce, Slack and Tableau with Google's Gemini agent, with Salesforce in Gemini in beta. Dated around 9 December per search metadata."
+        },
+        {
+          "title": "Salesforce and OpenAI launch ChatGPTforce",
+          "url": "https://channellife.news/story/salesforce-openai-launch-chatgptforce-for-businesses",
+          "source": "ChannelLife",
+          "summary": "The partnership brings Salesforce data into ChatGPT through a plugin and a new MCP server. Sources conflict on the launch date (early to mid December)."
+        },
+        {
+          "title": "Salesforce expands AIforce ecosystem with MCP server",
+          "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/?bc=DB",
+          "source": "Salesforce Newsroom",
+          "summary": "Salesforce is widening its AIforce ecosystem for a new generation of AI applications, including an MCP server with general availability to follow. It gives partners a standard route to connect agents to Salesforce."
+        },
+        {
+          "title": "Record third-quarter FY27 results from Salesforce",
+          "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx",
+          "source": "Salesforce Investor Relations",
+          "summary": "Salesforce reported results for the quarter ended 31 October 2026 and published pricing for headless platform access used by AI agents. A quarterly dividend of US$0.44 per share is payable 7 January 2027."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "unknown",
+      "statusNote": "No confirmed active Salesforce incident or planned APAC maintenance was found in searches, but status.salesforce.com could not be checked live, so check it directly.",
+      "items": [
+        {
+          "title": "Third-party tracker shows a Salesforce incident banner",
+          "url": "https://uptimerobot.com/is-it-down/salesforce/",
+          "source": "UptimeRobot",
+          "summary": "A tracker page shows an incident banner referring to a roughly 1.5-hour Heroku feature degradation. Its timing is unclear, so it is not confirmed as current."
+        }
+      ]
+    },
+    "australia": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Albanese to convene virtual national cabinet on cyber attacks and AI",
+          "url": "https://www.nacionale.com/en/articles/when-is-national-cabinet-meeting-cyber-attacks-albanese-next-week-virtual-ai",
+          "source": "Nacionale",
+          "summary": "The Prime Minister says a virtual national cabinet will meet next week, after Tasmania's premier asked for a national response to a wave of cyber attacks. Date not yet set."
+        },
+        {
+          "title": "Antisemitism royal commission final report released",
+          "url": "https://www.sbs.com.au/news/article/antisemitism-royal-commission-final-report-what-to-expect/is6feos18",
+          "source": "SBS News",
+          "summary": "SBS outlines what to expect from the final report of the royal commission into antisemitism. Its findings will shape the government's response on hate speech and community safety."
+        },
+        {
+          "title": "Albanese welcomes Trump's openness to AI guardrails",
+          "url": "https://www.abc.net.au/news/2026-12-16/ai-guardrails-trump-xi-albanese-g20/107504860",
+          "source": "ABC News",
+          "summary": "Albanese called it a positive step that Donald Trump says he is open to AI guardrails, provided Xi Jinping agrees too. It could influence how Australia approaches AI rules."
+        },
+        {
+          "title": "RBA holds cash rate at 4.85% after five hikes this year",
+          "url": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-inch-lower-after-rba-rate-hold.html",
+          "source": "CommBank Newsroom",
+          "summary": "The Reserve Bank left rates unchanged on 8 December, with Governor Bullock's cautious outlook leaving open whether hikes are over. The next decision is due 9 February 2027."
+        },
+        {
+          "title": "Albanese says he will lead Labor to the 2028 election",
+          "url": "https://www.abc.net.au/news/2026-12-06/prime-minister-anthony-albanese-to-contest-2028-election/107467048",
+          "source": "ABC News",
+          "summary": "The Prime Minister called his government good but not perfect while polling sits at historic lows. Dated 6 December, so older than 48 hours."
+        }
+      ]
+    },
+    "india": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Parliament's winter session set for 21 to 30 December",
+          "url": "https://aninews.in/news/national/politics/parliaments-winter-session-to-be-held-from-december-21-to-3020261205090203/",
+          "source": "ANI",
+          "summary": "Both Houses will sit from 21 to 30 December after the President approved the summons. It follows the passage of the Delimitation (Second) Bill earlier this year."
+        },
+        {
+          "title": "Opposition objects to short session and Christmas Eve sitting",
+          "url": "https://www.thequint.com/news/breaking-news/parliament-winter-session-dates-duration-christmas-holiday-considered",
+          "source": "The Quint",
+          "summary": "Congress leaders argue the schedule leaves only about seven working days and object to sitting on Christmas Eve. It points to a contentious start to the session."
+        },
+        {
+          "title": "Rupee weakens to about 92.18 per dollar as RBI adds liquidity",
+          "url": "https://finimize.com/content/indias-rupee-slipped-as-oil-rose-and-dollar-demand-picked-up",
+          "source": "Finimize",
+          "summary": "Dollar demand from oil refiners and bullion importers pushed the rupee lower, while the RBI ran another longer-duration cash infusion after a 50 basis-point hike to a 6% repo rate. Figures come from a secondary report and are not independently confirmed."
+        },
+        {
+          "title": "India VIX eases as markets recover from intraday lows",
+          "url": "https://hdfcsky.com/news/india-vix-falls-3-29percent-to-14-11-today-as-pharma-and-psu-bank-stocks-recover-dec-17-2026",
+          "source": "HDFC Sky",
+          "summary": "The volatility index fell 3.29% to 14.11 on 17 December as pharma and PSU bank shares recovered. Rising crude and rupee weakness had added to earlier volatility."
+        },
+        {
+          "title": "India says no timeline for Sheikh Hasina's return",
+          "url": "https://www.newsnow.co.uk/h/World+News/Asia/India?type=ts",
+          "source": "NewsNow (aggregator)",
+          "summary": "India said her extradition request is going through a structured legal process with no timeline. Dated around 4 October, so older; nothing newer on India politics was found."
+        }
+      ]
+    },
+    "andhra": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Naidu: Amaravati to be developed as a deep-tech capital",
+          "url": "https://telanganatoday.com/amaravati-will-be-developed-as-deep-tech-capital-says-chandrababu-naidu",
+          "source": "Telangana Today",
+          "summary": "Chief Minister Chandrababu Naidu said Amaravati will become an AI and quantum computing hub, with inauguration targeted for 2028. The article's exact date is unclear."
+        },
+        {
+          "title": "Amaravati to be an inclusive, world-class capital, says Naidu",
+          "url": "https://telanganatoday.com/amaravati-to-be-an-inclusive-and-world-class-capital-says-naidu",
+          "source": "Telangana Today",
+          "summary": "Naidu set out his vision for the capital as inclusive and world-class. Listed with a 7 December date."
+        },
+        {
+          "title": "Naidu links Amaravati to the state's economic growth",
+          "url": "https://telanganatoday.com/ap-chief-minister-chandrababu-naidu-says-amaravati-will-drive-states-economic-growth",
+          "source": "Telangana Today",
+          "summary": "The Chief Minister said the capital will drive state economic growth. Listed with a 15 November date, so older."
+        },
+        {
+          "title": "Amaravati touted as a knowledge and healthcare hub",
+          "url": "https://www.thehansindia.com/news/cities/amaravati/amaravati-emerging-as-global-hub-for-healthcare-tech-cm-naidu-1125066",
+          "source": "The Hans India",
+          "summary": "Naidu described Amaravati as a hub for healthcare, research and technology and welcomed the LV Prasad Eye Institute. Date not confirmed."
+        },
+        {
+          "title": "Naidu says farmers must benefit first from Amaravati's development",
+          "url": "https://www.deccanherald.com/amp/story/india%2Fandhra-pradesh%2Ffruits-of-amaravati-development-must-first-go-to-farmers-who-sacrificed-their-land-andhra-cm-chandrababu-naidu-3758013",
+          "source": "Deccan Herald",
+          "summary": "The Chief Minister said land-pooling farmers should be first to gain from the capital project. Date not confirmed; no clearly dated Andhra news from the last 48 hours was found."
+        }
+      ]
+    },
+    "usstocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "S&P 500",
+          "value": "7,196.60",
+          "change": "+3.19%"
+        },
+        {
+          "label": "Nasdaq Composite",
+          "value": "24,420.18",
+          "change": "+4.14%"
+        },
+        {
+          "label": "Dow Jones",
+          "value": "48,973.79",
+          "change": "+2.21%"
+        }
+      ],
+      "items": [
+        {
+          "title": "Nasdaq soars 4% as Nvidia leads tech rally",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+          "source": "Yahoo Finance",
+          "summary": "All 11 S&P 500 sectors rose and Nvidia gained nearly 12%. Index figures come from the live blog and may differ slightly from final tallies."
+        },
+        {
+          "title": "Lutnick faces Senate over alleged chip smuggling; Micron reports",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+          "source": "Yahoo Finance",
+          "summary": "Commerce Secretary Howard Lutnick testified on chip smuggling into China, and Micron announced a US$25 billion New York packaging plant ahead of earnings after the close. Jobless claims fell to 181,000."
+        },
+        {
+          "title": "Dow and Nasdaq rebound the session before",
+          "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+          "source": "CNBC",
+          "summary": "Wednesday's session saw a sharp tech-led rebound, setting up Thursday's larger rally. Reported figures for that day vary between sources."
+        },
+        {
+          "title": "ECB lifts deposit rate to 2.75% as BoE decision looms",
+          "url": "https://www.samuelandcotrading.com/morning-market-brief-17-december-2026-boe-ecb-rate-rise-thursday/",
+          "source": "Samuel & Co Trading",
+          "summary": "The European Central Bank raised rates by 25 basis points, adding to global rate pressure. Treasury yields were reported near 5%."
+        }
+      ]
+    },
+    "austocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "ASX 200 (8 Dec close, latest found)",
+          "value": "9,135.8",
+          "change": "-0.07%"
+        },
+        {
+          "label": "AUD/USD (8 Dec)",
+          "value": "65.73 US cents",
+          "change": "-0.15 US cents"
+        }
+      ],
+      "items": [
+        {
+          "title": "ASX edges lower after RBA's cautious hold",
+          "url": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-inch-lower-after-rba-rate-hold.html",
+          "source": "CommBank Newsroom",
+          "summary": "Nine of 11 sectors fell while financials gained 0.6%. WiseTech dropped after a co-founder's second collar deal, and Megaport was halted over a reported cyber incident."
+        },
+        {
+          "title": "ASX 200 ends flat as RBA holds at 4.85%",
+          "url": "https://kalkine.com.au/news/daily-wrap/asx-200-ends-flat-as-rba-holds-rates-at-485-tech-stocks-lead-losses",
+          "source": "Kalkine",
+          "summary": "Tech stocks led losses on the day of the rate hold. Northern Star rejected a sweetened A$39.3 billion bid from Gold Fields. Latest ASX close not found for 17 December; US rally suggests a stronger open, which is not confirmed."
+        }
+      ]
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Home values record biggest monthly fall in decades",
+          "url": "https://thecompanychronicle.com/story/australia-home-values-fall-1-7-percent-november-8-5-percent-from-peak-cotality-december-1-2026",
+          "source": "The Company Chronicle",
+          "summary": "Cotality's index fell 1.7% in November, about 8.5% below peak, with sales down 28% in three months. Published 1 December, so older than 48 hours."
+        },
+        {
+          "title": "National values down 5.8% over the year",
+          "url": "https://yield.estate/en/news/australia-home-values-november-2026",
+          "source": "Yield.estate",
+          "summary": "Annual values are 5.8% lower, with Brisbane down 3.0% and Perth 2.5% in November. Sydney fell 2.0% while Darwin and Hobart were nearly flat."
+        },
+        {
+          "title": "Largest fall in decades hits Australian homes",
+          "url": "https://realtimes.co/news/australia-home-values-post-their-largest-fall-in-decades/",
+          "source": "Real Times",
+          "summary": "Coverage of the November result describes the steepest decline in at least 40 years. Sources differ on the peak date."
+        },
+        {
+          "title": "Half-a-trillion-dollar hit to housing wealth",
+          "url": "https://www.mpamag.com/au/mortgage-industry/market-updates/australian-housing-market-in-half-a-trillion-dollar-shock/601232",
+          "source": "Mortgage Professional Australia",
+          "summary": "The falls equate to roughly A$81,000 off the median dwelling value according to secondary reports. Unconfirmed against Cotality's report."
+        },
+        {
+          "title": "Home values down 8.5% from peak as sales slump",
+          "url": "https://mlq.ai/news/australian-home-values-fall-17-in-november-85-below-their-peak/",
+          "source": "MLQ.ai",
+          "summary": "About 113,600 homes sold in the three months to November, 28% fewer than a year earlier. No current auction clearance data was found."
+        }
+      ]
+    }
+  }
+}
