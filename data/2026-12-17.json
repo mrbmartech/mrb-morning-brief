@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-17",
+  "longDate": "Thursday 17 December 2026",
+  "clock": "12:21 pm AEDT",
+  "generatedAt": "2026-12-17T01:21:13.108Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — the ASX 200 dropped about 1.3% as bank shares slid, while Woolworths' cyber-attack outage and Albanese's G20 AI push dominate the national agenda.",
+  "highlights": [
+    {
+      "label": "ASX slides",
+      "text": "The ASX 200 closed about 1.3% lower at roughly 8,722 on Wednesday, with financials down close to 3% after Westpac's bad-debt warning."
+    },
+    {
+      "label": "Woolworths cyber crisis",
+      "text": "Woolworths' online shopping remained offline after successive cyber incidents, with the retailer warning of possible grocery shortages before Christmas."
+    },
+    {
+      "label": "Wall Street rebound",
+      "text": "US shares rebounded on Wednesday after Tuesday's rate-fear selloff, with tech and chipmakers leading; reported index figures vary between sources."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Take a three-minute breathing reset",
+        "body": "Before your next meeting or after a stressful email, sit back and breathe in gently through the nose for four seconds, then out slowly for six, for about three minutes. Longer exhales tend to help the body settle, making it easier to focus and respond calmly."
+      },
+      "quote": {
+        "text": "The secret of getting ahead is getting started.",
+        "author": "Mark Twain"
+      }
+    },
+    "martech": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Zeta Global buys Tealium in a customer-data shake-up",
+          "url": "https://www.cmswire.com/customer-data-platforms/zeta-global-to-acquire-cdp-provider-tealium-for-525-million/",
+          "source": "CMSWire",
+          "summary": "Zeta Global agreed to acquire CDP provider Tealium for $525 million upfront, with further payments tied to future performance. The deal pulls data collection and consent tooling into a marketing-cloud vendor, so Tealium customers should watch roadmap and pricing changes."
+        },
+        {
+          "title": "Zeta completes Tealium acquisition on 8 December",
+          "url": "https://martechedge.com/news/zeta-global-completes-tealium-acquisition-expanding-its-enterprise-data-and-ai-infrastructure",
+          "source": "MarTech Edge",
+          "summary": "Zeta says the deal has closed and Tealium will be combined with its business intelligence unit under a new Zeta Intelligent Infrastructure group, with existing Tealium products continuing. Marketers using Tealium should expect integration announcements over coming months."
+        },
+        {
+          "title": "Daily roundup: Salesforce–OpenAI ad signals and AI-visibility tools",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-9-2026/",
+          "source": "Agile Brand Guide",
+          "summary": "The roundup covers recent launches including Salesforce's ChatGPT tie-up for sending conversion signals to OpenAI's ads platform and tools that track brand mentions in AI answers. It is a newsletter summary, so details should be checked against vendor announcements."
+        },
+        {
+          "title": "New privacy-focused Gmail app for iPhone and iPad launches in beta",
+          "url": "https://9to5mac.com/2026/12/10/a-new-gmail-app-for-iphone-and-ipad-wants-to-calm-your-inbox",
+          "source": "9to5Mac",
+          "summary": "A third-party Gmail client entered public beta with a privacy focus and one-tap unsubscribe. Easier unsubscribing and inbox filtering can further depress engagement metrics for marketing email. Story is about a week old."
+        },
+        {
+          "title": "Deliverability roundup: enforcement of bulk sender rules tightens",
+          "url": "https://unspam.email/articles/email-deliverability-trends",
+          "source": "Unspam",
+          "summary": "This vendor overview says major inbox providers are now rejecting non-compliant bulk mail outright and that Apple's privacy features keep open rates unreliable. Vendor content with inconsistent dates, so verify against provider documentation."
+        }
+      ]
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce in Claude now generally available",
+          "url": "https://salesforce.com/news/stories/salesforce-in-claude-ga-announcement/?bc=DB",
+          "source": "Salesforce Newsroom",
+          "summary": "Salesforce in Claude has reached general availability for marketing, revenue and commerce teams on Claude Team and Enterprise plans. It lets staff work with Salesforce data from inside the assistant."
+        },
+        {
+          "title": "Google Cloud and Salesforce launch Geminiforce",
+          "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+          "source": "Salesforce Newsroom",
+          "summary": "Geminiforce connects Salesforce, Slack and Tableau with Google's Gemini so sellers can prepare, pitch and follow up without switching apps, with a beta plugin available now. It continues Salesforce's push to sit inside rival AI assistants."
+        },
+        {
+          "title": "Salesforce shares fall 3.76% to $155.04",
+          "url": "https://news.jkn.co.kr/editions/english/post/1171592",
+          "source": "JKN News",
+          "summary": "Shares reportedly closed lower on 16 December amid pressure across enterprise software and concerns about IT budgets. Single-source report; not independently confirmed."
+        },
+        {
+          "title": "Salesforce reports third-quarter results and OpenAI partnership",
+          "url": "https://www.salesforce.com/news/",
+          "source": "Salesforce Newsroom",
+          "summary": "The newsroom lists record third-quarter results from 2 December and the ChatGPTforce launch with OpenAI. This is the newsroom listing page, not a single article, and the stories are about two weeks old."
+        },
+        {
+          "title": "Salesforce investor news: latest announcements",
+          "url": "https://investor.salesforce.com/news/default.aspx",
+          "source": "Salesforce Investor Relations",
+          "summary": "The investor page lists the company's latest releases, including the OpenAI and Google partnerships. Check it for earnings detail and guidance."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "unknown",
+      "statusNote": "Live Salesforce Trust status could not be checked; the most recent incidents found were on 4 to 7 December, outside the 48-hour window, and no planned maintenance was found.",
+      "items": [
+        {
+          "title": "Salesforce incident on 7 December: login and logout delays",
+          "url": "https://uptimerobot.com/is-it-down/salesforce/2026-12-07/",
+          "source": "UptimeRobot",
+          "summary": "A roughly 45-minute disruption was logged across several instances, including delays logging out of the Lightning console. Older than 48 hours; check Salesforce Trust for current status."
+        },
+        {
+          "title": "Salesforce disruption on 6 December lasted about six hours",
+          "url": "https://uptimerobot.com/is-it-down/salesforce/2026-12-06/",
+          "source": "UptimeRobot",
+          "summary": "A third-party monitor reported a multi-hour disruption affecting users on an infrastructure fault, since resolved. Older than 48 hours and not confirmed against Salesforce's own status page."
+        }
+      ]
+    },
+    "australia": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Woolworths online services remain offline after cyber incidents",
+          "url": "https://www.sbs.com.au/news/article/woolworths-warns-grocery-shortages-cyber-attack-disrupts-services/3hmma05a1",
+          "source": "SBS News",
+          "summary": "Woolworths took its website, app and delivery services offline after a further cyber incident following an earlier breach affecting customer data, and warned of possible shortages. Stores remain open and a criminal investigation is under way. Coverage is from the past week or so; current status not confirmed."
+        },
+        {
+          "title": "Albanese welcomes Trump's openness to AI guardrails at G20",
+          "url": "https://www.abc.net.au/news/2026-12-16/ai-guardrails-trump-xi-albanese-g20/107504860",
+          "source": "ABC News",
+          "summary": "The prime minister called it a positive step after Donald Trump said he was open to guardrails on artificial intelligence. It shapes Australia's approach to AI regulation and trade diplomacy."
+        },
+        {
+          "title": "Federal politics live: Albanese says the world cannot switch off AI",
+          "url": "https://www.abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198",
+          "source": "ABC News",
+          "summary": "Albanese told the G20 that AI risks must be managed rather than avoided, with a virtual national cabinet on cyber security and AI planned for next week. The cyber wave is pressuring governments and big retailers."
+        },
+        {
+          "title": "Anti-corruption watchdog finds former senior public servant engaged in serious corrupt conduct",
+          "url": "https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226",
+          "source": "ABC News",
+          "summary": "A corruption watchdog finding about a former senior public servant featured in federal politics coverage, alongside Albanese's meeting with AI company chiefs. Story is from 14 December."
+        },
+        {
+          "title": "RBA holds cash rate at 4.85% after five rises this year",
+          "url": "https://www.domain.com.au/news/there-was-no-risk-of-a-december-rate-hike-but-the-rba-has-a-warning-for-millions-1591200/",
+          "source": "Domain",
+          "summary": "The RBA left the cash rate unchanged on 8 December, giving mortgage holders a breather, though economists warn another rise is possible in 2027. Older than 48 hours but central to the economic outlook."
+        }
+      ]
+    },
+    "india": {
+      "ok": true,
+      "items": [
+        {
+          "title": "President gives assent to delimitation and women's reservation laws",
+          "url": "https://www.businesstoday.in/india/story/delimitation-bill-2026-president-droupadi-murmu-gives-assent-to-amendment-linked-to-womens-reservation-572864-2026-12-12",
+          "source": "Business Today",
+          "summary": "President Droupadi Murmu approved the constitutional amendment linked to delimitation and one-third reservation for women in the Lok Sabha and state assemblies. It reshapes India's electoral map, with delimitation expected to start in 2027. Dated 12 December."
+        },
+        {
+          "title": "What the new delimitation and women's reservation laws mean",
+          "url": "https://ddnews.gov.in/en/delimitation-and-womens-reservation-what-the-new-laws-mean-for-indias-electoral-system/",
+          "source": "DD News",
+          "summary": "An explainer sets out the new Acts, noting women's reservation takes effect after the first delimitation exercise. Sources differ on the amendment's numbering."
+        },
+        {
+          "title": "Parliament's winter session set for 21 to 30 December",
+          "url": "https://www.deccanchronicle.com/nation/current-affairs/parliament-winter-session-from-dec-21-to-dec-30-2011008",
+          "source": "Deccan Chronicle",
+          "summary": "Both Houses will sit from 21 to 30 December, with government business including supplementary demands for grants. Report is about 11 to 12 days old."
+        },
+        {
+          "title": "Congress objects to short winter session",
+          "url": "https://www.thestatesman.com/india/parliament-winter-session-2026-december-21-30-dates-congress-objections-explained-1503670946.html",
+          "source": "The Statesman",
+          "summary": "Congress's KC Venugopal questioned the limited debate time, with only about seven working days after the holiday break. Sitting-day counts differ between sources."
+        }
+      ]
+    },
+    "andhra": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Naidu holds collectors' conference in Amaravati",
+          "url": "https://www.etvbharat.com/te/state/live-blog--15th-december-2026-ap-live-news-updates-news-today-telugu-breaking-news-aps26121500653",
+          "source": "ETV Bharat (Telugu)",
+          "summary": "The chief minister's conference with district collectors wrapped up on 15 December in a live blog that also flagged a CBI case involving Visakhapatnam ED officials. Live blog; details not independently confirmed."
+        },
+        {
+          "title": "Two-day collectors' conference scheduled for 15 and 16 December",
+          "url": "https://telugu.newsmeter.in/andhra-pradesh/ap-collectors-conference-dec-15-16-cm-chandrababu-orders-ministers-781035",
+          "source": "Newsmeter (Telugu)",
+          "summary": "Naidu told ministers to attend and bring full data to the state-level conference in Amaravati. It sets the administrative agenda for the district machinery."
+        },
+        {
+          "title": "Amaravati to be developed as a deep-tech capital, says Naidu",
+          "url": "https://telanganatoday.com/amaravati-will-be-developed-as-deep-tech-capital-says-chandrababu-naidu",
+          "source": "Telangana Today",
+          "summary": "Naidu outlined a deep-tech vision for the capital. Page is dated 15 December but the article's own publication date is unclear."
+        },
+        {
+          "title": "Cabinet clears 57 sq km Bay Tech City near Visakhapatnam",
+          "url": "https://english.dainikjagranmpcg.com/politics/andhra-pradesh-cabinet-clears-57-sq-km-bay-tech-city-project-in/article-50800",
+          "source": "Dainik Jagran",
+          "summary": "The cabinet approved 22 proposals including the coastal Bay Tech City project. Meeting appears to be around 10 to 11 December, so older than 48 hours."
+        },
+        {
+          "title": "Cabinet agenda: MSME ordinance, advocates' protection law",
+          "url": "https://www.thehansindia.com/andhra-pradesh/ap-cabinet-to-meet-today-to-discuss-major-investment-proposals-1140727",
+          "source": "The Hans India",
+          "summary": "The agenda included a Right to Business MSME ordinance, an advocates' protection Act and raising the judicial retirement age to 62. Dated about a week ago."
+        }
+      ]
+    },
+    "usstocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "S&P 500 (approx., 16 Dec)",
+          "value": "about 6,974",
+          "change": "+1.17%"
+        },
+        {
+          "label": "Nasdaq Composite (reported)",
+          "value": "n/a",
+          "change": "+1.5%"
+        },
+        {
+          "label": "Dow Jones (reported)",
+          "value": "n/a",
+          "change": "+0.4%"
+        }
+      ],
+      "items": [
+        {
+          "title": "S&P 500 climbs as chipmakers lead broad rally",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16",
+          "source": "CEO Economy",
+          "summary": "The S&P 500 rose about 1.2% on Wednesday, with semiconductors surging. Index levels and the Dow's gain vary between sources, so treat figures as preliminary."
+        },
+        {
+          "title": "Nasdaq jumps 1.5% as Micron and Apple news sparks tech rebound",
+          "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/",
+          "source": "Eurasia Business News",
+          "summary": "Tech shares rebounded as investors bought back AI-linked stocks. Single-source report; not independently confirmed."
+        },
+        {
+          "title": "Stocks bounce back and dollar surges",
+          "url": "https://whbl.com/2026/12/16/trading-day-stocks-bounce-back-dollar-surges/",
+          "source": "WHBL (Reuters)",
+          "summary": "Markets recovered after Tuesday's sell-off while the US dollar strengthened. Rate expectations remain the key driver."
+        },
+        {
+          "title": "US stocks fell about 1.3% on Tuesday on rate fears",
+          "url": "https://www.riotimesonline.com/global-economy-briefing-december-16-2026",
+          "source": "Rio Times",
+          "summary": "Hot producer prices and Fed commentary lifted expectations of more rate rises after last week's 25 basis point hike. Figures come from one secondary source."
+        },
+        {
+          "title": "Stock market news for 16 December",
+          "url": "https://www.nasdaq.com/articles/stock-market-news-dec-16-2026",
+          "source": "Nasdaq (Zacks)",
+          "summary": "Previews the session after Tuesday's selloff. Watch for further Fed signals and inflation data."
+        }
+      ]
+    },
+    "austocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "ASX 200 (16 Dec close)",
+          "value": "8,721.8",
+          "change": "-1.32%"
+        },
+        {
+          "label": "AUD/USD",
+          "value": "not found",
+          "change": "n/a"
+        }
+      ],
+      "items": [
+        {
+          "title": "ASX 200 sheds 116 points as financials fall nearly 3%",
+          "url": "https://sharetrader.com.au/news/2026-12-16-asx-200-sheds-116-points-on-wednesday-as-financials-drop-nearly-3-per-cent",
+          "source": "Sharetrader",
+          "summary": "The index closed at 8,721.8, down from 8,838.3, led by bank stocks after Westpac's warning that bad-debt charges will rise. One data provider shows a different close, so figures are not fully confirmed."
+        },
+        {
+          "title": "Woolworths offline until 2027, AMP forecasts mild recession and four rate cuts",
+          "url": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176",
+          "source": "ABC News",
+          "summary": "ABC's markets live blog covers the sell-off and AMP's forecast of four RBA cuts next year, which is a forecast, not an RBA decision."
+        },
+        {
+          "title": "ASX 200 falls 1.2% as Viva Energy sinks 13%",
+          "url": "https://stocksdownunder.com/asx-200-morning-snapshot-16-december-2026/",
+          "source": "Stocks Down Under",
+          "summary": "US inflation fears weighed on every sector, with Viva Energy among the biggest fallers. This is a morning snapshot, not the close."
+        },
+        {
+          "title": "Five things to watch on the ASX 200 on Wednesday",
+          "url": "https://www.fool.com.au/2026/12/16/5-things-to-watch-on-the-asx-200-on-wednesday-16-december-2026/",
+          "source": "Motley Fool Australia",
+          "summary": "A pre-market guide to the session. Not a record of what happened."
+        }
+      ]
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Final clearance rate for week ending 6 December: capital cities 40.8%",
+          "url": "https://www.cotality.com/au/press-releases/final-clearance-rates-week-ending-6-december-2026",
+          "source": "Cotality",
+          "summary": "Auction success stayed below 50% for a 12th straight week, with Sydney at its lowest since April 2020 and Melbourne improving to 45.8%. Figures come via secondary reports; the preliminary result was higher."
+        },
+        {
+          "title": "Property market ends 2026 in quicksand",
+          "url": "https://www.macrobusiness.com.au/2026/12/property-market-ends-2026-in-quicksand/",
+          "source": "MacroBusiness",
+          "summary": "Cotality's daily index is reported to be down 11.1% across the five major capitals since early April. Commentary outlet; a rise in listings adds to the pressure."
+        },
+        {
+          "title": "RBA holds at 4.85% but warns of more risk ahead",
+          "url": "https://www.domain.com.au/news/there-was-no-risk-of-a-december-rate-hike-but-the-rba-has-a-warning-for-millions-1591200/",
+          "source": "Domain",
+          "summary": "The hold on 8 December followed five increases this year, and economists warn another rise is possible in 2027. This is the main driver of borrower stress."
+        },
+        {
+          "title": "Listings up 24% while unsold homes pile up",
+          "url": "https://propertyinvestmentprofessionals.com.au/market/week-of-december-6-2026",
+          "source": "Property Investment Professionals",
+          "summary": "The weekly market update shows listings sharply higher on a year ago. Trade publication; figures not independently confirmed."
+        },
+        {
+          "title": "Capital city auction clearances stay under 50% for a fourth week",
+          "url": "https://eliteagent.com/capital-city-auction-clearance-rates-stay-under-50/",
+          "source": "Elite Agent",
+          "summary": "Preliminary results flagged persistent weakness in auction demand. Older report than the final figures above."
+        }
+      ]
+    }
+  }
+}
