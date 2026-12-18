@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-19",
+  "longDate": "Saturday 19 December 2026",
+  "clock": "10:28 am AEDT",
+  "generatedAt": "2026-12-18T23:28:04.833Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — Australian auction clearance rates have stayed below 50% for twelve straight weeks, while search coverage of other news was limited today.",
+  "highlights": [
+    {
+      "label": "Property slump",
+      "text": "Capital-city auction clearance rates stayed under 50% for a twelfth week, with a final 40.8% for the week ending 6 December."
+    },
+    {
+      "label": "Salesforce earnings",
+      "text": "Salesforce's Q3 FY27 earnings call transcript is available, following results reported on 2 December."
+    },
+    {
+      "label": "Status unconfirmed",
+      "text": "No live Salesforce incident could be confirmed; the latest logged major incident was on 4 December."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Pack a ready-to-eat healthy snack",
+        "body": "Put a piece of fruit, a handful of nuts or some yoghurt in your bag before heading out. Having a good option on hand makes it easier to skip impulse snacks when energy dips mid-afternoon."
+      },
+      "quote": {
+        "text": "The groundwork for all happiness is good health.",
+        "author": "Leigh Hunt"
+      }
+    },
+    "martech": {
+      "ok": false,
+      "error": "Searches returned no dated martech news from the last 48 hours."
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce Q3 FY27 earnings call transcript published",
+          "url": "https://s205.q4cdn.com/626266368/files/content_files/Transcript-Salesforce-Inc-Q3-FY27-Earnings-Conference-Call.pdf",
+          "source": "Salesforce Investor Relations",
+          "summary": "Salesforce published the transcript of its third-quarter fiscal 2027 earnings call, dated 2 December 2026. Older than 48 hours, used because nothing newer was found."
+        },
+        {
+          "title": "Salesforce held investor webinar on customer success and monetisation",
+          "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Investor-Relations-Webinar/default.aspx",
+          "source": "Salesforce Investor Relations",
+          "summary": "Salesforce announced an investor relations webinar on customer success and monetisation for 7 December 2026. Older than 48 hours, used because nothing newer was found."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "unknown",
+      "statusNote": "No live incident could be confirmed; check status.salesforce.com for current AU instance status.",
+      "items": [
+        {
+          "title": "Major Salesforce incident logged on 4 December",
+          "url": "https://uptimerobot.com/is-it-down/salesforce/2026-12-04/",
+          "source": "UptimeRobot",
+          "summary": "UptimeRobot logged a major Salesforce incident affecting a list of instances on 4 December 2026. This is the most recent logged incident found, and it is outside the 48-hour window."
+        }
+      ]
+    },
+    "australia": {
+      "ok": false,
+      "error": "Searches returned no clearly dated Australian headlines for the last 48 hours."
+    },
+    "india": {
+      "ok": false,
+      "error": "Searches returned no clearly dated Indian headlines for the last 48 hours."
+    },
+    "andhra": {
+      "ok": false,
+      "error": "Searches returned no recent Andhra Pradesh stories with confirmable dates."
+    },
+    "usstocks": {
+      "ok": false,
+      "error": "No wrap for the latest US session was found in search results."
+    },
+    "austocks": {
+      "ok": false,
+      "error": "No wrap for the latest ASX session was found in search results."
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Capital-city auction clearance rate revised to 40.8% for week ending 6 December",
+          "url": "https://www.cotality.com/au/press-releases/final-clearance-rates-week-ending-6-december-2026",
+          "source": "Cotality",
+          "summary": "The final combined capital-city clearance rate was 40.8%, with Sydney at its lowest since mid-April 2020 and Melbourne at 45.8%. Older than 48 hours; the latest final figure found."
+        },
+        {
+          "title": "Clearance rates below 50% for twelve weeks running",
+          "url": "https://kalkine.com.au/news/real-estate/12-weeks-under-50-final-clearance-rate-revised-down-to-408-ahead-of-2008-auctions",
+          "source": "Kalkine",
+          "summary": "Auction success has stayed under 50% for a twelfth consecutive week, with about 2,008 homes scheduled for the week ending 13 December. Melbourne had 788 auctions scheduled, down 46.2% on a year earlier."
+        },
+        {
+          "title": "Property market ends 2026 in quicksand",
+          "url": "https://www.macrobusiness.com.au/2026/12/property-market-ends-2026-in-quicksand/",
+          "source": "MacroBusiness",
+          "summary": "MacroBusiness reported a preliminary combined clearance rate of 45.5% for the last major selling weekend of 2026. Preliminary figures have recently been revised lower on final results."
+        },
+        {
+          "title": "Capital city auction clearances stay under 50% for fourth week",
+          "url": "https://eliteagent.com/capital-city-auction-clearance-rates-stay-under-50/",
+          "source": "Elite Agent",
+          "summary": "Capital-city auction clearances remained below the 50% mark, a level often seen as a sign of weak seller conditions. The report is from an earlier week and is included for context."
+        },
+        {
+          "title": "Listings up 24% as unsold homes pile up",
+          "url": "https://propertyinvestmentprofessionals.com.au/market/week-of-december-6-2026",
+          "source": "Property Investment Professionals",
+          "summary": "Total listings were about 23.7% above a year earlier while new listings were up only 0.6%, per SQM Research data cited. That points to unsold stock accumulating."
+        }
+      ]
+    }
+  }
+}
