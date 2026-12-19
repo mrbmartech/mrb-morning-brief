@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-20",
+  "longDate": "Sunday 20 December 2026",
+  "clock": "9:52 am AEDT",
+  "generatedAt": "2026-12-19T22:52:38.319Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — Wall Street's AI-led surge lifted the ASX 0.7% on Friday, while Australia's antisemitism royal commission findings and the Coles cyber attack dominate local news.",
+  "highlights": [
+    {
+      "label": "Royal commission",
+      "text": "Antisemitism royal commission findings are driving a political row over gun buybacks and intelligence funding."
+    },
+    {
+      "label": "ASX rebound",
+      "text": "The ASX 200 rose 0.7% to 8,788 on Friday after a huge AI-driven rally on Wall Street."
+    },
+    {
+      "label": "Salesforce in Claude",
+      "text": "Salesforce's integration with Claude is now generally available, with more than 70 skills, according to Salesforce Ben."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Take a ten-minute walk before lunch",
+        "body": "A brisk ten-minute walk in the late morning breaks up long sitting spells and gets some daylight. Leave your phone in your pocket and aim for a pace where you can talk but not sing."
+      },
+      "quote": {
+        "text": "Small deeds done are better than great deeds planned.",
+        "author": "Peter Marshall"
+      }
+    },
+    "martech": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Yotpo breach hits major Australian retailers",
+          "url": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614",
+          "source": "ABC News",
+          "summary": "A data breach at review platform Yotpo has affected several large Australian retailers, including Kathmandu and Rip Curl. It is a reminder for marketers to audit the third-party tools that hold customer data."
+        },
+        {
+          "title": "Adobe adds an AI off switch",
+          "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
+          "source": "MarTech",
+          "summary": "MarTech's roundup notes that Adobe has added an option to turn AI features off, and suggests OpenAI and Anthropic should follow. The move reflects growing customer demand for control over AI in marketing tools."
+        },
+        {
+          "title": "HubSpot moves toward a self-updating CRM",
+          "url": "https://martech.org/hubspot-updates-the-self-updating-crm-takes-shape/",
+          "source": "MarTech",
+          "summary": "Recent HubSpot updates build on the self-updating CRM concept previewed at its Unbound event. It points to CRM records that maintain themselves with less manual data entry."
+        },
+        {
+          "title": "Forecasting AI agent costs becomes a budgeting task",
+          "url": "https://martech.org/ai-agent-costs-depend-on-the-work-they-do-and-the-way-they-do-it/",
+          "source": "MarTech",
+          "summary": "A MarTech piece offers a framework for forecasting and governing AI agent spend as compute costs grow. Teams deploying agents in marketing stacks will need cost controls from the start."
+        },
+        {
+          "title": "Zoho to cap unauthenticated senders at 5,000 emails a day",
+          "url": "https://www.sequenzy.com/api/email-examples/ezgi44cl6il64y42xb4avcuq/html",
+          "source": "Sequenzy",
+          "summary": "A newsletter dated 5 December reports that Zoho Marketing Automation will send only to the first 5,000 contacts from unauthenticated custom domains from 14 December. Not independently confirmed against Zoho's own announcement; senders should check their authentication."
+        }
+      ]
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce in Claude goes generally available",
+          "url": "https://www.salesforceben.com/salesforce-in-claude-boasts-over-70-skills-as-it-goes-ga/",
+          "source": "Salesforce Ben",
+          "summary": "Salesforce's integration with Claude is now generally available, with more than 70 skills. It lets customers use Salesforce data and actions from within Claude."
+        },
+        {
+          "title": "Salesforce Authenticator to be retired in 2027",
+          "url": "https://www.salesforceben.com/salesforce-to-retire-salesforce-authenticator-in-2027/",
+          "source": "Salesforce Ben",
+          "summary": "Salesforce plans to discontinue its Authenticator app next year. Admins will need to move users to another multi-factor authentication method."
+        },
+        {
+          "title": "Salesforce reports third-quarter FY27 results",
+          "url": "https://www.salesforce.com/news/press-releases/2026/12/03/fy27-q3-earnings",
+          "source": "Salesforce",
+          "summary": "Salesforce published results for the quarter ended 31 October 2026, describing AI adoption as growing. The release is older than 48 hours but remains the latest earnings update."
+        },
+        {
+          "title": "Developers reportedly favouring Claude Code over Copilot",
+          "url": "https://www.salesforceben.com/claude-code-over-copilot-the-salesforce-developers-new-preferred-tool/",
+          "source": "Salesforce Ben",
+          "summary": "Salesforce Ben argues that Salesforce developers are increasingly choosing Claude Code over Copilot. It signals a shift in the tooling used to build on the platform."
+        },
+        {
+          "title": "Spring '27 release reading list",
+          "url": "https://www.salesforceben.com/top-8-sf-ben-expert-author-articles-to-read-before-spring-27/",
+          "source": "Salesforce Ben",
+          "summary": "Salesforce Ben has compiled expert articles to read ahead of the Spring '27 release. It is a useful starting point for planning upgrades."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "unknown",
+      "statusNote": "Salesforce's official status page could not be checked; third-party trackers show no confirmed major incident in the last 48 hours and no planned maintenance was found.",
+      "items": [
+        {
+          "title": "Six-hour IA6 infrastructure disruption on 6 December",
+          "url": "https://uptimerobot.com/is-it-down/salesforce/2026-12-06/",
+          "source": "UptimeRobot",
+          "summary": "A tracker records a disruption of just over six hours affecting instances in the IA6 data centre, linked to unresponsive name lookup servers. It is outside the 48-hour window and was resolved."
+        },
+        {
+          "title": "Brief Data Cloud disruption on 4 December",
+          "url": "https://uptimerobot.com/is-it-down/salesforce/2026-12-04/",
+          "source": "UptimeRobot",
+          "summary": "A short Data Cloud feature disruption of about seven minutes hit nine US instances. No APAC or AU impact was identified, and no cause was published."
+        }
+      ]
+    },
+    "australia": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Royal commission findings spark gun-control and funding row",
+          "url": "https://www.abc.net.au/news/2026-12-19/royal-commission-vindicates-albanese-gun-buyback-push/107517144",
+          "source": "ABC News",
+          "summary": "Debate over gun control continues even though the antisemitism royal commission backed the Prime Minister's gun buyback push. Albanese has also defended intelligence funding while the Coalition questions the Bondi findings."
+        },
+        {
+          "title": "Coles hit harder by AI-assisted cyber attack than reported",
+          "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+          "source": "ABC News",
+          "summary": "The fallout from what is described as Australia's first known AI-assisted hack appears larger than first disclosed. It has added to pressure on retailers and prompted advice to buy only what you need."
+        },
+        {
+          "title": "Onshore fuel stock requirements to be lifted next year",
+          "url": "https://www.abc.net.au/news/2026-12-19/fuel-secure-christmas-mso-lift-july/107519866",
+          "source": "ABC News",
+          "summary": "Onshore fuel requirements are set to be lifted from next year. The change affects fuel supply planning for the sector."
+        },
+        {
+          "title": "William Tyrrell inquest findings expected this week",
+          "url": "https://www.abc.net.au/news/2026-12-20/coronial-inquest-william-tyrrell-disappearance-findings-expected/107477968",
+          "source": "ABC News",
+          "summary": "Coronial findings are due this week in the long-running case of the boy who disappeared in 2014. The case has reached a defining moment after 12 years."
+        },
+        {
+          "title": "Over $500m spent on Naoero detention programs in a year",
+          "url": "https://www.abc.net.au/news/2026-12-20/naoero-offshore-detention-payments/107517892",
+          "source": "ABC News",
+          "summary": "New documents show Australia spent more than half a billion dollars on offshore detention programs with Naoero over 12 months. The figures are likely to draw scrutiny of the program's cost."
+        }
+      ]
+    },
+    "india": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Parliament's short winter session starts 21 December",
+          "url": "https://www.deccanherald.com/india/parliament-winter-session-from-december-21-to-30-4242330",
+          "source": "Deccan Herald",
+          "summary": "The winter session of the 18th Lok Sabha runs from 21 to 30 December. It was reportedly called mainly to pass supplementary demands for grants."
+        },
+        {
+          "title": "Sensex and Nifty end Thursday almost flat",
+          "url": "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17",
+          "source": "Business Today",
+          "summary": "The Sensex rose 49 points to 83,586.55 and the Nifty 50 slipped 6 points to 25,660.25 on 17 December. IT shares were among the top losers; Friday's close was not found."
+        },
+        {
+          "title": "Markets flatline on crude and Fed signals",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-17-2026-nifty-sensex-flatline-on-crude-fed",
+          "source": "HDFC Sky",
+          "summary": "Indian benchmarks traded flat on 17 December as investors weighed crude oil prices and the US Federal Reserve. Global cues continue to steer local sentiment."
+        },
+        {
+          "title": "Maharashtra drought declared across 74% of the state",
+          "url": "https://business-standard.com/topic/centre/page-2",
+          "source": "Business Standard",
+          "summary": "A page dated 6 December reports drought in 74 per cent of Maharashtra, with Union minister Chouhan in touch with the state. Older than 48 hours; no newer update was found."
+        },
+        {
+          "title": "Voter roll revision protests (older story)",
+          "url": "https://online92.thedailystar.net/news/world/india?page=28",
+          "source": "The Daily Star",
+          "summary": "Protests and detentions over the voter roll revision and calls for the election chief's resignation were reported in the autumn. Older than 48 hours; included because no fresher national policy item could be verified."
+        }
+      ]
+    },
+    "andhra": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Narayana announces ₹50,000 crore for municipal infrastructure",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/narayana-announces-50000-crore-for-infrastructure-in-ap-municipalities-2015664",
+          "source": "Deccan Chronicle",
+          "summary": "Rajamahendravaram is to receive ₹918 crore to finish Pushkaralu works by March 2027. The wider ₹50,000 crore plan targets infrastructure across the state's municipalities."
+        },
+        {
+          "title": "Naidu plans net-zero model villages in every district",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-to-develop-one-village-in-each-ap-district-as-net-zero-model-2015663",
+          "source": "Deccan Chronicle",
+          "summary": "The Chief Minister plans one net-zero village in each district. He also said the Deepam-2 LPG subsidy will go to women's bank accounts."
+        },
+        {
+          "title": "Experts flag Polavaram dam safety gaps",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/experts-flag-gaps-in-polavaram-dam-safety-monitoring-and-construction-2015661",
+          "source": "Deccan Chronicle",
+          "summary": "An expert panel recommends a detailed first-filling plan, stronger seepage monitoring and better quality control. The findings bear on safety for a flagship irrigation project."
+        },
+        {
+          "title": "State prepares for El Nino with focus on Rayalaseema",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-planning-on-war-footing-to-deal-with-el-nino-with-focus-on-rayalaseema-2015658",
+          "source": "Deccan Chronicle",
+          "summary": "Officials are being told to map cultivated areas, as Rayalaseema's horticulture crops are the most vulnerable. Early planning aims to limit farm losses."
+        },
+        {
+          "title": "Maryland Lt Governor meets Naidu on tech and academic ties",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/maryland-lt-gov-meets-cm-naidu-pitches-tech-and-academic-ties-2015624",
+          "source": "Deccan Chronicle",
+          "summary": "A visiting delegation proposed several ways to deepen technology and academic links with Andhra Pradesh. It adds to the state's push for overseas investment and partnerships."
+        }
+      ]
+    },
+    "usstocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "S&P 500 (Thu 17 Dec)",
+          "value": "7,196.60",
+          "change": "+3.20%"
+        },
+        {
+          "label": "Nasdaq Composite (Thu 17 Dec)",
+          "value": "24,420.18",
+          "change": "+4.10%"
+        },
+        {
+          "label": "Dow Jones (Thu 17 Dec)",
+          "value": "48,973.79",
+          "change": "+2.20%"
+        }
+      ],
+      "items": [
+        {
+          "title": "Chip stocks drive best day in over three weeks",
+          "url": "https://finviz.com/news/435049/stocks-notch-best-day-in-3-weeks-as-chips-rally",
+          "source": "Finviz",
+          "summary": "Wall Street rallied on 17 December as AI and chip shares surged, with Nvidia the biggest contributor to the S&P 500's gain. Friday's 18 December close could not be found, so the snapshot shows Thursday's session."
+        },
+        {
+          "title": "S&P 500 posts second-best day of the year",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12172026-nid17122026/",
+          "source": "La Nación (AP)",
+          "summary": "The index's 3.2% jump left it within 8% of its record high, with Micron rising ahead of earnings. The Russell 2000 added 2.3% to 2,667.86."
+        },
+        {
+          "title": "Dow had erased all of its 2026 gains earlier in the week",
+          "url": "https://adn.com/business-economy/2026/12/16/wall-street-wobbles-in-mixed-trading-a-day-after-the-dow-lost-all-of-its-gain-for-2026",
+          "source": "Anchorage Daily News (AP)",
+          "summary": "Wall Street wobbled on 16 December a day after the Dow lost all of its 2026 gain. It shows how sharp the swing was before Thursday's rebound."
+        },
+        {
+          "title": "Oracle jumps but US stocks close lower on energy",
+          "url": "https://www.newstribune.com/news/2026/dec/16/oracle-jumps-but-us-stocks-close-down-as-energy/",
+          "source": "Jefferson City News Tribune (AP)",
+          "summary": "Oracle rose while the broader market slipped on 16 December, weighed down by energy stocks. Oil moves continue to influence sentiment."
+        }
+      ]
+    },
+    "austocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "ASX 200 (Fri 18 Dec)",
+          "value": "8,788",
+          "change": "+0.70%"
+        },
+        {
+          "label": "AUD/USD",
+          "value": "64.65 US cents",
+          "change": "+0.30%"
+        }
+      ],
+      "items": [
+        {
+          "title": "ASX rebounds as US tech surge lifts local market",
+          "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
+          "source": "ABC News",
+          "summary": "The ASX 200 rose 0.7% on Friday, led by technology up 1.8%, with Pro Medicus up 10.2%. Consumer staples and telecommunications were the only sectors to fall."
+        },
+        {
+          "title": "Coles urges shoppers to buy early as Woolworths online stays down",
+          "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+          "source": "ABC News",
+          "summary": "Woolworths is down about 15% in December with online shopping still offline after a cyber attack, while Coles was up 4.7% for the week by midday. The cyber fallout is moving supermarket share prices."
+        },
+        {
+          "title": "Jobs market remains tough despite lower unemployment",
+          "url": "https://www.abc.net.au/news/2026-12-18/unemployed-australians-jobless-stories/107498232",
+          "source": "ABC News",
+          "summary": "November's unemployment rate eased from a five-year high, but jobseekers describe a demoralising market. Consumer sentiment also lifted in December from four-year lows."
+        },
+        {
+          "title": "ASX 200 weekly wrap shows heavy losses earlier in December",
+          "url": "https://smallcaps.com.au/article/asx-weekly-wrap-11-december-2026",
+          "source": "Smallcaps",
+          "summary": "The ASX 200 fell 3.13% in the week to 11 December, closing at 8,874.8. That is older than 48 hours; no ASX 200 futures figure was found."
+        }
+      ]
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Capital city clearance rate rises to 40.8% but stays weak",
+          "url": "https://www.cotality.com/au/press-releases/final-clearance-rates-week-ending-6-december-2026",
+          "source": "Cotality",
+          "summary": "The final combined capital city rate for the week to 6 December was 40.8%, the 12th straight week under 50%. Melbourne improved to 45.8% while Brisbane was weakest at 24.6%; the 13 December result was not found."
+        },
+        {
+          "title": "Twelve weeks under 50% as final rate revised down",
+          "url": "https://kalkine.com.au/news/real-estate/12-weeks-under-50-final-clearance-rate-revised-down-to-408-ahead-of-2008-auctions",
+          "source": "Kalkine",
+          "summary": "The preliminary rate of 44.4% was revised down 3.6 points to the final figure. The gap shows why preliminary clearance numbers should be treated cautiously."
+        },
+        {
+          "title": "Most suburbs affected by housing price falls",
+          "url": "https://www.abc.net.au/listen/programs/am/most-suburbs-affected-by-housing-price-falls/107100970",
+          "source": "ABC News",
+          "summary": "An ABC AM report examines how falling home values are hitting most suburbs. The page is undated and may be older than 48 hours."
+        },
+        {
+          "title": "Auctions slump to fresh low as buyers walk away",
+          "url": "https://www.canberratimes.com.au/story/9391736/auctions-slump-to-fresh-low-as-home-buyers-walk-away/",
+          "source": "The Canberra Times",
+          "summary": "A preliminary combined capital rate of 44% was reported as the lowest since April 2020, with Cotality data showing national values down 6.7% from the March peak. The story is older than 48 hours and the date is not confirmed."
+        },
+        {
+          "title": "Clearance rate at 41.3% as auction volumes lift in November",
+          "url": "https://www.cotality.com/au/press-releases/final-clearance-rates-week-ending-15-november-2026",
+          "source": "Cotality",
+          "summary": "The national clearance rate for the week to 15 November was 41.3%, with auction volumes at their highest since June. It is older than 48 hours but gives context for the weak spring market."
+        }
+      ]
+    }
+  }
+}
