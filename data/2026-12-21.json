@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-21",
+  "longDate": "Monday 21 December 2026",
+  "clock": "10:14 am AEDT",
+  "generatedAt": "2026-12-20T23:14:51.767Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — Wall Street closed the week with a third straight rally while Australian home values keep sliding and auction clearance rates stay weak.",
+  "highlights": [
+    {
+      "label": "Wall Street rally",
+      "text": "The S&P 500 gained 1.46% on Friday, its third straight rise, with the Nasdaq up 1.92% on quarterly options expiry."
+    },
+    {
+      "label": "Property slump",
+      "text": "Cotality data shows Australian home values down about 8% over the year, with capital city auction clearance rates under 50% for 12 weeks."
+    },
+    {
+      "label": "Salesforce AI deals",
+      "text": "Salesforce expanded its AI partnerships in December, with Geminiforce launched with Google Cloud and Salesforce in Claude now generally available."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Add a pre-bed light stretch",
+        "body": "Spend five minutes before bed doing slow, gentle stretches for the hips, back and shoulders. It helps release the tension built up from sitting and gives the evening a calm, consistent cue that it is time to wind down."
+      },
+      "quote": {
+        "text": "You don't have to be great to start, but you have to start to be great.",
+        "author": "Zig Ziglar"
+      }
+    },
+    "martech": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Zeta Global to buy Tealium for US$525 million",
+          "url": "https://solutionsreview.com/crm/2026/12/18/top-martech-news-from-the-week-of-december-18th/",
+          "source": "Solutions Review",
+          "summary": "Zeta Global announced on 2 December that it will acquire the customer data platform Tealium for US$525 million upfront, and a 15 December announcement added Tealium to its Palantir partnership. The deal consolidates the CDP market and matters to marketers who rely on Tealium for data collection."
+        },
+        {
+          "title": "Salesforce and OpenAI link Marketing Cloud to ChatGPT ads",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-3-2026/",
+          "source": "Agile Brand Guide",
+          "summary": "Salesforce and OpenAI launched the ChatGPTforce integration on 2 December, letting Marketing Cloud and Data 360 customers send online and offline conversion signals to OpenAI's ads platform. It gives advertisers a way to measure results from ads in AI chat. Reported via a digest, so check the original release."
+        },
+        {
+          "title": "Gartner: only 30% of CMOs see expected AI returns",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-16-2026/",
+          "source": "Agile Brand Guide",
+          "summary": "A Gartner survey released on 15 December found just 30% of CMOs are seeing the returns they expected from AI investments. It points to growing pressure to prove value from AI spending in marketing budgets."
+        },
+        {
+          "title": "TapClicks launches tracking of brand mentions in AI answers",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-3-2026/",
+          "source": "Agile Brand Guide",
+          "summary": "Marketing reporting platform TapClicks launched AEO/GEO tools on 3 December to track how often AI platforms mention a brand. It reflects the shift towards measuring visibility in AI-generated answers rather than only search rankings."
+        },
+        {
+          "title": "Press release structure linked to more AI citations",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-9-2026/",
+          "source": "Agile Brand Guide",
+          "summary": "Notified reported on 8 December, after analysing 25,000 releases, that those with descriptive headings and links to the company's own site earned more AI citations. It gives communications teams a practical way to improve visibility in AI search. Vendor research, not independently verified."
+        }
+      ]
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Salesforce in Claude now generally available",
+          "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+          "source": "Salesforce Newsroom",
+          "summary": "Salesforce in Claude is now generally available for marketing, revenue and commerce teams, covering Claude Team and Enterprise plans. It extends Salesforce data and workflows into a third-party AI assistant."
+        },
+        {
+          "title": "Google Cloud and Salesforce launch Geminiforce",
+          "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+          "source": "Salesforce Newsroom",
+          "summary": "Geminiforce lets sellers prepare, pitch and follow up inside Google's Gemini without switching apps, connecting Salesforce, Slack and Tableau. Salesforce in Gemini is reported as being in beta."
+        },
+        {
+          "title": "Salesforce reports record third-quarter results",
+          "url": "https://investor.salesforce.com/news/default.aspx",
+          "source": "Salesforce Investor Relations",
+          "summary": "Salesforce reported record third-quarter fiscal 2027 results on 2 December. Its investor news page also lists the ChatGPTforce partnership with OpenAI."
+        },
+        {
+          "title": "Analysts cut Salesforce price targets",
+          "url": "https://www.cnbc.com/quotes/CRM",
+          "source": "CNBC",
+          "summary": "Morgan Stanley cut its target to US$185 from US$235 on 17 December, and Wells Fargo cut to US$170 from US$200 on 18 December. It signals investor caution about the software sector despite the record results."
+        },
+        {
+          "title": "Missionforce Foundry launched for government",
+          "url": "https://investor.salesforce.com/news/default.aspx",
+          "source": "Salesforce Investor Relations",
+          "summary": "Salesforce launched Missionforce Foundry on 1 December for government and regulated industries. It targets public sector agencies adopting AI agents under stricter compliance needs."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "unknown",
+      "statusNote": "No confirmed live incident was found; third-party trackers show minor December disruptions and Salesforce Trust (status.salesforce.com) should be checked directly.",
+      "items": [
+        {
+          "title": "Six-hour disruption reported on IA6 instances on 6 December",
+          "url": "https://uptimerobot.com/is-it-down/salesforce/2026-12-06/",
+          "source": "UptimeRobot",
+          "summary": "UptimeRobot logged a disruption of about six hours affecting instances in the IA6 data centre, with possible login problems. The incident is listed as resolved, and no AU or APAC impact was identified."
+        },
+        {
+          "title": "Feature degradation logged on 16 December",
+          "url": "https://isdown.app/status/salesforce/incidents/712875-feature-degradation",
+          "source": "IsDown",
+          "summary": "IsDown lists a feature degradation incident around 16 December, with few details in the search results. No planned maintenance for the next seven days was found."
+        }
+      ]
+    },
+    "australia": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Albanese says the world cannot switch off AI at G20",
+          "url": "https://www.abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198",
+          "source": "ABC News",
+          "summary": "At the G20 the prime minister said stopping AI is not practical and risks must be managed, and that the Australia–EFTA free trade agreement signing is timed for early next year. Reports also said he would discuss cyberattacks with AI company leaders."
+        },
+        {
+          "title": "Royal Commission on Antisemitism final report released",
+          "url": "https://www.pm.gov.au/media/press-conference-parliament-house-canberra-18-december-2026",
+          "source": "Prime Minister of Australia",
+          "summary": "The Royal Commission on Antisemitism and Social Cohesion released its final report on 18 December, and the Premier of Victoria also issued a statement. The government's response will shape national policy on social cohesion."
+        },
+        {
+          "title": "PM criticised for missing Bondi commemorations",
+          "url": "https://thenightly.com.au/politics/australia/australian-politics-live-updates-albo-would-lose-election-if-held-today-c-23294019",
+          "source": "The Nightly",
+          "summary": "Opposition frontbencher Dan Tehan criticised Anthony Albanese for missing the one-year Bondi commemorations while at the G20. A separate poll cited in the coverage suggests Labor would lose an election held today. Older than 24 hours."
+        },
+        {
+          "title": "Two killed in Western Highway crash near Stawell",
+          "url": "https://www.abc.net.au/news/2026-12-19/fatal-crash-western-highway-near-stawell/107519796",
+          "source": "ABC News",
+          "summary": "Two people died and another was hospitalised after a head-on collision involving a caravan near Deep Lead, north-west of Stawell, on Saturday morning. The matter will be referred to the coroner."
+        },
+        {
+          "title": "Shares and the Aussie dollar recover as US markets surge",
+          "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
+          "source": "ABC News",
+          "summary": "ABC's markets blog on 18 December covered US markets soaring, the Australian dollar recovering and Coles telling shoppers to shop early for Christmas. It sets the tone for the final trading week before the holidays."
+        }
+      ]
+    },
+    "india": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Lok Sabha passes bill to expand Parliament and reserve women's seats",
+          "url": "https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women",
+          "source": "Al Jazeera",
+          "summary": "The Modi government advanced a constitutional amendment to enlarge Parliament, redraw constituencies and reserve a third of seats for women. Opposition parties warn the redrawing could favour the BJP. Older than 48 hours; no newer coverage found."
+        },
+        {
+          "title": "Lower house approves amendment with two-thirds majority",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/india-s-lower-house-approves-proposal-to-expand-parliament",
+          "source": "Bloomberg",
+          "summary": "Bloomberg reported the Constitution (132nd Amendment) Bill passed with 363 votes for and 166 against. Upper house status was not confirmed in the results found."
+        },
+        {
+          "title": "Analysis: Modi tightens grip with Parliament overhaul",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/resurgent-modi-tightens-grip-on-power-with-parliament-overhaul",
+          "source": "Bloomberg",
+          "summary": "Bloomberg's analysis describes the overhaul as a major political win for Modi. It shows how the change could reshape India's electoral politics."
+        },
+        {
+          "title": "RBI raises repo rate by 50 basis points to 6%",
+          "url": "https://ddnews.gov.in/en/sensex-rebounds-430-points-nifty-tops-25650-as-rbis-rate-hike-boosts-sentiment/",
+          "source": "DD News",
+          "summary": "The RBI raised its benchmark repo rate by 50 basis points to 6% on 4 December, more than the 25 points markets expected, keeping a calibrated tightening stance. Borrowing costs rise across the economy as a result."
+        },
+        {
+          "title": "Sensex and Nifty close higher after the rate decision",
+          "url": "https://www.etvbharat.com/en/business/stock-market-on-december-4-2026-bse-sensex-nifty-rbi-repo-rate-fii-buying-enn26120401032",
+          "source": "ETV Bharat",
+          "summary": "The Sensex closed 429.57 points higher at 83,796.94 and the Nifty at 25,698.90 on 4 December, after three sessions of losses. Analysts cited 25,800 and 26,000 as resistance for the Nifty."
+        }
+      ]
+    },
+    "andhra": {
+      "ok": false,
+      "error": "Searches returned no Andhra Pradesh stories from the last 48 hours that could be verified."
+    },
+    "usstocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "S&P 500",
+          "value": "7,301.33",
+          "change": "+1.46%"
+        },
+        {
+          "label": "Nasdaq Composite",
+          "value": "24,888.18",
+          "change": "+1.92%"
+        },
+        {
+          "label": "Dow Jones",
+          "value": "49,574.63",
+          "change": "+1.23%"
+        }
+      ],
+      "items": [
+        {
+          "title": "Wall Street closes the week with a third straight gain",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html",
+          "source": "Yahoo Finance",
+          "summary": "All three major indexes rose on Friday 18 December. The S&P 500 had its best three-day run in more than a year and the Nasdaq led the gains. Figures vary slightly between sources."
+        },
+        {
+          "title": "Quadruple witching adds to late buying",
+          "url": "https://blog.kcex.com/markets/sp-500-nasdaq-three-day-rally-december-18-2026-quadruple-witching-crypto/",
+          "source": "KCEX",
+          "summary": "Friday was quarterly options expiry and index rebalancing day, which added volume to the close. For the week the S&P 500 rose about 3.3%, the Nasdaq about 5.5% and the Dow about 1.2%."
+        },
+        {
+          "title": "Micron slides while Carnival jumps",
+          "url": "https://www.metatradingclub.com/close-recap-dec-18-2026-stock-market-rally-micron-carnival/",
+          "source": "Meta Trading Club",
+          "summary": "Micron fell and Carnival rose sharply in a session that otherwise extended the rally to a third day. Single-stock moves stayed notable despite the broad gains."
+        },
+        {
+          "title": "Weekly wrap: Anthropic tops US$2 trillion, Fed rethinks dot plot",
+          "url": "https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p/",
+          "source": "VistaP Global",
+          "summary": "The weekly summary highlights Anthropic's valuation passing US$2 trillion and discussion of changes to the Fed's dot plot. Single-source, not independently confirmed."
+        },
+        {
+          "title": "Dow, S&P 500 and Nasdaq ease December losses",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+          "source": "Yahoo Finance",
+          "summary": "Yahoo's live coverage says three days of gains have eased December's losses. The S&P 500 remains about 6.6% below its record high."
+        }
+      ]
+    },
+    "austocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "ASX 200 (Fri 18 Dec close)",
+          "value": "8,788.3",
+          "change": "+0.73%"
+        }
+      ],
+      "items": [
+        {
+          "title": "ASX 200 rises as banks snap losing run and tech rallies",
+          "url": "https://swingfolio.com/daily/2026-12-18/afternoon",
+          "source": "Swingfolio",
+          "summary": "The ASX 200 rose 0.73% to 8,788.3 on Friday, with the big four banks ending a seven-session losing streak and the IT index up 2.80%. Gains followed the Nasdaq's overnight rally."
+        },
+        {
+          "title": "ASX 200 down 0.97% for the week as banks fall 4.81%",
+          "url": "https://swingfolio.com/daily/2026-12-19/weekend",
+          "source": "Swingfolio",
+          "summary": "The index fell 0.97% for the week, its second weekly decline, as financials dropped about 4.81% while tech gained about 7.95%. AUD/USD and futures were not found."
+        },
+        {
+          "title": "Coles urges early Christmas shopping as Aussie dollar recovers",
+          "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
+          "source": "ABC News",
+          "summary": "ABC's market blog covered the strong US session, a recovering Australian dollar and retail commentary ahead of Christmas. No major data was identified for today."
+        }
+      ]
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Capital city clearance rate revised down to 40.8%",
+          "url": "https://www.cotality.com/au/press-releases/final-clearance-rates-week-ending-6-december-2026",
+          "source": "Cotality",
+          "summary": "The final combined capital city clearance rate for the week ending 6 December was 40.8%, below the preliminary 44.4% and the 12th week under 50%. Weak clearances show buyers holding the advantage."
+        },
+        {
+          "title": "Preliminary clearance rate lifts to 45.5% but stays subdued",
+          "url": "https://www.cotality.com/au/press-releases/preliminary-auction-clearance-rate-lifts-to-45-5-but-remains-subdued",
+          "source": "Cotality",
+          "summary": "Cotality's preliminary reading for the following weekend lifted to 45.5%, still subdued. Preliminary figures are typically revised lower in the final result."
+        },
+        {
+          "title": "Home values still falling across capital cities",
+          "url": "https://www.cotality.com/au/press-releases/final-clearance-rates-week-ending-29-november-2026",
+          "source": "Cotality",
+          "summary": "Cotality's index data shows combined capital city values down about 8.2% over 12 months, with Sydney down 12.1% and Melbourne down 8.8%. Adelaide was the only major city marginally higher."
+        },
+        {
+          "title": "Capital city auction clearances under 50% for fourth week",
+          "url": "https://eliteagent.com/capital-city-auction-clearance-rates-stay-under-50/",
+          "source": "Elite Agent",
+          "summary": "Elite Agent reported clearances staying under 50% for a fourth consecutive week during the slowdown. The article is older than 48 hours."
+        }
+      ]
+    }
+  }
+}
