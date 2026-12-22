@@ -1,0 +1,362 @@
+{
+  "date": "2026-12-22",
+  "longDate": "Tuesday 22 December 2026",
+  "clock": "1:00 pm AEDT",
+  "generatedAt": "2026-12-22T02:00:34.777Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — Melbourne faces a forecast 41°C and total fire ban today, while National Cabinet has met over a sharp rise in cyber attacks.",
+  "highlights": [
+    {
+      "label": "Cyber surge",
+      "text": "National Cabinet met as reported domestic cyber incidents reached 1,089 since July, up from 639 a year earlier."
+    },
+    {
+      "label": "RBA minutes",
+      "text": "The Reserve Bank board saw plausible scenarios for interest rates moving either up or down in 2027."
+    },
+    {
+      "label": "Wall Street",
+      "text": "The S&P 500 rose 0.66% on Monday for a fourth straight gain, despite the 10-year yield topping 5%."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Get ahead of the heat",
+        "body": "On a hot day, fill a water bottle early and sip regularly rather than waiting until you are very thirsty, and move any exercise to a cooler time or indoors. Check in on someone who may struggle in the heat, and seek medical help promptly for confusion, fainting or other worrying symptoms."
+      },
+      "quote": {
+        "text": "Rest is not idleness, and to lie sometimes on the grass under trees on a summer's day, listening to the murmur of the water, or watching the clouds float across the sky, is by no means a waste of time.",
+        "author": "John Lubbock"
+      }
+    },
+    "martech": {
+      "ok": true,
+      "items": [
+        {
+          "title": "OpenAI launches ChatGPT for Marketing",
+          "url": "https://www.cmswire.com/digital-marketing/openai-launches-chatgpt-for-marketing-with-plugin-for-hubspot-canva-and-more/",
+          "source": "CMSWire",
+          "summary": "Announced on 18 December, the offering includes a plugin linking ChatGPT to tools such as HubSpot, Canva and Salesforce Marketing Cloud. It puts campaign work across many platforms inside one AI interface."
+        },
+        {
+          "title": "Meta links Muse AI chats to Instagram and Facebook profiles",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-21-2026/",
+          "source": "The Agile Brand Guide",
+          "summary": "A connector announced on 18 December, on by default for new users, can share a summary of interests from Muse conversations with their social profiles. Meta says it will not use this for ad personalisation before 31 March 2027, a date marketers and privacy teams should watch."
+        },
+        {
+          "title": "Salesforce connects Data 360 to OpenAI's ads platform",
+          "url": "https://agilebrandguide.com/salesforce-expands-marketing-cloud-with-ai-discovery-customer-research-and-an-openai-ads-integration/",
+          "source": "The Agile Brand Guide",
+          "summary": "A conversions API integration now lets marketers send online and offline conversion signals to OpenAI's ads platform, with audience activation still to come. It is an early route for measuring advertising bought inside AI assistants; the announcement is several days old."
+        },
+        {
+          "title": "Adobe adds tracking for personal AI agent traffic",
+          "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
+          "source": "MarTech",
+          "summary": "Adobe's Personal Agent Optimisation, reported on 17 December, measures how consumers' AI agents find and interact with brands. It reflects a growing need to treat software agents as a distinct audience."
+        },
+        {
+          "title": "Klaviyo brings its AI agent to Instagram messages",
+          "url": "https://releasebot.io/updates/klaviyo",
+          "source": "Releasebot (Klaviyo release notes)",
+          "summary": "A 17 December update added Instagram direct messages as a channel for Klaviyo's Customer Agent, with automated replies and helpdesk handoffs. It extends automated service and marketing conversations into social inboxes."
+        }
+      ]
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Marketing Cloud portfolio rebuilt around AI and acquisitions",
+          "url": "https://www.cio.com/article/4261365/salesforce-unveils-new-marketing-cloud-portfolio-for-ai-era.html",
+          "source": "CIO",
+          "summary": "Salesforce has unveiled a refreshed Marketing Cloud line-up drawing on acquisitions including Palmata, Listen Labs, Qualified and Cimulate. It signals a push to lift marketing revenue with AI agents and answer-engine visibility tools; the news is about a week old."
+        },
+        {
+          "title": "Braze takeover review timeline resets",
+          "url": "https://www.sec.gov/Archives/edgar/data/1676238/000095010326019315/dp258665_8k.htm",
+          "source": "SEC filing (Braze)",
+          "summary": "A 15 December filing said Salesforce would withdraw and refile its US antitrust notification for the pending Braze purchase, starting a new 30-day waiting period. The deal, valued at about US$5.66 billion, is yet to close."
+        },
+        {
+          "title": "KeyBanc downgrades Salesforce to Underweight",
+          "url": "https://www.tikr.com/blog/keybanc-downgrades-salesforce-nyse-crm-stock-as-consumer-checks-signal-limited-near-term-upside?",
+          "source": "TIKR",
+          "summary": "The broker set a US$145 price target, citing slowing organic growth indicators and stronger AI competition. The call, made earlier in December, adds to investor doubts about how quickly Agentforce can lift revenue."
+        },
+        {
+          "title": "Salesforce in Claude becomes generally available",
+          "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+          "source": "Salesforce",
+          "summary": "Announced on 15 December, the integration is open to Claude Team and Enterprise plans and now covers marketing, revenue and commerce teams. It lets staff work with Salesforce data without leaving the AI assistant."
+        },
+        {
+          "title": "Geminiforce ties Salesforce to Google's Gemini agent",
+          "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+          "source": "Salesforce",
+          "summary": "Salesforce and Google Cloud launched a connection on 9 December linking Salesforce, Slack and Tableau with Gemini. It follows a similar OpenAI tie-up and shows Salesforce spreading its CRM across rival AI platforms."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "issues",
+      "statusNote": "Third-party trackers show recent short disruptions, now reported resolved, with no APAC or Australian-specific incident or maintenance in the next seven days found; the official Trust site was not directly verified.",
+      "items": [
+        {
+          "title": "USA384 instance disrupted for about 30 minutes",
+          "url": "https://statusgator.com/services/salesforce",
+          "source": "StatusGator",
+          "summary": "A service disruption early on 22 December UTC caused access problems and slow performance on the USA384 instance before Salesforce confirmed resolution. The named instance is in the US region."
+        },
+        {
+          "title": "Account Engagement disruption logged on 19 December",
+          "url": "https://uptimerobot.com/is-it-down/salesforce/2026/",
+          "source": "UptimeRobot",
+          "summary": "The tracker records a major Marketing Cloud Account Engagement application incident lasting about 1 hour 19 minutes. It is older than 48 hours, but teams may wish to check that scheduled activity ran as expected."
+        },
+        {
+          "title": "Check own sites for Optimizely scripts",
+          "url": "https://www.salesforce.com/blog/our-response-to-the-optimizely-optimjack-supply-chain-compromise/",
+          "source": "Salesforce",
+          "summary": "After a November compromise of Optimizely JavaScript, Salesforce disabled the scripts on its own sites and said it had no evidence its platform services were affected. It advised customers to check Experience Cloud sites, Commerce Cloud storefronts and Marketing Cloud landing pages."
+        }
+      ]
+    },
+    "australia": {
+      "ok": true,
+      "items": [
+        {
+          "title": "National Cabinet meets on wave of cyber attacks",
+          "url": "https://www.pm.gov.au/media/meeting-national-cabinet-22-december-2026",
+          "source": "Prime Minister of Australia",
+          "summary": "Leaders agreed to keep coordinating their response and urged people to use passkeys or strong passphrases, multi-factor authentication and updates. Reported domestic incidents reached 1,089 from 1 July to 21 December, against 639 a year earlier."
+        },
+        {
+          "title": "Melbourne forecast to hit 41°C amid total fire ban",
+          "url": "https://au.news.yahoo.com/aussie-city-hottest-night-eight-224511203.html",
+          "source": "Yahoo News Australia",
+          "summary": "A total fire ban covers Melbourne, Geelong and much of Victoria today, with extreme fire danger in parts of the state. Residents should monitor official emergency warnings and have their fire plans ready."
+        },
+        {
+          "title": "Thousands rally against plan to repeal Victoria's Treaty",
+          "url": "https://www.abc.net.au/news/2026-12-21/victoria-treaty-rally-jess-wilson-parliament/107523656",
+          "source": "ABC News",
+          "summary": "Police estimated 17,500 people protested on Monday as the new parliament sat under Premier Jess Wilson. The government intends to introduce repeal legislation in early 2027."
+        },
+        {
+          "title": "RBA leaves both rate rises and cuts open for 2027",
+          "url": "https://investinglive.com/central-banks/rba-minutes-keep-hikes-and-cuts-in-play-for-2027-cooling-hopes-of-early-easing/",
+          "source": "investingLive",
+          "summary": "Minutes released today show the board saw plausible scenarios for moving rates in either direction after holding at 4.85% in December. That tempers expectations of early relief for borrowers."
+        },
+        {
+          "title": "Coroner finds William Tyrrell died, circumstances unknown",
+          "url": "https://www.abc.net.au/news/2026-12-21/nsw-william-tyrrell-coronial-inquest-findings-being-delivered/107490356",
+          "source": "ABC News",
+          "summary": "The NSW Deputy State Coroner could not determine how, when or where the three-year-old died. The finding also found no evidence linking the foster mother to the disappearance, countering a police theory."
+        }
+      ]
+    },
+    "india": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Winter Session opens amid Opposition protests",
+          "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-live-updates-december-21-nirmala-sitharaman-gst-bills-opposition-demands-sir-tribal-issue-discussion-nda-india-bloc-debate-enn26122100594",
+          "source": "ETV Bharat",
+          "summary": "Both houses were adjourned for the day on Monday as the Opposition pressed for debates on tribal rights and the electoral roll revision. The disruption puts pressure on a short session ending 30 December."
+        },
+        {
+          "title": "GST amendment bills and trade deals on the agenda",
+          "url": "https://www.newsmobile.in/nation/parliament-winter-session-2026-goyal-hails-trade-deals-lok-sabha-adjourned-top-updates/",
+          "source": "NewsMobile",
+          "summary": "Finance Minister Nirmala Sitharaman introduced three GST amendment bills, while Commerce Minister Piyush Goyal addressed the house on trade agreements. Both are key economic items for the session."
+        },
+        {
+          "title": "Supreme Court reaches full strength of 38 judges",
+          "url": "https://www.business-standard.com/india-news/supreme-court-gets-two-new-judges-reaches-full-sanctioned-strength-of-38-126122101081_1.html",
+          "source": "Business Standard",
+          "summary": "The government cleared the appointments of Justice Ashwani Kumar Mishra and senior advocate K M Nataraj, due to be sworn in today. A full bench may help the court deal with its caseload."
+        },
+        {
+          "title": "Asansol mine blast prompts national safety review",
+          "url": "https://www.newsgram.com/west-bengal/2026/12/17/asansol-chinakuri-mine-accident",
+          "source": "NewsGram",
+          "summary": "The 13 December explosion at the Chinakuri colliery killed more than 30 workers, with reported tolls differing and regarded as provisional. The Centre announced a nationwide review of mine safety; this report is several days old."
+        },
+        {
+          "title": "Chhattisgarh tribal protests spill into national politics",
+          "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament",
+          "source": "Al Jazeera",
+          "summary": "Protesters seeking land rights and jobs stormed the state assembly on 15 December, and police used water cannon and tear gas. The issue has since become a flashpoint in Parliament."
+        }
+      ]
+    },
+    "andhra": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Investment board clears ₹1.21 lakh crore in projects",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-sipb-clears-19-projects-worth-120826-crore-2015304",
+          "source": "Deccan Chronicle",
+          "summary": "The state board approved 19 projects worth ₹1,20,826 crore, expected to create 7,926 jobs, at a meeting reported last week. A data centre proposal in Anakapalli district accounts for ₹1,03,018 crore of the total."
+        },
+        {
+          "title": "Amaravati unveils 10-qubit quantum processor",
+          "url": "https://theprint.in/tech/amaravati-debuts-1st-made-in-india-quantum-processor-naidu-hails-end-of-dependence-on-imports/3132741/",
+          "source": "ThePrint",
+          "summary": "Chief Minister Chandrababu Naidu unveiled the processor and launched exports of Amaravati-made quantum components on Monday. The opposition has disputed how much of the system was developed locally."
+        },
+        {
+          "title": "Statewide parent-teacher meetings held today",
+          "url": "https://www.thehansindia.com/news/cities/amaravati/cm-chandrababu-naidu-to-attend-mega-parent-teacher-meet-today-1154271",
+          "source": "The Hans India",
+          "summary": "Naidu and Minister Nara Lokesh are due to attend the fifth mega parent-teacher meeting at Yemmiganur in Kurnool district. The meetings across the state focus on students' learning and progress."
+        },
+        {
+          "title": "Political row over Polavaram project safety continues",
+          "url": "https://www.thehansindia.com/news/cities/tirupathi/nimmala-takes-a-dig-at-ambatis-polavaram-visit-plan-1154261",
+          "source": "The Hans India",
+          "summary": "Water Resources Minister Nimmala Ramanaidu criticised a planned site visit by former minister Ambati Rambabu and defended the project's underground wall. The YSRCP has been calling for an independent safety assessment."
+        },
+        {
+          "title": "Visakhapatnam areas face water supply cuts",
+          "url": "https://www.thehansindia.com/news/cities/visakhapatnam/visakhapatnam-temporary-water-supply-disruption-due-to-repair-works-1154256",
+          "source": "The Hans India",
+          "summary": "Repair works are likely to suspend supply to several parts of the city on 22 and 23 December. Residents have been advised to store enough water in advance."
+        }
+      ]
+    },
+    "usstocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "S&P 500",
+          "value": "7,349.16",
+          "change": "+0.66%"
+        },
+        {
+          "label": "Nasdaq Composite",
+          "value": "25,017.28",
+          "change": "+0.52%"
+        },
+        {
+          "label": "Dow Jones",
+          "value": "49,799.83",
+          "change": "+0.45%"
+        }
+      ],
+      "items": [
+        {
+          "title": "Wall Street extends winning run to four sessions",
+          "url": "https://www.cp24.com/news/money/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
+          "source": "CP24 (AP)",
+          "summary": "All three major indexes rose on Monday, giving the S&P 500 its longest winning streak since October. The gains opened a holiday-shortened week."
+        },
+        {
+          "title": "Ten-year Treasury yield climbs back above 5%",
+          "url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/",
+          "source": "Eurasia Business News",
+          "summary": "The yield rose four basis points to 5.02%, while Brent crude settled at US$90.61 amid attacks affecting Middle East shipping and energy sites. Higher yields and oil keep inflation and further Fed tightening in focus, with PCE inflation data due Wednesday."
+        },
+        {
+          "title": "Anthropic slides as it joins the Nasdaq-100",
+          "url": "https://abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828",
+          "source": "ABC News",
+          "summary": "Anthropic shares fell on their first day in the index after a strong rally on Friday, while Alphabet and Meta gained. The moves show continued volatility around AI-linked stocks."
+        }
+      ]
+    },
+    "austocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "ASX 200 (Monday close)",
+          "value": "8,875.3",
+          "change": "+0.99%"
+        },
+        {
+          "label": "ASX 200 (10:10 am today)",
+          "value": "8,919",
+          "change": "+0.50%"
+        },
+        {
+          "label": "AUD/USD (Monday)",
+          "value": "0.6474",
+          "change": "+0.20%"
+        }
+      ],
+      "items": [
+        {
+          "title": "ASX opens higher after broad Monday rally",
+          "url": "https://abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828",
+          "source": "ABC News",
+          "summary": "The index was up about 0.5% early today, on course for a fourth straight gain if it holds. The Australian dollar was flat at about 64.90 US cents."
+        },
+        {
+          "title": "RBA minutes keep options open on rates",
+          "url": "https://www.fxstreet.com/news/rba-minutes-members-to-adopt-forward-looking-stance-prepared-to-modify-policy-if-required-202612220038",
+          "source": "FXStreet",
+          "summary": "The board said it would take a forward-looking approach and adjust policy if needed. Markets had been pricing some easing in 2027, which the minutes do not commit to."
+        },
+        {
+          "title": "EOS and Pro Medicus surge on company news",
+          "url": "https://kalkinemedia.com/au/news/morning-wrap/asx-morning-wrap-22-dec-2026-asx-200-set-to-climb-as-dow-and-nasdaq-edge-higher-ahead-of-rba-minutes",
+          "source": "Kalkine Media",
+          "summary": "Electro Optic Systems jumped about 20% on Monday after a briefing and a German acquisition deal, and Pro Medicus gained strongly on a US contract. Atlas Arteria fell after cutting distribution guidance because of French tax changes."
+        },
+        {
+          "title": "Strategist puts 2027 recession risk at a coin toss",
+          "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310",
+          "source": "ABC News",
+          "summary": "Market strategist Gerard Minack said the outcome depends largely on whether unemployment rises through job losses. Minack warned a recession could trigger a bank-led bear market."
+        },
+        {
+          "title": "Steadfast has its last trading day",
+          "url": "https://www.marketindex.com.au/news/asx-200-live-today-tuesday-22nd-december",
+          "source": "Market Index",
+          "summary": "The takeover of the insurance broker by KKR and Dragoneer is now legally effective, with the shares to be suspended after today's close. EVT is set to take its place in the ASX 200 from 23 December."
+        }
+      ]
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Housing market value falls by about $500 billion",
+          "url": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826",
+          "source": "ABC News",
+          "summary": "Cotality put residential property at $11.7 trillion in November, down from $12.2 trillion a year earlier, with Sydney leading the falls. The report, from last week, shows how widely the downturn is eroding household wealth."
+        },
+        {
+          "title": "Auctions finish the year weak, Melbourne holds up best",
+          "url": "https://propertyupdate.com.au/this-weekends-auction-results-what-happened-in-sydney-melbourne-brisbane-adelaide-canberra/",
+          "source": "Property Update",
+          "summary": "Preliminary clearance rates for the latest weekend were 54.6% in Melbourne, 43.5% in Sydney and 24.3% in Brisbane. Final figures may be revised, but buyers clearly retain the upper hand in most capitals."
+        },
+        {
+          "title": "Further price falls expected into 2027",
+          "url": "https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194",
+          "source": "ABC News",
+          "summary": "Economists and agents expect declines to continue after the biggest slide in at least 40 years. A recovery is seen as unlikely until interest rates fall; this outlook was published on 1 December."
+        },
+        {
+          "title": "Rental market eases as vacancies rise",
+          "url": "https://www.macrobusiness.com.au/2026/12/tenants-rejoice-as-vacancy-rates-jump-and-rental-growth-eases/",
+          "source": "MacroBusiness",
+          "summary": "Cotality data showed the national vacancy rate at 2.5% in November and annual rent growth slowing to 4.7%. Tenants are gaining some relief, although affordability remains stretched."
+        },
+        {
+          "title": "Western Australia backs granny flats to add rentals",
+          "url": "https://www.abc.net.au/news/2026-12-04/wa-granny-flat-incentive-rental-crisis/107456226",
+          "source": "ABC News",
+          "summary": "The state committed $23.9 million to measures including a granny flat incentive to lift rental supply. Advocates doubt extra supply alone will solve the pressure; the announcement dates from early December."
+        }
+      ]
+    }
+  }
+}
