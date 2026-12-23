@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-23",
+  "longDate": "Wednesday 23 December 2026",
+  "clock": "11:15 am AEDT",
+  "generatedAt": "2026-12-23T00:15:58.340Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — a grassfire south of Ballarat has forced urgent evacuations, while National Cabinet has blamed Australia's cyberattack wave on criminal syndicates.",
+  "highlights": [
+    {
+      "label": "Victorian fires",
+      "text": "Residents around Dereel were told to leave, with authorities warning property losses were likely."
+    },
+    {
+      "label": "Wall Street",
+      "text": "The Nasdaq fell 1.08% as chip stocks slid after Congress passed tighter export controls."
+    },
+    {
+      "label": "Housing slump",
+      "text": "Cotality says 5.4% of homes resold in the September quarter went for a loss, up from 4.6%."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Give your eyes a screen break",
+        "body": "About every 20 minutes of screen work, look at something roughly six metres away for 20 seconds and blink a few times. Use one of those breaks each hour to stand up and roll your shoulders, especially while clearing the pre-holiday inbox."
+      },
+      "quote": {
+        "text": "It is not that we have a short time to live, but that we waste a lot of it.",
+        "author": "Seneca"
+      }
+    },
+    "martech": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Pennsylvania law requiring AI disclosure in ads takes effect",
+          "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-22-2026/",
+          "source": "The Agile Brand Guide",
+          "summary": "From 21 December, ads with AI-generated or heavily AI-modified content that could mislead consumers must say so, with civil fines of up to US$3,000 plus costs. Brands running US campaigns may need to review creative approval and labelling processes."
+        },
+        {
+          "title": "Microsoft to switch off basic SMTP sign-in by default this month",
+          "url": "https://techcommunity.microsoft.com/blog/exchange/updated-exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835",
+          "source": "Microsoft Exchange Team Blog",
+          "summary": "Under a timeline announced earlier this year, Exchange Online will disable Basic authentication for SMTP AUTH by default for existing tenants at the end of December, though admins can re-enable it. Marketing tools or scripts that send through Microsoft 365 with a username and password should be checked now."
+        },
+        {
+          "title": "Microsoft sets February date for honouring AI content preferences",
+          "url": "https://www.marketingprofs.com/opinions/2026/56502/ai-update-december-18-2026-ai-news-and-views-from-the-past-week",
+          "source": "MarketingProfs",
+          "summary": "Microsoft says it will respect new Bing controls over AI training and answer grounding from 1 February 2027, according to a roundup published on 18 December. Publishers and brands can opt out, but blocking grounding could also remove them from AI-generated answers."
+        },
+        {
+          "title": "Zeta and Palantir bring Tealium into their partnership",
+          "url": "https://www.cmswire.com/the-wire/zeta-global-and-palantir-expand-strategic-partnership-to-include-tealium-advancing-customer-da-01/",
+          "source": "CMSWire",
+          "summary": "Eligible customers will be able to connect Tealium's first-party data infrastructure with Palantir's Foundry platform, following Zeta's purchase of the customer data platform. The announcement, made within the past week or so, signals how quickly CDPs are being tied into enterprise AI stacks."
+        },
+        {
+          "title": "Oktopost adds ready-made AI agents for B2B marketers",
+          "url": "https://martechseries.com/predictive-ai/ai-platforms-machine-learning/oktopost-launches-ai-agents-that-b2b-marketing-teams-can-put-to-work-without-building-anything",
+          "source": "MarTech Series",
+          "summary": "Oktopost has released two pre-built agents that B2B marketing teams can use without building their own. It reflects a wider shift towards packaged agents inside everyday marketing software."
+        }
+      ]
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Spring '27 notes show several products returning to Cloud names",
+          "url": "https://www.salesforceben.com/salesforce-spring-27-confirms-the-end-of-agentforce-cloud-branding/",
+          "source": "Salesforce Ben",
+          "summary": "Several core products have reverted from Agentforce-style names to their original Cloud branding in the Spring '27 release notes. Teams may need to update documentation and training material, although there is little sign Agentforce itself is being dropped."
+        },
+        {
+          "title": "Salesforce flags twelvefold rise in attempted data theft",
+          "url": "https://tech.yahoo.com/cybersecurity/articles/ai-accelerating-security-outrun-salesforce-070904288.html",
+          "source": "Yahoo Tech",
+          "summary": "Coverage from about 18 December reports attack attempts across the Salesforce ecosystem are up twelvefold since October, while chief executive Marc Benioff says post-quantum encryption is being rolled out on public endpoints. Admins have good reason to review integrations, API access and permissions before the holiday break."
+        },
+        {
+          "title": "Marketing Cloud expansion brings in recent acquisitions and OpenAI ads",
+          "url": "https://agilebrandguide.com/salesforce-expands-marketing-cloud-with-ai-discovery-customer-research-and-an-openai-ads-integration/",
+          "source": "The Agile Brand Guide",
+          "summary": "Announced on 16 December, the expansion adds AI discovery and customer research capabilities and lets advertisers send Data 360 conversion signals to OpenAI's ad platform. It is the biggest recent change for Marketing Cloud teams, with some Data 360 features not due in beta until February 2027."
+        },
+        {
+          "title": "Refiled antitrust notice restarts review clock on Braze deal",
+          "url": "https://www.investing.com/news/sec-filings/salesforce-to-refile-hsr-notification-for-pending-braze-acquisition-93CH-5088519",
+          "source": "Investing.com",
+          "summary": "A 15 December filing showed Salesforce was withdrawing and refiling its US merger notification for the Braze acquisition, restarting the 30-day waiting period. No reason or revised completion date was given."
+        },
+        {
+          "title": "AI disruption worries return to weigh on Salesforce",
+          "url": "https://www.thestreet.com/investing/salesforce-ceo-benioff-saaspocalypse-returns",
+          "source": "TheStreet",
+          "summary": "Piper Sandler expects AI and cybersecurity spending to squeeze demand for business software, reviving investor fears that Benioff had earlier dismissed. The concern follows fourth-quarter guidance that fell short of market expectations."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "clear",
+      "statusNote": "No significant current Marketing Cloud, Sales or Service Cloud or Data Cloud incident was found for APAC; planned maintenance for the next seven days could not be confirmed, so check Salesforce Trust.",
+      "items": []
+    },
+    "australia": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Evacuations urged as grassfire threatens towns south of Ballarat",
+          "url": "https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310",
+          "source": "ABC News",
+          "summary": "Emergency warnings told people in Dereel, Corindhap and nearby communities to leave, and authorities said property losses were likely. Conditions are changing quickly, so check VicEmergency for the current warning level."
+        },
+        {
+          "title": "Criminal syndicates blamed for wave of cyberattacks",
+          "url": "https://www.sbs.com.au/news/article/australia-cyberattacks-criminal-syndicates-not-state-actors-asd-national-cabinet/ye882cxjn",
+          "source": "SBS News",
+          "summary": "National Cabinet heard the attacks appear to be the work of profit-seeking criminals rather than foreign governments, with 1,089 incidents reported between 1 July and 21 December against 639 a year earlier. Ministers warned stolen data could fuel a second wave of convincing scams."
+        },
+        {
+          "title": "Woolworths counts heavy sales losses from cyberattacks",
+          "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+          "source": "BleepingComputer",
+          "summary": "The retailer has reported about $180 million in lost sales, and online shopping is not expected back until the new year although stores remain open. The disruption hits one of the country's biggest grocers in its busiest week."
+        },
+        {
+          "title": "RBA minutes leave both rate rises and cuts on the table for 2027",
+          "url": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828",
+          "source": "ABC News",
+          "summary": "Minutes of the December meeting, where the cash rate was held at 4.85%, describe plausible scenarios in which policy could move in either direction. That dampens hopes of early relief for borrowers."
+        },
+        {
+          "title": "Victorian bail crackdown in doubt as One Nation pushes for more",
+          "url": "https://www.canberratimes.com.au/story/9412979/unworkable-coalition-stares-down-bail-laws-challenge/",
+          "source": "The Canberra Times",
+          "summary": "One Nation has threatened to block the Coalition government's bail bill unless it is toughened, which the government calls unworkable. The party's upper house numbers make it pivotal, and the final outcome was not confirmed."
+        }
+      ]
+    },
+    "india": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Rupee falls for fifth straight session as oil climbs",
+          "url": "https://dailypioneer.com/business/rupee-falls-39-paise-to-92-79-brent-crude-firm-dollar",
+          "source": "The Pioneer",
+          "summary": "The rupee closed provisionally at 92.79 to the US dollar on Tuesday, pressured by dearer crude, a firm dollar and weak local shares. Costlier oil is a particular risk for India's import bill and inflation."
+        },
+        {
+          "title": "Delhi unveils bus safety plan after deadly crash",
+          "url": "https://socialnews.xyz/2026/12/22/delhi-cm-announces-10-point-bus-road-safety-action-plan",
+          "source": "Social News XYZ",
+          "summary": "Chief Minister Rekha Gupta announced a 10-point plan a day after an electric bus crash in south Delhi, which reports say killed up to eight people. The government is also considering speed limits for buses in congested areas."
+        },
+        {
+          "title": "Supreme Court reaches full strength of 38 judges",
+          "url": "https://www.scconline.com/blog/post/2026/12/22/ash-wani-kumar-mishra-km-nataraj-sworn-in-supreme-court-judges-december-2026/",
+          "source": "SCC Online",
+          "summary": "Justice Ashwani Kumar Mishra and senior advocate K.M. Nataraj were sworn in on 22 December. It is the first time the court has filled its expanded bench of 38."
+        },
+        {
+          "title": "Indian toll from Sharjah road crash rises to 11",
+          "url": "https://gulfnews.com/uae/sharjah/sharjah-bus-crash-indian-death-toll-rises-to-11-says-indias-mea-1.500793016",
+          "source": "Gulf News",
+          "summary": "India's foreign ministry confirmed 11 nationals died when a truck hit a workers' bus in the UAE on Monday. Consular officials are assisting families and arranging repatriation."
+        },
+        {
+          "title": "Parliament's short Winter Session runs to 30 December",
+          "url": "https://www.business-standard.com/india-news/govt-announces-parliament-s-winter-session-dates-from-december-21-to-30-126120401292_1.html",
+          "source": "Business Standard",
+          "summary": "The session was scheduled to open on 21 December, with supplementary spending requests expected; this report dates from early December. The unusual timing over Christmas has drawn opposition criticism."
+        }
+      ]
+    },
+    "andhra": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Final voter roll drops about 38 lakh names after revision",
+          "url": "https://www.thenewsminute.com/andhra-pradesh/andhra-sir-final-electoral-roll-out-38-lakh-names-removed",
+          "source": "The News Minute",
+          "summary": "The roll published on 22 December after the Special Intensive Revision lists about 3.78 crore electors, though reports differ on the exact net reduction of 38 to 39 lakh. Affected voters can appeal to the District Magistrate within 15 days."
+        },
+        {
+          "title": "Naidu set to launch Rs 6,427 crore of projects in north Andhra",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-launching-two-major-industrial-projects-in-north-andhra-today-2016573",
+          "source": "Deccan Chronicle",
+          "summary": "Today's program covers a steel plant foundation stone in Vizianagaram and the opening of a wood panel factory's first stage in Anakapalli. The two projects are expected to create about 8,500 jobs."
+        },
+        {
+          "title": "Amaravati ships its first quantum technology exports",
+          "url": "https://www.deccanherald.com/india/andhra-pradesh/andhra-pradesh-cm-n-chandrababu-naidu-flags-off-export-of-quantum-tech-products-manufactured-in-amaravati-4262858",
+          "source": "Deccan Herald",
+          "summary": "Chief Minister N. Chandrababu Naidu flagged off the exports on 21 December and unveiled an indigenous 10-qubit processor. The event is part of the state's push to make the capital a quantum technology hub."
+        },
+        {
+          "title": "State plans 3,000 more teachers and AI tutors",
+          "url": "https://educationpost.in/news/education/schools/andhra-pradesh-3000-teacher-recruitment-ai-tutors-schools-2027",
+          "source": "Education Post",
+          "summary": "Announced around the statewide parent-teacher meeting on 22 December, the plan would add teachers and bring AI tutoring into government schools from June 2027. It affects schooling across the state."
+        },
+        {
+          "title": "Rs 206 crore set aside for Christian welfare",
+          "url": "https://theprint.in/india/andhra-govt-committed-to-christians-welfare-cm-naidu/3133972/",
+          "source": "ThePrint",
+          "summary": "At a pre-Christmas event in Vijayawada, Naidu highlighted the 2026-27 budget allocation to the state's Christian minorities finance corporation. He also pointed to monthly honorariums for pastors and more funding for district Christmas functions."
+        }
+      ]
+    },
+    "usstocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "S&P 500 (22 Dec close)",
+          "value": "7,318.07",
+          "change": "-0.42%"
+        },
+        {
+          "label": "Nasdaq Composite",
+          "value": "24,745.98",
+          "change": "-1.08%"
+        },
+        {
+          "label": "Dow Jones",
+          "value": "49,781.23",
+          "change": "-0.04%"
+        }
+      ],
+      "items": [
+        {
+          "title": "Chip stocks drag Wall Street lower as export curbs pass",
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules",
+          "source": "The Motley Fool",
+          "summary": "Nvidia fell 4.6%, AMD 5.8% and Broadcom 2.7% after Congress passed tighter AI chip export rules, with S&P Global also cutting Nvidia's credit rating. The slide ended a four-day winning run for the market."
+        },
+        {
+          "title": "Oil jumps to about US$94 on tanker attacks",
+          "url": "https://www.rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article",
+          "source": "Rigzone",
+          "summary": "Brent rose 3.6% to US$93.90 as attacks on shipping near the Strait of Hormuz and on Saudi energy sites intensified. Sustained rises would add to inflation pressure and the case for higher US rates."
+        },
+        {
+          "title": "Inflation, GDP and jobless claims due tonight",
+          "url": "https://www.investing.com/news/stock-market-news/key-data-and-fed-signals-to-watch-pce-gdp-and-jobless-claims-93CH-5098825",
+          "source": "Investing.com",
+          "summary": "November PCE inflation, the final third-quarter GDP estimate, durable goods orders and weekly claims are due on 23 December US time. Thin holiday trading could magnify any surprise."
+        },
+        {
+          "title": "Micron's slide after strong results still in focus",
+          "url": "https://247wallst.com/investing/2026/12/22/micron-fell-53-in-a-single-day-after-beating-estimates-why-i-cant-stop-buying-ahead-of-the-dec-28-dividend/",
+          "source": "24/7 Wall St.",
+          "summary": "Micron shares dropped sharply last week despite beating earnings estimates and guiding above expectations. The reaction shows investors questioning how long peak AI-related chip profits can last."
+        }
+      ]
+    },
+    "austocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "ASX 200 (22 Dec close)",
+          "value": "8,890.6",
+          "change": "+0.17%"
+        },
+        {
+          "label": "ASX SPI futures (implied open)",
+          "value": "+23 pts",
+          "change": "+0.25%"
+        },
+        {
+          "label": "AUD/USD (22 Dec)",
+          "value": "0.6491",
+          "change": "0.00%"
+        }
+      ],
+      "items": [
+        {
+          "title": "ASX tipped to open higher with energy in focus",
+          "url": "https://www.fool.com.au/2026/12/23/5-things-to-watch-on-the-asx-200-on-wednesday-23-december-2026/",
+          "source": "The Motley Fool Australia",
+          "summary": "Futures point to a firmer start despite Wall Street's falls, with a jump in oil likely to support Santos and Beach Energy while softer gold may weigh on miners. UBS also lifted its Coles price target to $24, citing sales gained from Woolworths."
+        },
+        {
+          "title": "Index scrapes a gain as investors turn defensive",
+          "url": "https://www.marketindex.com.au/news/evening-wrap-asx-200-scrapes-win-as-energy-and-consumer-stocks-rally-tech",
+          "source": "Market Index",
+          "summary": "The ASX 200 rose 15.3 points on Tuesday, helped by energy and consumer stocks and a late closing-auction lift. Early gains faded after the RBA minutes cooled rate cut hopes."
+        },
+        {
+          "title": "NEXTDC suitors edge towards takeover threshold",
+          "url": "https://kalkinemedia.com/au/stocks/infrastructure-and-real-estate/spasx-200-goodman-group-lifts-its-nextdc-stake-near-threshold-asxgmg",
+          "source": "Kalkine Media",
+          "summary": "Goodman Group and Digital Realty have built a combined holding just under 20% in the data centre operator, which also faces a class action over an earlier downgrade. The stake keeps takeover speculation alive."
+        },
+        {
+          "title": "OFX walks away from takeover talks",
+          "url": "https://kalkinemedia.com/au/stocks/financial/asx-200s-ofx-group-asxofx-moves-on-after-ending-takeover-talks",
+          "source": "Kalkine Media",
+          "summary": "The payments company ended discussions with Equals' bidding vehicle, saying it never received a funded, binding offer. Shareholders are left with the standalone business."
+        },
+        {
+          "title": "Holiday trading hours start tomorrow",
+          "url": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828",
+          "source": "ABC News",
+          "summary": "The ASX trades normally today, closes early at 2:10pm on Thursday and stays shut on 25 and 28 December. Liquidity is likely to be thin over the break."
+        }
+      ]
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "About $500 billion wiped from housing values in a year",
+          "url": "https://www.mpamag.com/au/mortgage-industry/market-updates/australian-housing-market-in-half-a-trillion-dollar-shock/601232",
+          "source": "MPA Magazine",
+          "summary": "Cotality data shows national values fell 1.7% in November and 5.8% over the year, led by Sydney at 11.7% and Melbourne at 8.6%. Bank forecasts cited include a peak-to-trough fall of 14% from CBA and 18% from AMP."
+        },
+        {
+          "title": "More sellers are reselling at a loss",
+          "url": "https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716",
+          "source": "ABC News",
+          "summary": "Cotality found 5.4% of September quarter resales lost money, up from 4.6% in June, with recent buyers hit hardest. Most sellers still profited, but the median gain has shrunk to $353,000."
+        },
+        {
+          "title": "Auction clearance rates sink to 2026 lows",
+          "url": "https://www.domain.com.au/news/australian-auction-clearance-rates-hit-2026-low-of-41-per-cent-1592359/",
+          "source": "Domain",
+          "summary": "Domain reported preliminary rates of 39% in Sydney and 50% in Melbourne for 12 December, the most recent report of its kind found. Weak results point to buyers holding the upper hand, with Melbourne proving somewhat more resilient."
+        },
+        {
+          "title": "Rental vacancies rise and rent growth stalls",
+          "url": "https://www.matehaus.com.au/news/rental-vacancy-rate-rises-to-2-5-percent-november-2026.html",
+          "source": "MateHaus",
+          "summary": "Cotality's national vacancy rate reached 2.5% in November, up from 1.7% a year earlier, while advertised rents rose just 0.1% for the month. Tenants are gaining some breathing room, although annual rent growth is still 4.7%."
+        },
+        {
+          "title": "Rate relief looks uncertain after RBA hold",
+          "url": "https://www.sbs.com.au/news/live-blog/rba-december-2026-interest-rates-decision-live/68mnpoxct",
+          "source": "SBS News",
+          "summary": "The Reserve Bank kept the cash rate at 4.85% earlier in December after five increases this year, with no signal that cuts are imminent. Borrowing capacity is likely to stay constrained into 2027."
+        }
+      ]
+    }
+  }
+}
