@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-24",
+  "longDate": "Thursday 24 December 2026",
+  "clock": "11:05 am AEDT",
+  "generatedAt": "2026-12-24T00:05:03.724Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — government agencies are taking online services offline over Christmas to blunt cyber threats, while Wall Street rallied to lift the Dow above 50,000.",
+  "highlights": [
+    {
+      "label": "Cyber shutdown",
+      "text": "ASIC, the ATO and other agencies are pausing some online services over the holidays as cyber incident reports climb about 70 per cent."
+    },
+    {
+      "label": "Market rally",
+      "text": "The S&P 500 rose 0.82% as Nvidia rebounded and the US and China extended their trade truce by six months."
+    },
+    {
+      "label": "Spring '27",
+      "text": "Salesforce release notes confirm Agentforce Sales, Service and Revenue Management are returning to their original Cloud names."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Keep the festive spread food-safe",
+        "body": "Put perishable dishes such as seafood, meats, dips and salads back in the fridge as soon as serving is done, and within two hours at most, sooner on a hot day. Set out smaller platters and top them up from the fridge so food stays cold while everyone grazes."
+      },
+      "quote": {
+        "text": "The first wealth is health.",
+        "author": "Ralph Waldo Emerson"
+      }
+    },
+    "martech": {
+      "ok": true,
+      "items": [
+        {
+          "title": "OpenAI launches ChatGPT for Marketing with a plug-in for martech tools",
+          "url": "https://www.marketingdive.com/news/chatgpt-releases-plug-in-designed-to-help-marketers-master-tech-stack/886423/",
+          "source": "Marketing Dive",
+          "summary": "OpenAI has released a marketing plug-in, launched on 18 December, that connects with other tools to help write briefs, plan campaigns, create assets and measure results. It puts a general AI assistant directly into everyday campaign workflows alongside platforms such as Adobe and Salesforce."
+        },
+        {
+          "title": "AI assistants are distorting GA4 traffic reports",
+          "url": "https://martech.org/why-ai-is-making-your-ga4-traffic-reports-look-wrong/",
+          "source": "MarTech",
+          "summary": "AI chat tools and apps often strip referrer data, so visits can be miscounted as direct, unassigned or generic referral traffic. Marketers are advised to tighten UTM tagging and build a dedicated AI channel group to protect attribution."
+        },
+        {
+          "title": "Oktopost adds ready-made AI agents for B2B social content",
+          "url": "https://www.einnews.com/pr_news/964082882/oktopost-launches-ai-agents-that-b2b-marketing-teams-can-put-to-work-without-building-anything",
+          "source": "EIN Presswire (company release)",
+          "summary": "Two new agents turn blog posts and selected articles into social and employee advocacy posts, with human approval switched on by default. The release shows vendors packaging narrow agents that teams can use without building their own."
+        },
+        {
+          "title": "transcosmos launches AI agent suite for digital marketing operations",
+          "url": "https://www.prnewswire.com/news-releases/transcosmos-launches-a-suite-of-ai-operations-applications-that-transform-digital-marketing-302974088.html",
+          "source": "PR Newswire (company release)",
+          "summary": "The suite covers research, strategy, content production and web operations, with key decisions routed to people for approval. The company claims it can cut task timelines from weeks or months to hours or days, which has not been independently confirmed."
+        },
+        {
+          "title": "Email marketers warned of a tougher inbox heading into 2027",
+          "url": "https://martech.org/email-marketing-faces-a-reckoning-with-ai-in-2027/",
+          "source": "MarTech",
+          "summary": "An article from about three weeks ago cites Validity data showing Gmail inbox placement fell about 10% in 2026 amid stricter enforcement and AI inbox features. Senders are advised to keep Gmail spam complaint rates below 0.1% and never reach 0.3%."
+        }
+      ]
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Spring '27 notes confirm return to Sales Cloud and Service Cloud names",
+          "url": "https://www.salesforceben.com/salesforce-spring-27-confirms-the-end-of-agentforce-cloud-branding/",
+          "source": "Salesforce Ben",
+          "summary": "Agentforce Sales, Service and Revenue Management are again being called Sales Cloud, Service Cloud and Revenue Cloud. Salesforce says the change is branding only and does not affect how the products work."
+        },
+        {
+          "title": "Investor concerns over software spending return to Salesforce",
+          "url": "https://thestreet.com/investing/salesforce-ceo-benioff-saaspocalypse-returns",
+          "source": "TheStreet",
+          "summary": "Piper Sandler reports hearing that technology chiefs are prioritising AI efficiency and security, which could squeeze spending on business software. Chief executive Marc Benioff has countered that seat numbers grew and customer attrition was near its lowest level."
+        },
+        {
+          "title": "Salesforce to refile antitrust notice for Braze deal",
+          "url": "https://za.investing.com/news/stock-market-news/salesforce-to-refile-hsr-notification-for-pending-braze-acquisition-93CH-4630210",
+          "source": "Investing.com",
+          "summary": "In news from 16 December, Salesforce withdrew its US antitrust filing for the US$5.66 billion Braze acquisition and planned to resubmit it, restarting a 30-day review clock. The deal still needs regulatory and shareholder approval."
+        },
+        {
+          "title": "Marketing Cloud gets AI makeover built on recent acquisitions",
+          "url": "https://www.techtarget.com/news/salesforce-puts-its-ai-acquisitions-to-work-in-marketing-cloud/886074/",
+          "source": "TechTarget",
+          "summary": "Announced last week, the expanded portfolio adds tools for AI search discovery, customer research, content and demand conversion. It shows how Salesforce intends to put this year's acquisition spending to work for marketers."
+        },
+        {
+          "title": "Spring '27 brings a new batch of developer features",
+          "url": "https://www.salesforceben.com/top-10-salesforce-spring-27-features-for-developers/",
+          "source": "Salesforce Ben",
+          "summary": "Salesforce Ben published its pick of the top 10 developer changes in the Spring '27 release on 23 December. Teams can use it to plan testing in preview environments before production upgrades early next year."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "issues",
+      "statusNote": "Third-party monitors show recent brief or regional Salesforce disruptions, with no APAC incident confirmed in the past 48 hours and no planned maintenance identified for the next seven days (official Trust pages could not be read, so check them directly).",
+      "items": [
+        {
+          "title": "Agentforce degradation hit seven Brazilian instances",
+          "url": "https://forewarn.dev/outage/dbb63f97-8260-4a5a-8b9b-493d4ef669d7",
+          "source": "Forewarn",
+          "summary": "A third-party monitor reported degraded Agentforce service from 22:48 UTC on 22 December, seen through to 23 December and since marked resolved, with no cause given. The listed instances were in Brazil, not Australia, and the timings are not independently confirmed."
+        },
+        {
+          "title": "Brief service disruption logged on 22 December",
+          "url": "https://uptimerobot.com/is-it-down/salesforce/",
+          "source": "UptimeRobot",
+          "summary": "The monitor recorded a 30-minute service disruption from 00:19 UTC on 22 December, without naming affected regions or products. Its check early on 24 December showed Salesforce up with no incidents in the previous 24 hours."
+        },
+        {
+          "title": "Earlier core service degradation included Australian instances",
+          "url": "https://forewarn.dev/outage/dc556d3d-b73a-43f9-a051-67c36cac63b4",
+          "source": "Forewarn",
+          "summary": "Slightly outside the 48-hour window, a degradation across 152 instances, including Australian ones, ran from about 17 to 20 December and is now resolved. Local teams may wish to check for any delayed processes from that period."
+        }
+      ]
+    },
+    "australia": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Government services go offline over Christmas amid cyber threat",
+          "url": "https://www.sbs.com.au/news/article/government-services-to-go-offline-over-christmas-amid-heightened-cyber-attack-risk/qvylkmb56",
+          "source": "SBS News",
+          "summary": "ASIC, the ATO and other agencies are suspending some online services until about 4 January to reduce their exposure to attack. The Australian Signals Directorate logged 1,089 cyber incident reports from 1 July to 21 December, about 70 per cent more than a year earlier."
+        },
+        {
+          "title": "Homes lost in bushfires south of Ballarat",
+          "url": "https://www.abc.net.au/news/2026-12-23/homes-lost-in-fires-south-of-ballarat-in-victoria/107530092",
+          "source": "ABC News",
+          "summary": "At least three homes and three other buildings were destroyed near Dereel, and the CFA warned the count may rise. The fire had been downgraded to Watch and Act but was not yet under control when reported, and police are investigating the cause."
+        },
+        {
+          "title": "Five missing after boat trip off Tasmania's east coast",
+          "url": "https://www.abc.net.au/news/2026-12-24/search-for-overdue-boat-off-tasmania-east-coast/107533156",
+          "source": "ABC News",
+          "summary": "Two men and three children failed to return from a cray fishing trip out of Bicheno on Wednesday, prompting an air and sea search. Police say there is significant concern after sea conditions worsened."
+        },
+        {
+          "title": "Victorian government's pre-Christmas crime bills hit upper house hurdles",
+          "url": "https://www.abc.net.au/news/2026-12-23/jess-wilson-battle-to-pass-laws-before-christmas/107531018",
+          "source": "ABC News",
+          "summary": "Premier Jess Wilson's Coalition government saw debate on police move-on powers delayed to February, while One Nation threatened to block bail changes without its amendment. It shows the government needs crossbench or Opposition support despite its large lower house majority."
+        },
+        {
+          "title": "Mild Christmas for Melbourne as Sydney faces cold and rain",
+          "url": "https://www.abc.net.au/news/2026-12-24/christmas-day-weather-sydney-melbourne-brisbane-perth-mixed/107532052",
+          "source": "ABC News",
+          "summary": "Melbourne is forecast to reach about 22C with little chance of rain, while Sydney could have its coldest Christmas Day in almost two decades. The Bureau of Meteorology warns of a possible wet start to the Boxing Day Test."
+        }
+      ]
+    },
+    "india": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Modi promotes trade deals to farmers at Uttar Pradesh rally",
+          "url": "https://www.tribuneindia.com/news/india/trade-deals-unlock-rs-100-lakh-crore-market-for-farmers-modi-in-up",
+          "source": "The Tribune",
+          "summary": "At a rally in Hapur, the Prime Minister said trade agreements with 30 developed nations open a market worth about Rs 100 lakh crore to farmers. The event began the BJP-RLD alliance's outreach ahead of the Uttar Pradesh Assembly election."
+        },
+        {
+          "title": "Parliament extends protection for Delhi's unauthorised colonies to 2030",
+          "url": "https://dailypioneer.com/delhi/rajya-sabha-delhi-unauthorised-colonies-protection-2030",
+          "source": "Daily Pioneer",
+          "summary": "The Lok Sabha passed the bill on Wednesday, a day after the Rajya Sabha, ahead of the current protection expiring on 31 December. It shields residents of unauthorised colonies, slum dwellers and hawkers, among others, from punitive action."
+        },
+        {
+          "title": "Bihar Congress declares its alliance with RJD over",
+          "url": "https://www.indiatvnews.com/bihar/news-our-alliance-is-over-with-rjd-bihar-congress-chief-says-party-will-go-solo-in-state-latest-updates-2026-12-23-1062674",
+          "source": "India TV News",
+          "summary": "State party chief Rajesh Ram says Congress will go it alone in Bihar, ending a long-running partnership. The national leadership has yet to give its final decision."
+        },
+        {
+          "title": "Rahul Gandhi stopped on way to Bengal mine blast site",
+          "url": "https://scroll.in/latest/1097945/rahul-gandhi-stopped-by-police-on-way-to-bengal-mine-blast-site",
+          "source": "Scroll.in",
+          "summary": "Police halted the Congress leader's convoy in Asansol as he headed to the colliery where a 13 December explosion killed at least 42 workers, according to reports. Gandhi alleges the government is backing away from promised compensation and jobs for victims' families."
+        },
+        {
+          "title": "Sensex and Nifty edge higher in volatile session",
+          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html",
+          "source": "Business Standard",
+          "summary": "The Sensex closed up 0.16% at 82,965.33 and the Nifty 50 gained 0.24% to 25,526 on Wednesday. Realty stocks led the gains while IT shares fell the most."
+        }
+      ]
+    },
+    "andhra": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Work begins on Rs 5,194 crore green steel plant in Vizianagaram",
+          "url": "https://www.thehansindia.com/news/cities/visakhapatnam/cm-naidu-lays-stone-for-steel-plant-in-vizianagaram-says-beginning-of-industrial-growth-1154869",
+          "source": "The Hans India",
+          "summary": "Chief Minister Chandrababu Naidu laid the foundation stone for Steel Exchange India's plant, planned to make one million tonnes of steel a year. He called it the start of industrial growth for North Andhra."
+        },
+        {
+          "title": "Final voter roll shrinks by about 38 lakh after revision",
+          "url": "https://www.etvbharat.com/en/state/andhra-pradeshs-final-voters-list-records-3-dot-78-crore-voters-after-sir-nearly-38-lakh-fewer-than-earlier-enn26122207535",
+          "source": "ETV Bharat",
+          "summary": "The roll published on 22 December after the Special Intensive Revision lists about 3.78 crore voters, down from about 4.16 crore. Voters can check their details online or at local electoral offices."
+        },
+        {
+          "title": "Naidu pushes contractors to meet Amaravati deadlines",
+          "url": "https://www.thehansindia.com/news/cities/amaravati/cm-chandrababu-naidu-reviews-amaravati-works-sets-deadline-focus-1154780",
+          "source": "The Hans India",
+          "summary": "At a review on Tuesday, the Chief Minister compared each contractor's targets with work completed and told them to clear delays. Officials were also directed to keep sand and gravel supplies uninterrupted."
+        },
+        {
+          "title": "Naidu rejects water shortage fears over data centres",
+          "url": "https://english.punjabkesari.com/india/chandrababu-decries-attempts-to-spread-fears-about-water-shortage-due-to-data-centres",
+          "source": "Punjab Kesari (IANS)",
+          "summary": "The Chief Minister said Godavari water is being brought to Visakhapatnam for data centres and the city's wider needs. Some groups have raised concerns that Google's planned data centre could worsen local water stress."
+        },
+        {
+          "title": "Amaravati ships first quantum technology exports",
+          "url": "https://www.deccanherald.com/india/andhra-pradesh/andhra-pradesh-cm-n-chandrababu-naidu-flags-off-export-of-quantum-tech-products-manufactured-in-amaravati-4262858",
+          "source": "Deccan Herald",
+          "summary": "Naidu flagged off exports of Amaravati-made quantum technology products to the United States and Europe earlier this week. He has set a goal of making the capital one of the world's top five quantum hubs by 2030."
+        }
+      ]
+    },
+    "usstocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "S&P 500",
+          "value": "7,378.44",
+          "change": "+0.82%"
+        },
+        {
+          "label": "Nasdaq Composite",
+          "value": "25,028.96",
+          "change": "+1.14%"
+        },
+        {
+          "label": "Dow Jones",
+          "value": "50,106.46",
+          "change": "+0.65%"
+        }
+      ],
+      "items": [
+        {
+          "title": "Dow closes above 50,000 as trade truce is extended",
+          "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+          "source": "CNBC",
+          "summary": "Wall Street rallied on Wednesday after US officials announced a six-month extension of the trade truce with China. The S&P 500 has now risen in five of the past six sessions."
+        },
+        {
+          "title": "Nvidia leads rebound while chip export bill hangs over market",
+          "url": "https://invezz.com/news/2026/12/23/nasdaq-rises-1-1-as-nvidia-leads-wall-street-rebound-amid-rate-hike-bets/",
+          "source": "Invezz",
+          "summary": "Nvidia rose about 4% after Tuesday's heavy fall, which followed Congress passing tighter limits on China's access to advanced chips. Investors are watching whether President Trump will veto the bill."
+        },
+        {
+          "title": "Anthropic shares jump almost 11% after two-day slide",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+          "source": "Yahoo Finance",
+          "summary": "The AI company closed up 10.92% at US$152.91 as technology stocks recovered. The swing underlines how volatile AI-linked names remain."
+        },
+        {
+          "title": "Core inflation hits three-year high, adding to rate hike bets",
+          "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/",
+          "source": "Eurasia Business News",
+          "summary": "Core PCE inflation reached 3.4% in November, while third-quarter economic growth was put at an annualised 4.3%. Markets are pricing another Federal Reserve rise in January after December's increase to 4.00–4.25%."
+        }
+      ]
+    },
+    "austocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "ASX 200 (close, 23 Dec)",
+          "value": "8,969",
+          "change": "+0.88%"
+        },
+        {
+          "label": "ASX 200 (early trade, 24 Dec)",
+          "value": "9,018",
+          "change": "+0.60%"
+        },
+        {
+          "label": "AUD/USD (approx, morning 24 Dec)",
+          "value": "0.65",
+          "change": "-0.10%"
+        }
+      ],
+      "items": [
+        {
+          "title": "ASX climbs past 9,000 in shortened Christmas Eve session",
+          "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
+          "source": "ABC News",
+          "summary": "The index was up 0.6% mid-morning, led by gains such as Fortescue's of about 5%, with technology the only sector lower. Trading closes at 2:10pm AEDT and the market is shut on 25 and 28 December."
+        },
+        {
+          "title": "Energy and banks drove fifth straight gain on Wednesday",
+          "url": "https://swingfolio.com/daily/2026-12-23/afternoon",
+          "source": "Swingfolio",
+          "summary": "The ASX 200 rose 0.88% to 8,968.5, with all 11 sectors finishing higher. The advance came despite a fall on Wall Street the previous night."
+        },
+        {
+          "title": "Coles sales jump after Woolworths cyber attack",
+          "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044",
+          "source": "ABC News",
+          "summary": "Coles reported a sales lift of about $320 million over two weeks and now expects higher first-half earnings, though it withdrew its earlier guidance. Its shares closed up almost 2%."
+        }
+      ]
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "RBA holds at 4.85% and warns there is no painless fix for inflation",
+          "url": "https://au.finance.yahoo.com/news/necessary-rba-rate-warning-022327423.html",
+          "source": "Yahoo Finance Australia",
+          "summary": "The central bank held the cash rate and said it will do what is needed to tame inflation, which was 4.9% in the year to October. Scheduled mortgage payments now take a little over 10% of household disposable income."
+        },
+        {
+          "title": "Auction clearance rate sinks to 33% nationally",
+          "url": "https://propertyupdate.com.au/this-weekends-auction-results-what-happened-in-sydney-melbourne-brisbane-adelaide-canberra/",
+          "source": "Property Update",
+          "summary": "For the week to 19 December, clearances fell from 38.5%, with Melbourne at 55.7%, Sydney at 44.8% and Brisbane at 16.7%. A year earlier the national figure was 63.7%."
+        },
+        {
+          "title": "Housing market sheds $500 billion in value over a year",
+          "url": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826",
+          "source": "ABC News",
+          "summary": "In a report from last week, total residential property value fell from $12.2 trillion to $11.7 trillion in the year to November. It shows how broad the downturn has become for owners and lenders."
+        },
+        {
+          "title": "CommBank tips 14% national price fall from peak",
+          "url": "https://www.commbank.com.au/articles/newsroom/2026/12/how-much-further-could-australian-home-prices-fall.html",
+          "source": "CommBank",
+          "summary": "The bank's 2 December forecast has prices down 8% in 2026 and a further 3% in 2027, with Brisbane and Perth falling about 18% peak to trough. It expects the market to steady around mid-2027 and sees risks skewed to the downside."
+        },
+        {
+          "title": "Rental market eases as vacancy rate reaches 2.5%",
+          "url": "https://www.macrobusiness.com.au/2026/12/australias-rental-market-is-easing-rapidly/",
+          "source": "MacroBusiness",
+          "summary": "Cotality data for November shows vacancies rising and annual rent growth slowing from 5.9% to 4.7%. Listings were up 12.3% on a year earlier, giving tenants somewhat more choice."
+        }
+      ]
+    }
+  }
+}
