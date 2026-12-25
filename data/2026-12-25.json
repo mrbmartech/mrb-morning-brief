@@ -1,0 +1,357 @@
+{
+  "date": "2026-12-25",
+  "longDate": "Friday 25 December 2026",
+  "clock": "10:59 am AEDT",
+  "generatedAt": "2026-12-24T23:59:41.173Z",
+  "model": "Claude Code (subscription)",
+  "headline": "Good morning — Victoria's new youth crime law has cleared Parliament, and Wall Street rallied on Christmas Eve after the US and China extended their trade truce.",
+  "highlights": [
+    {
+      "label": "Victorian politics",
+      "text": "Premier Jess Wilson's youth crime bill passed with One Nation support, while bail reform remains stalled in the upper house."
+    },
+    {
+      "label": "Wall Street",
+      "text": "The Dow gained 0.86% and the S&P 500 0.71% in a shortened session after the trade truce extension."
+    },
+    {
+      "label": "Cyber precautions",
+      "text": "ASIC and the ATO have taken some online services offline over the holidays to reduce cyber risk."
+    }
+  ],
+  "sections": {
+    "health": {
+      "ok": true,
+      "tip": {
+        "title": "Pace the festive day with water and a pause",
+        "body": "Keep a glass of water within reach and drink from it between other drinks, especially if the day is warm. Before going back for seconds, take ten minutes to chat or stretch your legs, then decide whether you are still hungry."
+      },
+      "quote": {
+        "text": "There is nothing in the world so irresistibly contagious as laughter and good-humour.",
+        "author": "Charles Dickens"
+      }
+    },
+    "martech": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Optimizely script attack reached 178 organisations' websites",
+          "url": "https://www.infoq.com/news/2026/12/optimizely-malware-attack/",
+          "source": "InfoQ",
+          "summary": "Attackers injected malicious code into Optimizely Web Experimentation scripts from November, which Optimizely says it has since fixed and removed. The incident shows how third-party marketing tags can expose site visitors to card and crypto theft."
+        },
+        {
+          "title": "OpenAI launches a ChatGPT plug-in for marketing teams",
+          "url": "https://www.marketingdive.com/news/chatgpt-releases-plug-in-designed-to-help-marketers-master-tech-stack/886423/",
+          "source": "Marketing Dive",
+          "summary": "The 21 December release helps with briefs, campaign planning, assets and measurement, and connects to tools including Adobe, Canva and Dropbox. It pushes OpenAI further into enterprise marketing work and could compete with agency AI offerings."
+        },
+        {
+          "title": "German top court says cookie vendors can be liable for missing consent",
+          "url": "https://ppc.land/cookie-vendors-can-answer-for-missing-consent-germanys-top-court-rules/",
+          "source": "PPC Land",
+          "summary": "A 17 December ruling found a supplier of third-party cookies can be liable when they are placed without consent, and sent the case back to a lower court. It raises the compliance stakes for ad tech vendors and the sites that install their tags; this is an older story still relevant to marketers."
+        },
+        {
+          "title": "AI visits may be distorting GA4 direct traffic figures",
+          "url": "https://martech.org/why-ai-is-making-your-ga4-traffic-reports-look-wrong/",
+          "source": "MarTech",
+          "summary": "A 22 December analysis warns that traffic labelled as direct in GA4 can include visits driven by AI tools. That creates attribution blind spots for teams judging channel performance."
+        },
+        {
+          "title": "Transcosmos releases AI agents for digital marketing operations",
+          "url": "https://www.prnewswire.com/news-releases/transcosmos-launches-a-suite-of-ai-operations-applications-that-transform-digital-marketing-302974088.html",
+          "source": "PR Newswire",
+          "summary": "The company's new suite covers research, strategy, content, web development and analytics, with people approving key decisions. It says tasks can shrink from weeks or months to hours or days, a claim that has not been independently confirmed."
+        }
+      ]
+    },
+    "salesforce": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Spring '27 notes confirm return of the classic Cloud names",
+          "url": "https://www.salesforceben.com/salesforce-spring-27-confirms-the-end-of-agentforce-cloud-branding/",
+          "source": "Salesforce Ben",
+          "summary": "Agentforce Sales, Service and Revenue Management are again called Sales Cloud, Service Cloud and Revenue Cloud. Salesforce describes it as a branding change with no effect on how the products work."
+        },
+        {
+          "title": "Salesforce Authenticator to be retired in 2027",
+          "url": "https://www.salesforceben.com/salesforce-to-retire-salesforce-authenticator-in-2027/",
+          "source": "Salesforce Ben",
+          "summary": "New enrolments close on 1 March 2027 and the app shuts down on 31 October 2027. Admins will need to move users to passkeys or another supported sign-in method to avoid lockouts."
+        },
+        {
+          "title": "Marketing Cloud expands with new AI agents and discovery tools",
+          "url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+          "source": "Salesforce",
+          "summary": "The 16 December announcement includes a generally available Campaign Agent in Marketing Cloud Next and wider Model Context Protocol support. It is the latest major product news, although more than a week old."
+        },
+        {
+          "title": "Metering rules set out for outside AI agents",
+          "url": "https://softwarepricing.com/pricing-observatory/salesforce/",
+          "source": "SPP Pricing Observatory",
+          "summary": "Salesforce has described how third-party agent activity will be counted, with no charges until at least 30 days' written notice is given. Customers should watch for future costs; the details come from a third-party tracker and date from early December."
+        },
+        {
+          "title": "Trailhead GO mobile app to be retired",
+          "url": "https://www.salesforceben.com/salesforce-retires-trailhead-go-is-the-mobile-app-era-over/",
+          "source": "Salesforce Ben",
+          "summary": "Salesforce is retiring its Trailhead GO learning app, according to a 22 December report. People who study on their phones may need to change how they access training."
+        }
+      ]
+    },
+    "sfstatus": {
+      "ok": true,
+      "status": "issues",
+      "statusNote": "Third-party monitoring shows short incidents on North American services this week, with no significant APAC or Australian incident found and upcoming maintenance not confirmed.",
+      "items": [
+        {
+          "title": "North American core service slowed for about an hour",
+          "url": "https://statusgator.com/services/salesforce/outage-history",
+          "source": "StatusGator",
+          "summary": "A minor performance degradation ran from 2:55 pm to 3:55 pm UTC on 24 December (1:55 am to 2:55 am AEDT on 25 December) and was linked to the Optimizely script issue. A separate 30-minute disruption hit the USA384 instance on 22 December."
+        },
+        {
+          "title": "Optimizely scripts disabled on Salesforce sites after compromise",
+          "url": "https://www.salesforceben.com/salesforce-among-178-brands-hit-by-optimizely-exploit/",
+          "source": "Salesforce Ben",
+          "summary": "Salesforce switched off the scripts on its preview and production sites while investigating unauthorised changes. Experience Cloud and Commerce Cloud customers are exposed only if their own sites embedded Optimizely Web Experimentation."
+        }
+      ]
+    },
+    "australia": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Victoria passes youth crime law as bail changes stall",
+          "url": "https://www.abc.net.au/news/2026-12-24/victoria-parliament-passes-adult-crime-adult-time-laws/107534420",
+          "source": "ABC News",
+          "summary": "The upper house passed the adult-time bill 25 to 15 with One Nation support, giving Premier Jess Wilson a first legislative win. Five other bills, including bail reform, remain deadlocked."
+        },
+        {
+          "title": "Government services go offline to cut holiday cyber risk",
+          "url": "https://www.sbs.com.au/news/article/government-services-to-go-offline-over-christmas-amid-heightened-cyber-attack-risk/qvylkmb56",
+          "source": "SBS News",
+          "summary": "ASIC registers and portals are suspended until 4 January and some ATO services are also paused as a precaution. Businesses may be unable to register names or lodge some documents during the break."
+        },
+        {
+          "title": "Pilot dispute disrupts QantasLink Christmas flights",
+          "url": "https://travel.yahoo.com/news/articles/qantas-cancels-christmas-flights-over-070000540.html",
+          "source": "Yahoo Travel",
+          "summary": "About 250 National Jet Systems pilots who fly QantasLink A220s are taking industrial action over pay until 27 December. Cancellations have hit holiday travellers, so passengers should check flight status."
+        },
+        {
+          "title": "Bushfires remain a concern in Tasmania",
+          "url": "https://abc.net.au/news/2026-12-24/northern-tas-local-news-briefing/107534642",
+          "source": "ABC News",
+          "summary": "Firefighters were hoping cooler, wetter weather on Christmas Eve would help contain three major fires, including one on Flinders Island. Conditions can change quickly, so residents should follow official warnings."
+        },
+        {
+          "title": "Boxing Day spending tipped to hit a record",
+          "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
+          "source": "ABC News",
+          "summary": "Boxing Day sales are forecast to reach A$1.64 billion even as the retail landscape shifts. The result will be an early test of household spending after five rate rises this year."
+        }
+      ]
+    },
+    "india": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Two Indian seafarers missing after tanker attack off Oman",
+          "url": "https://www.aninews.in/news/world/asia/these-attacks-must-end-india-condemns-strike-as-2-indian-seafarers-go-missing-after-ship-attacked-in-gulf-of-oman20261224195456/",
+          "source": "ANI",
+          "summary": "A projectile hit the MT Al Tarf, which had 13 Indian crew, and Omani authorities are searching for the two missing. India condemned the strike and called for attacks on commercial shipping to stop."
+        },
+        {
+          "title": "Lok Sabha passes three GST amendment bills",
+          "url": "https://www.businesstoday.in/latest/economy/story/lok-sabha-passes-three-gst-amendment-bills-arrest-powers-prosecution-threshold-and-tax-notices-in-focus-575574-2026-12-24",
+          "source": "Business Today",
+          "summary": "The bills remove GST officers' arrest powers and raise the prosecution threshold to ₹5 crore. They are aimed at easing compliance, and Rajya Sabha passage was not confirmed."
+        },
+        {
+          "title": "Banking reform bill sent to parliamentary committee",
+          "url": "https://www.deccanherald.com/india/banking-reforms-bill-referred-to-parliamentary-standing-committee-as-opposition-raises-monopoly-fears-4266377",
+          "source": "Deccan Herald",
+          "summary": "The bill, which would lift the foreign investment cap in public sector banks from 20% to 49%, was referred to the finance committee. Opposition MPs had raised concerns about monopoly and privatisation."
+        },
+        {
+          "title": "RBI turns down Treasury bill bids as cash tightens",
+          "url": "https://www.freepressjournal.in/business/rbi-rejects-182-day-364-day-t-bill-bids-35-lakh-crore-liquidity-crunch-fuels-yield-pressure",
+          "source": "The Free Press Journal",
+          "summary": "All bids for 182-day and 364-day bills were rejected as investors sought higher yields amid a liquidity deficit of more than ₹3.5 lakh crore. The squeeze is putting upward pressure on short-term borrowing costs."
+        },
+        {
+          "title": "Hasina needs travel papers to return to Bangladesh, India says",
+          "url": "https://madhyamamonline.com/india/sheikh-hasina-must-obtain-travel-documents-from-bangladesh-to-return-says-mea-1584818",
+          "source": "Madhyamam",
+          "summary": "India's foreign ministry said the former prime minister must seek documents from Bangladeshi authorities and that extradition is a separate matter. Hasina has flagged a return between 25 and 27 December, making this a sensitive moment for relations."
+        }
+      ]
+    },
+    "andhra": {
+      "ok": true,
+      "items": [
+        {
+          "title": "Work begins on ₹5,194 crore Vizianagaram steel project",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cm-chandrababu-naidu-lays-foundation-for-rs-5194-cr-green-steel-plant-in-vizianagaram-2016722",
+          "source": "Deccan Chronicle",
+          "summary": "Chief Minister N. Chandrababu Naidu laid the foundation stone for Steel Exchange India's project on 23 December. The government presents it as part of a push to make north Andhra a steel and AI hub."
+        },
+        {
+          "title": "Naidu presses for Amaravati deadlines to be met",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-reviews-amaravati-works-centre-sanctions-rs-2534-crore-2016576",
+          "source": "Deccan Chronicle",
+          "summary": "A review found legislators' and officials' housing towers nearly complete, while the High Court and Assembly buildings are due in 2028. The Centre has also sanctioned about ₹2,534 crore for central government buildings in the capital."
+        },
+        {
+          "title": "NTR baby kits to return from tomorrow",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ntr-baby-kit-scheme-to-be-revived-from-december-26-2016575",
+          "source": "Deccan Chronicle",
+          "summary": "The state will revive free kits on 26 December for mothers who give birth in government hospitals. About 2.45 lakh newborns a year are projected to benefit."
+        },
+        {
+          "title": "Political fight over Polavaram safety continues",
+          "url": "https://www.thehansindia.com/news/cities/tirupathi/nimmala-takes-a-dig-at-ambatis-polavaram-visit-plan-1154261",
+          "source": "The Hans India",
+          "summary": "The opposition YSRCP has questioned construction quality and wants to inspect the project, while Water Resources Minister Nimmala Ramanaidu has rejected the criticism. The dispute matters because the government wants the dam dedicated before the 2027 Godavari Pushkaralu."
+        },
+        {
+          "title": "Tirumala hosts ten-day Vaikunta Dwara darshan",
+          "url": "https://www.thehansindia.com/news/cities/tirupathi/ttd-completes-arrangements-for-ten-day-vaikunta-dwara-darshan-at-tirumala-1152163",
+          "source": "The Hans India",
+          "summary": "The temple trust reported arrangements complete for the period, scheduled from 20 to 29 December. It is one of the busiest pilgrimage windows of the year; this report predates the past 48 hours."
+        }
+      ]
+    },
+    "usstocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "S&P 500",
+          "value": "7,430.93",
+          "change": "+0.71%"
+        },
+        {
+          "label": "Nasdaq Composite",
+          "value": "25,187.15",
+          "change": "+0.63%"
+        },
+        {
+          "label": "Dow Jones",
+          "value": "50,539.15",
+          "change": "+0.86%"
+        }
+      ],
+      "items": [
+        {
+          "title": "Trade truce extension lifts Wall Street into Christmas",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
+          "source": "Yahoo Finance",
+          "summary": "The US and China agreed to extend their truce to 10 July 2027, although China had not immediately confirmed it, and stocks rose in a shortened session. US markets are closed on 25 December and reopen on Monday."
+        },
+        {
+          "title": "Trump says he will sign tighter AI chip export bill",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
+          "source": "Yahoo Finance",
+          "summary": "Chip stocks dipped to session lows on the news before most recovered. The bipartisan bill would tighten controls on advanced AI chips, a risk for chipmakers' China sales."
+        },
+        {
+          "title": "Jobless claims hold at very low 181,000",
+          "url": "https://au.investing.com/news/stock-market-news/weekly-jobless-claims-headline-thin-prechristmas-trading-thursday-93CH-4852154",
+          "source": "Investing.com",
+          "summary": "Initial claims for the week to 19 December were unchanged and below the 190,000 economists expected, on a preliminary basis. The figure points to few layoffs, which matters for the Federal Reserve's next rate decision."
+        },
+        {
+          "title": "Tesla delivers first customer-owned Cybercab",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
+          "source": "Yahoo Finance",
+          "summary": "The vehicle is priced at US$29,990 with a US$299 monthly autonomy fee. It marks a new step in Tesla's effort to earn revenue from self-driving."
+        },
+        {
+          "title": "Resources Connection jumps on asset sale",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
+          "source": "The Motley Fool",
+          "summary": "Shares surged about 42% after the company announced a US$74 million asset sale. WhiteFiber went the other way, falling about 11% after a revenue warning and a US$500 million shelf filing."
+        }
+      ]
+    },
+    "austocks": {
+      "ok": true,
+      "snapshot": [
+        {
+          "label": "ASX 200 (24 Dec close)",
+          "value": "9,026.90",
+          "change": "+0.65%"
+        },
+        {
+          "label": "AUD/USD (24 Dec, approx.)",
+          "value": "0.65",
+          "change": "n/a"
+        }
+      ],
+      "items": [
+        {
+          "title": "ASX 200 tops 9,000 with sixth straight gain",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-asx-200-closes-0-65-prozent-higher-at-9-026-90-on-christmas-eve/70699155",
+          "source": "Ad-hoc-news",
+          "summary": "The index closed the shortened Christmas Eve session 58.4 points higher, led by materials. The exchange is closed today and Monday and reopens on Tuesday 29 December."
+        },
+        {
+          "title": "Fortescue ends iron ore standoff with China's state buyer",
+          "url": "https://mining.com.au/fortescue-concludes-contract-talks-with-china-maintains-guidance/",
+          "source": "Mining.com.au",
+          "summary": "Fortescue concluded sales contract talks with China Mineral Resources Group and kept its 2027 shipment guidance, without disclosing terms. The shares rose about 6.5% as a major source of uncertainty lifted."
+        },
+        {
+          "title": "CBA expects the Australian dollar to recover modestly",
+          "url": "https://www.commbank.com.au/articles/newsroom/2026/12/australian-dollar-forecast-2027.html",
+          "source": "CommBank",
+          "summary": "CBA economists think the currency's recent slide has gone too far and forecast about 69 US cents by the end of 2027. They also expect RBA cuts in August and November 2027, with a small risk of an earlier rise."
+        },
+        {
+          "title": "Markets lean towards a rate cut as the RBA's next move",
+          "url": "https://www.fxstreet.com/analysis/australian-dollar-heads-into-2027-with-markets-betting-the-rbas-next-move-is-a-cut-202612161818",
+          "source": "FXStreet",
+          "summary": "The cash rate is 4.85% after five increases in 2026, and pricing reported in mid-December pointed to eventual easing. Inflation data due in January will be important in testing that view."
+        }
+      ]
+    },
+    "property": {
+      "ok": true,
+      "items": [
+        {
+          "title": "About $500 billion wiped from housing values in a year",
+          "url": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826",
+          "source": "ABC News",
+          "summary": "Cotality figures show national dwelling values fell 5.8% in the year to November as listings rose and sales slowed. The 16 December report remains the latest broad picture of the downturn."
+        },
+        {
+          "title": "Auction clearance rates sink to a 2026 low",
+          "url": "https://www.domain.com.au/news/australian-auction-clearance-rates-hit-2026-low-of-41-per-cent-1592359/",
+          "source": "Domain",
+          "summary": "Domain's national clearance rate fell to 41% in mid-December. Weak results give buyers more bargaining power and signal further price pressure."
+        },
+        {
+          "title": "Cotality expects falls to run into 2027",
+          "url": "https://www.propertybuzz.com.au/news/sydney-values-down-115-as-national-dwelling-prices-fall-at-least-7",
+          "source": "Property Buzz",
+          "summary": "Cotality expects national values to finish 2026 down at least 7%, with the downturn likely to continue through the first half of 2027. The forecast was published in mid-December."
+        },
+        {
+          "title": "Rental market eases as vacancies rise",
+          "url": "https://www.macrobusiness.com.au/2026/12/australias-rental-market-is-easing-rapidly/",
+          "source": "MacroBusiness",
+          "summary": "Cotality put the national vacancy rate at 2.5% in November, up from 1.7% a year earlier, and rent growth has slowed. Tenants are gaining some relief, although rents are still rising in some cities."
+        },
+        {
+          "title": "Bathla founders lodge revised rescue plan",
+          "url": "https://grafa.com/en/news/australia/bathla-founders-bid-for-3-4b-group-control",
+          "source": "Grafa",
+          "summary": "The founders of the failed developer, which owes about $3.4 billion, have proposed deeds covering 283 companies. Creditors would need to approve the plan, which administrators will discuss in January."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The MrB Morning Brief, Friday 25 December 2026</title>
+<meta name="description" content="Victoria&#39;s new youth crime law has cleared Parliament, and Wall Street rallied on Christmas Eve after the US and China extended their trade truce.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2212%22 fill=%22%23121212%22/><text x=%2250%22 y=%2272%22 font-family=%22Georgia%22 font-weight=%22700%22 font-size=%2266%22 fill=%22white%22 text-anchor=%22middle%22>B</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,700;1,6..72,400;1,6..72,500&family=Libre+Franklin:wght@400;500;600;700&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#E6E9E3; --paper:#FBFBF8; --ink:#16181A; --body:#34383C; --muted:#5E6469; --hair:#DCDFD8; --rule:#16181A;
+  --link:#2F5F86; --up:#0A7A3E; --down:#C3201F; --tint:#F0F2EC; --accent:#7A1F2B;
+  --head:"Newsreader","Iowan Old Style","Times New Roman",Georgia,serif;
+  --text:"Newsreader","Iowan Old Style",Georgia,serif;
+  --sans:"Libre Franklin","Franklin Gothic Medium","Helvetica Neue",Arial,sans-serif;
+  --black:"UnifrakturMaguntia","Old English Text MT",Georgia,serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --desk:#0D0F10; --paper:#17191B; --ink:#ECEDEA; --body:#D0D3CF; --muted:#9EA4A8; --hair:#2C3033; --rule:#ECEDEA;
+  --link:#86B6DE; --up:#5CC48A; --down:#F0716F; --tint:#1E2124; --accent:#E08A95; color-scheme:dark;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--desk);color:var(--ink);font:400 17px/1.55 var(--text);padding-bottom:env(safe-area-inset-bottom,0);font-optical-sizing:auto}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--muted)}
+a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.page{max-width:80rem;margin:1.5rem auto;padding:0 2.25rem;background:var(--paper);box-shadow:0 1px 2px rgba(20,24,28,.06),0 12px 40px -12px rgba(20,24,28,.18)}
+
+/* Masthead */
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:1rem;padding:calc(env(safe-area-inset-top,0px) + 1rem) 0 .4rem;font:500 .78rem/1.4 var(--sans)}
+.top .date{font-weight:700}
+.top .date span{display:block;font-weight:400;color:var(--muted)}
+.top .hello{text-align:center;font:italic 400 .95rem/1.3 var(--head);color:var(--body)}
+.top .days{display:flex;gap:.9rem;justify-content:flex-end}
+.top .days a:hover{text-decoration:underline}
+.mast{text-align:center;margin:.2rem 0 .9rem}
+.mast a{font:400 clamp(2.4rem,6.6vw,4.6rem)/1 var(--black);color:var(--ink);letter-spacing:.005em}
+.secbar{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);position:relative;margin-bottom:3px}
+.secbar::after{content:"";position:absolute;left:0;right:0;bottom:-4px;border-bottom:1px solid var(--rule)}
+.secbar ul{list-style:none;margin:0;padding:.55rem 0;display:flex;justify-content:center;flex-wrap:wrap;gap:.35rem 1.4rem;font:500 .8rem/1.3 var(--sans)}
+.secbar a:hover{text-decoration:underline}
+
+/* Front page */
+.front{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr) minmax(0,.95fr);margin-top:1.4rem;border-bottom:1px solid var(--rule)}
+.front>*{padding:0 1.4rem 1.6rem;border-left:1px solid var(--hair)}
+.front>*:first-child{padding-left:0;border-left:0}
+.front>*:last-child{padding-right:0}
+.kicker{font:700 .74rem/1.3 var(--sans);margin:0 0 .5rem;color:var(--accent)}
+.top-story h1{font:700 clamp(1.9rem,3.5vw,2.8rem)/1.08 var(--head);margin:0 0 1.1rem;letter-spacing:-.018em;text-wrap:balance}
+.bullets{margin:0;padding-left:1.1rem;color:var(--body)}
+.bullets li{margin:0 0 .65rem;font-size:1rem;line-height:1.45}
+.bullets li::marker{color:var(--muted)}
+.bullets b{font:700 .95rem/1.3 var(--head);color:var(--ink)}
+.stamp{margin:1rem 0 0;font:400 .75rem/1.3 var(--sans);color:var(--muted)}
+
+.box h2{font:700 .72rem/1.3 var(--sans);margin:0 0 .6rem}
+.box+.box{margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid var(--hair)}
+.status{display:flex;gap:.5rem;align-items:baseline;font:700 1.05rem/1.3 var(--head);margin:0 0 .35rem}
+.status i{width:.55rem;height:.55rem;border-radius:50%;flex:none;background:var(--muted);transform:translateY(-.05rem)}
+.status i.clear{background:var(--up)}.status i.issues{background:var(--down)}
+.note{margin:0;color:var(--body);font-size:.92rem;line-height:1.45}
+.inc{list-style:none;margin:.7rem 0 0;padding:0}
+.inc li{padding:.55rem 0;border-top:1px solid var(--hair);font-size:.88rem;line-height:1.4;color:var(--body)}
+.inc a{display:block;font:700 .95rem/1.3 var(--head);color:var(--ink);margin-bottom:.15rem}
+table.mkt{width:100%;border-collapse:collapse;font:400 .85rem/1.3 var(--sans);font-variant-numeric:tabular-nums}
+table.mkt caption{text-align:left;font:700 .78rem/1.3 var(--sans);padding:.2rem 0 .3rem;color:var(--muted)}
+table.mkt td{padding:.38rem 0;border-top:1px solid var(--hair)}
+table.mkt td:nth-child(2),table.mkt td:nth-child(3){text-align:right;white-space:nowrap}
+table.mkt td:nth-child(3){width:4.8rem;font-weight:700}
+table.mkt+table.mkt{margin-top:.8rem}
+.up{color:var(--up)}.down{color:var(--down)}
+
+.opinion{background:var(--tint)}
+.front>.opinion{padding:1.2rem 1.3rem 1.4rem;border-left:0;margin-bottom:1.6rem;align-self:start}
+.opinion blockquote{margin:0;font:italic 500 1.4rem/1.32 var(--head);text-wrap:balance}
+.opinion cite{display:block;margin:.55rem 0 0;font:500 .8rem/1.3 var(--sans);font-style:normal;color:var(--muted)}
+.opinion h3{font:700 1.05rem/1.25 var(--head);margin:1.3rem 0 .3rem;padding-top:1rem;border-top:1px solid var(--hair)}
+.opinion h3+p{margin:0;font-size:.95rem;line-height:1.5;color:var(--body)}
+.opinion .kicker{margin:0 0 .5rem}
+
+/* Sections */
+.sec{margin-top:2.2rem;padding-top:.5rem;border-top:1px solid var(--rule);scroll-margin-top:1rem}
+.sec>h2{font:700 1rem/1.3 var(--sans);margin:0 0 1rem;color:var(--accent)}
+.sec>h2 a::after{content:" ›";color:var(--muted)}
+.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.grid>*{padding:0 1.4rem;border-left:1px solid var(--hair)}
+.grid>*:first-child{padding-left:0;border-left:0}
+.grid>*:last-child{padding-right:0}
+.lead h3{font:700 clamp(1.45rem,2.4vw,1.85rem)/1.14 var(--head);margin:0 0 .55rem;letter-spacing:-.012em;text-wrap:balance}
+.lead p{margin:0;font-size:1.02rem;line-height:1.5;color:var(--body);max-width:60ch}
+.src{display:block;margin-top:.6rem;font:500 .72rem/1.3 var(--sans);color:var(--muted)}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:.85rem 0;border-top:1px solid var(--hair)}
+.list li:first-child{padding-top:0;border-top:0}
+.list h3{font:700 1.08rem/1.25 var(--head);margin:0 0 .3rem;letter-spacing:-.005em}
+.list p{margin:0;font-size:.9rem;line-height:1.45;color:var(--muted)}
+.missing{margin:0;color:var(--muted);font-style:italic}
+.lead a:hover,.list a:hover,.inc a:hover{color:var(--muted)}
+
+/* Archive */
+.arch{list-style:none;margin:1.5rem 0 0;padding:0;max-width:46rem}
+.arch li{padding:1.1rem 0;border-top:1px solid var(--hair)}
+.arch .d{font:700 .75rem/1.3 var(--sans);color:var(--muted)}
+.arch a{display:block;margin-top:.3rem;font:700 1.3rem/1.25 var(--head)}
+.arch-title{font:700 2rem/1.15 var(--head);margin:1.6rem 0 0}
+
+footer.f{margin-top:3rem;padding:1.2rem 0 3rem;border-top:1px solid var(--rule);font:400 .78rem/1.5 var(--sans);color:var(--muted)}
+footer.f .fm{font:400 1.5rem/1 var(--black);color:var(--ink);display:block;margin-bottom:.6rem}
+
+@media (max-width:980px){
+  .page{margin:0 auto}
+  .front>.opinion{margin-bottom:1.6rem}
+  .front{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .front .top-story{grid-column:1/-1;padding:0 0 1.6rem;border-left:0;border-bottom:1px solid var(--hair);margin-bottom:1.4rem}
+  .front .markets{padding-left:0;border-left:0}
+}
+@media (max-width:680px){
+  body{font-size:15px}
+  .page{padding:0 1rem;margin:0;box-shadow:none}
+  .top{grid-template-columns:1fr auto}
+  .top .hello{display:none}
+  .mast a{font-size:min(2.35rem,8.4vw);white-space:nowrap}
+  .secbar ul{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding:.55rem .1rem;scrollbar-width:none}
+  .secbar ul::-webkit-scrollbar{display:none}
+  .secbar li{flex:none}
+  .front{grid-template-columns:1fr}
+  .front>*{padding:0 0 1.4rem;border-left:0}
+  .front>*+*{border-top:1px solid var(--hair);padding-top:1.2rem}
+  .front .top-story{margin-bottom:0}
+  .grid{grid-template-columns:1fr}
+  .grid>*{padding:0;border-left:0}
+  .grid .list{margin-top:1rem;padding-top:.9rem;border-top:1px solid var(--hair)}
+}
+</style>
+</head>
+<body><div class="page">
+<header>
+<div class="top"><div class="date">Friday 25 December 2026<span>Prepared 10:59 am AEDT</span></div><div class="hello">Hello Mr.Bhaskar</div><nav class="days" aria-label="Other days"><a href="/2026-12-24/">‹ Thu, 24 Dec</a><a href="/archive/">Archive</a></nav></div>
+<div class="mast"><a href="/">The MrB Morning Brief</a></div>
+<nav class="secbar" aria-label="Sections"><ul><li><a href="#martech">MarTech</a></li><li><a href="#salesforce">Salesforce news</a></li><li><a href="#australia">Australia top 5</a></li><li><a href="#india">India top 5</a></li><li><a href="#andhra">Andhra Pradesh top 5</a></li><li><a href="#usstocks">US stocks</a></li><li><a href="#austocks">AU stocks</a></li><li><a href="#property">Australian real estate top 5</a></li></ul></nav>
+</header>
+<main>
+<section class="front">
+<article class="top-story"><p class="kicker">Today’s top stories</p><h1>Victoria&#39;s new youth crime law has cleared Parliament, and Wall Street rallied on Christmas Eve after the US and China extended their trade truce.</h1><ul class="bullets"><li><b>Victorian politics.</b> Premier Jess Wilson&#39;s youth crime bill passed with One Nation support, while bail reform remains stalled in the upper house.</li><li><b>Wall Street.</b> The Dow gained 0.86% and the S&amp;P 500 0.71% in a shortened session after the trade truce extension.</li><li><b>Cyber precautions.</b> ASIC and the ATO have taken some online services offline over the holidays to reduce cyber risk.</li></ul></article>
+<div class="markets"><section class="box" id="sfstatus"><h2>Salesforce issues &amp; downtime</h2><p class="status"><i class="issues" aria-hidden="true"></i>Issues reported</p><p class="note">Third-party monitoring shows short incidents on North American services this week, with no significant APAC or Australian incident found and upcoming maintenance not confirmed.</p><ul class="inc"><li><a href="https://statusgator.com/services/salesforce/outage-history" rel="noopener">North American core service slowed for about an hour</a>A minor performance degradation ran from 2:55 pm to 3:55 pm UTC on 24 December (1:55 am to 2:55 am AEDT on 25 December) and was linked to the Optimizely script issue. A separate 30-minute disruption hit the USA384 instance on 22 December.</li><li><a href="https://www.salesforceben.com/salesforce-among-178-brands-hit-by-optimizely-exploit/" rel="noopener">Optimizely scripts disabled on Salesforce sites after compromise</a>Salesforce switched off the scripts on its preview and production sites while investigating unauthorised changes. Experience Cloud and Commerce Cloud customers are exposed only if their own sites embedded Optimizely Web Experimentation.</li></ul></section><section class="box"><h2>Markets</h2><table class="mkt"><caption>US stocks</caption><tbody><tr><td>S&amp;P 500</td><td>7,430.93</td><td class="up">▲ 0.71%</td></tr><tr><td>Nasdaq Composite</td><td>25,187.15</td><td class="up">▲ 0.63%</td></tr><tr><td>Dow Jones</td><td>50,539.15</td><td class="up">▲ 0.86%</td></tr></tbody></table><table class="mkt"><caption>AU stocks</caption><tbody><tr><td>ASX 200 (24 Dec close)</td><td>9,026.90</td><td class="up">▲ 0.65%</td></tr><tr><td>AUD/USD (24 Dec, approx.)</td><td>0.65</td><td class=""> n/a</td></tr></tbody></table></section></div>
+<aside class="opinion" id="health"><p class="kicker">Health &amp; fitness</p>
+<blockquote>“There is nothing in the world so irresistibly contagious as laughter and good-humour.”<cite>Charles Dickens</cite></blockquote>
+<h3>Pace the festive day with water and a pause</h3><p>Keep a glass of water within reach and drink from it between other drinks, especially if the day is warm. Before going back for seconds, take ten minutes to chat or stretch your legs, then decide whether you are still hungry.</p></aside>
+</section>
+<section class="sec" id="martech"><h2><a href="#martech">MarTech</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.infoq.com/news/2026/12/optimizely-malware-attack/" rel="noopener">Optimizely script attack reached 178 organisations&#39; websites</a></h3><p>Attackers injected malicious code into Optimizely Web Experimentation scripts from November, which Optimizely says it has since fixed and removed. The incident shows how third-party marketing tags can expose site visitors to card and crypto theft.</p><span class="src">InfoQ</span></article>
+<ul class="list"><li><h3><a href="https://www.marketingdive.com/news/chatgpt-releases-plug-in-designed-to-help-marketers-master-tech-stack/886423/" rel="noopener">OpenAI launches a ChatGPT plug-in for marketing teams</a></h3><p>The 21 December release helps with briefs, campaign planning, assets and measurement, and connects to tools including Adobe, Canva and Dropbox. It pushes OpenAI further into enterprise marketing work and could compete with agency AI offerings.</p><span class="src">Marketing Dive</span></li><li><h3><a href="https://ppc.land/cookie-vendors-can-answer-for-missing-consent-germanys-top-court-rules/" rel="noopener">German top court says cookie vendors can be liable for missing consent</a></h3><p>A 17 December ruling found a supplier of third-party cookies can be liable when they are placed without consent, and sent the case back to a lower court. It raises the compliance stakes for ad tech vendors and the sites that install their tags; this is an older story still relevant to marketers.</p><span class="src">PPC Land</span></li><li><h3><a href="https://martech.org/why-ai-is-making-your-ga4-traffic-reports-look-wrong/" rel="noopener">AI visits may be distorting GA4 direct traffic figures</a></h3><p>A 22 December analysis warns that traffic labelled as direct in GA4 can include visits driven by AI tools. That creates attribution blind spots for teams judging channel performance.</p><span class="src">MarTech</span></li><li><h3><a href="https://www.prnewswire.com/news-releases/transcosmos-launches-a-suite-of-ai-operations-applications-that-transform-digital-marketing-302974088.html" rel="noopener">Transcosmos releases AI agents for digital marketing operations</a></h3><p>The company&#39;s new suite covers research, strategy, content, web development and analytics, with people approving key decisions. It says tasks can shrink from weeks or months to hours or days, a claim that has not been independently confirmed.</p><span class="src">PR Newswire</span></li></ul></div></section>
+<section class="sec" id="salesforce"><h2><a href="#salesforce">Salesforce news</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.salesforceben.com/salesforce-spring-27-confirms-the-end-of-agentforce-cloud-branding/" rel="noopener">Spring &#39;27 notes confirm return of the classic Cloud names</a></h3><p>Agentforce Sales, Service and Revenue Management are again called Sales Cloud, Service Cloud and Revenue Cloud. Salesforce describes it as a branding change with no effect on how the products work.</p><span class="src">Salesforce Ben</span></article>
+<ul class="list"><li><h3><a href="https://www.salesforceben.com/salesforce-to-retire-salesforce-authenticator-in-2027/" rel="noopener">Salesforce Authenticator to be retired in 2027</a></h3><p>New enrolments close on 1 March 2027 and the app shuts down on 31 October 2027. Admins will need to move users to passkeys or another supported sign-in method to avoid lockouts.</p><span class="src">Salesforce Ben</span></li><li><h3><a href="https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/" rel="noopener">Marketing Cloud expands with new AI agents and discovery tools</a></h3><p>The 16 December announcement includes a generally available Campaign Agent in Marketing Cloud Next and wider Model Context Protocol support. It is the latest major product news, although more than a week old.</p><span class="src">Salesforce</span></li><li><h3><a href="https://softwarepricing.com/pricing-observatory/salesforce/" rel="noopener">Metering rules set out for outside AI agents</a></h3><p>Salesforce has described how third-party agent activity will be counted, with no charges until at least 30 days&#39; written notice is given. Customers should watch for future costs; the details come from a third-party tracker and date from early December.</p><span class="src">SPP Pricing Observatory</span></li><li><h3><a href="https://www.salesforceben.com/salesforce-retires-trailhead-go-is-the-mobile-app-era-over/" rel="noopener">Trailhead GO mobile app to be retired</a></h3><p>Salesforce is retiring its Trailhead GO learning app, according to a 22 December report. People who study on their phones may need to change how they access training.</p><span class="src">Salesforce Ben</span></li></ul></div></section>
+<section class="sec" id="australia"><h2><a href="#australia">Australia top 5</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.abc.net.au/news/2026-12-24/victoria-parliament-passes-adult-crime-adult-time-laws/107534420" rel="noopener">Victoria passes youth crime law as bail changes stall</a></h3><p>The upper house passed the adult-time bill 25 to 15 with One Nation support, giving Premier Jess Wilson a first legislative win. Five other bills, including bail reform, remain deadlocked.</p><span class="src">ABC News</span></article>
+<ul class="list"><li><h3><a href="https://www.sbs.com.au/news/article/government-services-to-go-offline-over-christmas-amid-heightened-cyber-attack-risk/qvylkmb56" rel="noopener">Government services go offline to cut holiday cyber risk</a></h3><p>ASIC registers and portals are suspended until 4 January and some ATO services are also paused as a precaution. Businesses may be unable to register names or lodge some documents during the break.</p><span class="src">SBS News</span></li><li><h3><a href="https://travel.yahoo.com/news/articles/qantas-cancels-christmas-flights-over-070000540.html" rel="noopener">Pilot dispute disrupts QantasLink Christmas flights</a></h3><p>About 250 National Jet Systems pilots who fly QantasLink A220s are taking industrial action over pay until 27 December. Cancellations have hit holiday travellers, so passengers should check flight status.</p><span class="src">Yahoo Travel</span></li><li><h3><a href="https://abc.net.au/news/2026-12-24/northern-tas-local-news-briefing/107534642" rel="noopener">Bushfires remain a concern in Tasmania</a></h3><p>Firefighters were hoping cooler, wetter weather on Christmas Eve would help contain three major fires, including one on Flinders Island. Conditions can change quickly, so residents should follow official warnings.</p><span class="src">ABC News</span></li><li><h3><a href="https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058" rel="noopener">Boxing Day spending tipped to hit a record</a></h3><p>Boxing Day sales are forecast to reach A$1.64 billion even as the retail landscape shifts. The result will be an early test of household spending after five rate rises this year.</p><span class="src">ABC News</span></li></ul></div></section>
+<section class="sec" id="india"><h2><a href="#india">India top 5</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.aninews.in/news/world/asia/these-attacks-must-end-india-condemns-strike-as-2-indian-seafarers-go-missing-after-ship-attacked-in-gulf-of-oman20261224195456/" rel="noopener">Two Indian seafarers missing after tanker attack off Oman</a></h3><p>A projectile hit the MT Al Tarf, which had 13 Indian crew, and Omani authorities are searching for the two missing. India condemned the strike and called for attacks on commercial shipping to stop.</p><span class="src">ANI</span></article>
+<ul class="list"><li><h3><a href="https://www.businesstoday.in/latest/economy/story/lok-sabha-passes-three-gst-amendment-bills-arrest-powers-prosecution-threshold-and-tax-notices-in-focus-575574-2026-12-24" rel="noopener">Lok Sabha passes three GST amendment bills</a></h3><p>The bills remove GST officers&#39; arrest powers and raise the prosecution threshold to ₹5 crore. They are aimed at easing compliance, and Rajya Sabha passage was not confirmed.</p><span class="src">Business Today</span></li><li><h3><a href="https://www.deccanherald.com/india/banking-reforms-bill-referred-to-parliamentary-standing-committee-as-opposition-raises-monopoly-fears-4266377" rel="noopener">Banking reform bill sent to parliamentary committee</a></h3><p>The bill, which would lift the foreign investment cap in public sector banks from 20% to 49%, was referred to the finance committee. Opposition MPs had raised concerns about monopoly and privatisation.</p><span class="src">Deccan Herald</span></li><li><h3><a href="https://www.freepressjournal.in/business/rbi-rejects-182-day-364-day-t-bill-bids-35-lakh-crore-liquidity-crunch-fuels-yield-pressure" rel="noopener">RBI turns down Treasury bill bids as cash tightens</a></h3><p>All bids for 182-day and 364-day bills were rejected as investors sought higher yields amid a liquidity deficit of more than ₹3.5 lakh crore. The squeeze is putting upward pressure on short-term borrowing costs.</p><span class="src">The Free Press Journal</span></li><li><h3><a href="https://madhyamamonline.com/india/sheikh-hasina-must-obtain-travel-documents-from-bangladesh-to-return-says-mea-1584818" rel="noopener">Hasina needs travel papers to return to Bangladesh, India says</a></h3><p>India&#39;s foreign ministry said the former prime minister must seek documents from Bangladeshi authorities and that extradition is a separate matter. Hasina has flagged a return between 25 and 27 December, making this a sensitive moment for relations.</p><span class="src">Madhyamam</span></li></ul></div></section>
+<section class="sec" id="andhra"><h2><a href="#andhra">Andhra Pradesh top 5</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cm-chandrababu-naidu-lays-foundation-for-rs-5194-cr-green-steel-plant-in-vizianagaram-2016722" rel="noopener">Work begins on ₹5,194 crore Vizianagaram steel project</a></h3><p>Chief Minister N. Chandrababu Naidu laid the foundation stone for Steel Exchange India&#39;s project on 23 December. The government presents it as part of a push to make north Andhra a steel and AI hub.</p><span class="src">Deccan Chronicle</span></article>
+<ul class="list"><li><h3><a href="https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-reviews-amaravati-works-centre-sanctions-rs-2534-crore-2016576" rel="noopener">Naidu presses for Amaravati deadlines to be met</a></h3><p>A review found legislators&#39; and officials&#39; housing towers nearly complete, while the High Court and Assembly buildings are due in 2028. The Centre has also sanctioned about ₹2,534 crore for central government buildings in the capital.</p><span class="src">Deccan Chronicle</span></li><li><h3><a href="https://www.deccanchronicle.com/southern-states/andhra-pradesh/ntr-baby-kit-scheme-to-be-revived-from-december-26-2016575" rel="noopener">NTR baby kits to return from tomorrow</a></h3><p>The state will revive free kits on 26 December for mothers who give birth in government hospitals. About 2.45 lakh newborns a year are projected to benefit.</p><span class="src">Deccan Chronicle</span></li><li><h3><a href="https://www.thehansindia.com/news/cities/tirupathi/nimmala-takes-a-dig-at-ambatis-polavaram-visit-plan-1154261" rel="noopener">Political fight over Polavaram safety continues</a></h3><p>The opposition YSRCP has questioned construction quality and wants to inspect the project, while Water Resources Minister Nimmala Ramanaidu has rejected the criticism. The dispute matters because the government wants the dam dedicated before the 2027 Godavari Pushkaralu.</p><span class="src">The Hans India</span></li><li><h3><a href="https://www.thehansindia.com/news/cities/tirupathi/ttd-completes-arrangements-for-ten-day-vaikunta-dwara-darshan-at-tirumala-1152163" rel="noopener">Tirumala hosts ten-day Vaikunta Dwara darshan</a></h3><p>The temple trust reported arrangements complete for the period, scheduled from 20 to 29 December. It is one of the busiest pilgrimage windows of the year; this report predates the past 48 hours.</p><span class="src">The Hans India</span></li></ul></div></section>
+<section class="sec" id="usstocks"><h2><a href="#usstocks">US stocks</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html" rel="noopener">Trade truce extension lifts Wall Street into Christmas</a></h3><p>The US and China agreed to extend their truce to 10 July 2027, although China had not immediately confirmed it, and stocks rose in a shortened session. US markets are closed on 25 December and reopen on Monday.</p><span class="src">Yahoo Finance</span></article>
+<ul class="list"><li><h3><a href="https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html" rel="noopener">Trump says he will sign tighter AI chip export bill</a></h3><p>Chip stocks dipped to session lows on the news before most recovered. The bipartisan bill would tighten controls on advanced AI chips, a risk for chipmakers&#39; China sales.</p><span class="src">Yahoo Finance</span></li><li><h3><a href="https://au.investing.com/news/stock-market-news/weekly-jobless-claims-headline-thin-prechristmas-trading-thursday-93CH-4852154" rel="noopener">Jobless claims hold at very low 181,000</a></h3><p>Initial claims for the week to 19 December were unchanged and below the 190,000 economists expected, on a preliminary basis. The figure points to few layoffs, which matters for the Federal Reserve&#39;s next rate decision.</p><span class="src">Investing.com</span></li><li><h3><a href="https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html" rel="noopener">Tesla delivers first customer-owned Cybercab</a></h3><p>The vehicle is priced at US$29,990 with a US$299 monthly autonomy fee. It marks a new step in Tesla&#39;s effort to earn revenue from self-driving.</p><span class="src">Yahoo Finance</span></li><li><h3><a href="https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/" rel="noopener">Resources Connection jumps on asset sale</a></h3><p>Shares surged about 42% after the company announced a US$74 million asset sale. WhiteFiber went the other way, falling about 11% after a revenue warning and a US$500 million shelf filing.</p><span class="src">The Motley Fool</span></li></ul></div></section>
+<section class="sec" id="austocks"><h2><a href="#austocks">AU stocks</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-asx-200-closes-0-65-prozent-higher-at-9-026-90-on-christmas-eve/70699155" rel="noopener">ASX 200 tops 9,000 with sixth straight gain</a></h3><p>The index closed the shortened Christmas Eve session 58.4 points higher, led by materials. The exchange is closed today and Monday and reopens on Tuesday 29 December.</p><span class="src">Ad-hoc-news</span></article>
+<ul class="list"><li><h3><a href="https://mining.com.au/fortescue-concludes-contract-talks-with-china-maintains-guidance/" rel="noopener">Fortescue ends iron ore standoff with China&#39;s state buyer</a></h3><p>Fortescue concluded sales contract talks with China Mineral Resources Group and kept its 2027 shipment guidance, without disclosing terms. The shares rose about 6.5% as a major source of uncertainty lifted.</p><span class="src">Mining.com.au</span></li><li><h3><a href="https://www.commbank.com.au/articles/newsroom/2026/12/australian-dollar-forecast-2027.html" rel="noopener">CBA expects the Australian dollar to recover modestly</a></h3><p>CBA economists think the currency&#39;s recent slide has gone too far and forecast about 69 US cents by the end of 2027. They also expect RBA cuts in August and November 2027, with a small risk of an earlier rise.</p><span class="src">CommBank</span></li><li><h3><a href="https://www.fxstreet.com/analysis/australian-dollar-heads-into-2027-with-markets-betting-the-rbas-next-move-is-a-cut-202612161818" rel="noopener">Markets lean towards a rate cut as the RBA&#39;s next move</a></h3><p>The cash rate is 4.85% after five increases in 2026, and pricing reported in mid-December pointed to eventual easing. Inflation data due in January will be important in testing that view.</p><span class="src">FXStreet</span></li></ul></div></section>
+<section class="sec" id="property"><h2><a href="#property">Australian real estate top 5</a></h2><div class="grid">
+<article class="lead"><h3><a href="https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826" rel="noopener">About $500 billion wiped from housing values in a year</a></h3><p>Cotality figures show national dwelling values fell 5.8% in the year to November as listings rose and sales slowed. The 16 December report remains the latest broad picture of the downturn.</p><span class="src">ABC News</span></article>
+<ul class="list"><li><h3><a href="https://www.domain.com.au/news/australian-auction-clearance-rates-hit-2026-low-of-41-per-cent-1592359/" rel="noopener">Auction clearance rates sink to a 2026 low</a></h3><p>Domain&#39;s national clearance rate fell to 41% in mid-December. Weak results give buyers more bargaining power and signal further price pressure.</p><span class="src">Domain</span></li><li><h3><a href="https://www.propertybuzz.com.au/news/sydney-values-down-115-as-national-dwelling-prices-fall-at-least-7" rel="noopener">Cotality expects falls to run into 2027</a></h3><p>Cotality expects national values to finish 2026 down at least 7%, with the downturn likely to continue through the first half of 2027. The forecast was published in mid-December.</p><span class="src">Property Buzz</span></li><li><h3><a href="https://www.macrobusiness.com.au/2026/12/australias-rental-market-is-easing-rapidly/" rel="noopener">Rental market eases as vacancies rise</a></h3><p>Cotality put the national vacancy rate at 2.5% in November, up from 1.7% a year earlier, and rent growth has slowed. Tenants are gaining some relief, although rents are still rising in some cities.</p><span class="src">MacroBusiness</span></li><li><h3><a href="https://grafa.com/en/news/australia/bathla-founders-bid-for-3-4b-group-control" rel="noopener">Bathla founders lodge revised rescue plan</a></h3><p>The founders of the failed developer, which owes about $3.4 billion, have proposed deeds covering 283 companies. Creditors would need to approve the plan, which administrators will discuss in January.</p><span class="src">Grafa</span></li></ul></div></section>
+</main>
+<footer class="f"><span class="fm">The MrB Morning Brief</span>Written each morning by AI from public reporting. Summaries are paraphrased and may contain errors, so check the source before acting. Market content is information, not financial advice.</footer>
+</div></body></html>
